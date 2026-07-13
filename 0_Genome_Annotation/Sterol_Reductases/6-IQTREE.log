@@ -1,0 +1,154 @@
+IQ-TREE version 3.1.2 for MacOS ARM 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    LS-240394-EPS (SSE4.2, 18 GB RAM)
+Command: iqtree3 -s 5-ERG4_ERG24_genes.Trimal.fasta -m LG -B 1000 --prefix 6-IQTREE
+Seed:    411773 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Jul 11 13:28:29 2026
+Kernel:  SSE2 - 1 threads (11 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 11 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file 5-ERG4_ERG24_genes.Trimal.fasta ... Fasta format detected
+Reading fasta file: done in 0.000260115 secs using 61.51% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00022912 secs using 64.16% CPU
+Alignment has 34 sequences with 320 columns, 318 distinct patterns
+278 parsimony-informative, 20 singleton sites, 22 constant sites
+                                                  Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.00407e-05 secs using 49.93% CPU
+   1  C24SR|P25340.2|ERG4_YEAST                           2.19%    passed     34.88%
+   2  C14SR|P32462.1|ERG24_YEAST                          2.19%    passed     31.65%
+   3  C14SR|O76062|ERG24_HUMAN                            2.19%    passed     32.59%
+   4  C14SR|Q14739|LBR_HUMAN                              2.19%    passed     96.51%
+   5  C14SR|Q3U9G9|LBR_MOUSE                              2.19%    passed     91.83%
+   6  C14SR|Q71KT5|ERG24_MOUSE                            2.19%    passed     21.59%
+   7  C14SR|P23913.1|CHICK                                2.19%    passed     96.25%
+   8  C24SR|XP_001746631.1|Monosiga_brevicollis           2.50%    passed     98.41%
+   9  C24SR|XP_004366056.1|Capsaspora_owczarzaki          2.19%    passed     98.49%
+  10  C24SR|XP_065190018.1|Sycon_ciliatum                 2.19%    passed     56.08%
+  11  C24SR|XP_028884590.1|Trypanosoma_theileri           2.19%    passed     87.65%
+  12  C24SR|XP_010702166.1|Leishmania_panamensis          2.19%    passed     90.33%
+  13  C14SR|XP_001749711.1|Monosiga_brevicollis           2.19%    passed     97.95%
+  14  C14SR|XP_022838564.1|Ostreococcus_tauri             1.56%    passed     97.88%
+  15  C14SR|XP_003055289.1|Micromonas_pusilla_CCMP1545    1.56%    passed     86.73%
+  16  C14SR|XP_065183875.1|Sycon_ciliatum                 2.19%    passed     87.14%
+  17  C14SR|XP_009038891.1|Aureococcus_anophagefferens   31.87%    passed     40.10%
+  18  C24SR|XP_009040673.1|Aureococcus_anophagefferens    2.19%    failed      0.15%
+  19  DHCR7|XP_009033453.1|Aureococcus_anophagefferens    1.88%    passed     97.90%
+  20  DHCR7|NP_001186419.2|Gallus_gallus                  2.19%    passed     79.11%
+  21  DHCR7|XP_006508539.2|Mus_musculus                   2.19%    passed     90.72%
+  22  DHCR7|NP_001157289.1|Homo_sapiens                   2.19%    passed     97.18%
+  23  DHCR7|XP_003385786.1|Amphimedon_queenslandica       2.19%    passed     92.38%
+  24  C14SR|XP_019862998.1|Amphimedon_queenslandica       2.19%    passed     95.59%
+  25  C14SR|A0AAD5SYL7|Physocladia_obscura                1.88%    passed     35.52%
+  26  DHCR7|A0AAD5TF53|Physocladia_obscura                2.19%    passed     93.53%
+  27  Arabidopsis_thaliana|NC_003070.9                    2.19%    passed     85.43%
+  28  Cymbomonas_tetramitiformis|LGRX02034113.1          62.81%    passed     19.50%
+  29  Cymbomonas_tetramitiformis|LGRX02035313.1          16.25%    passed     51.72%
+  30  Pyramimonas_parkeae|NHOP01016581.1                 76.25%    passed      8.36%
+  31  Pyramimonas_parkeae|NHOP01024075.1                 67.19%    passed     85.94%
+  32  Pyramimonas_parkeae|NHOP01030645.1                 65.31%    passed     78.68%
+  33  Pyramimonas_sp|OZ409771.1                           1.88%    passed     54.63%
+  34  Pyramimonas_sp|OZ409772.1                           2.19%    passed     84.08%
+WARNING: 4 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                              11.15%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 6.48499e-05 secs using 69.39% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 411773)...
+
+NOTE: 3 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -14536.735
+Optimal log-likelihood: -14373.579
+Parameters optimization took 1 rounds (0.016 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0270259 secs using 99.66% CPU
+Computing ML distances took 0.027083 sec (of wall-clock time) 0.026966 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 2.7895e-05 secs using 78.87% CPU
+Constructing RapidNJ tree: done in 6.00815e-05 secs using 118.2% CPU
+Computing RapidNJ tree took 0.000112 sec (of wall-clock time) 0.000107 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -14378.690
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.174 second
+Computing log-likelihood of 98 initial trees ... 0.343 seconds
+Current best score: -14362.642
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -14332.210
+Iteration 10 / LogL: -14334.234 / Time: 0h:0m:1s
+Iteration 20 / LogL: -14336.384 / Time: 0h:0m:1s
+Finish initializing candidate tree set (6)
+Current best tree score: -14332.210 / CPU time: 1.504
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -14332.303 / Time: 0h:0m:2s (0h:0m:5s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -14330.578
+Iteration 40 / LogL: -14332.808 / Time: 0h:0m:2s (0h:0m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 41: -14330.089
+Iteration 50 / LogL: -14336.005 / Time: 0h:0m:3s (0h:0m:6s left)
+Log-likelihood cutoff on original alignment: -14372.201
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -14330.050
+Iteration 60 / LogL: -14330.851 / Time: 0h:0m:3s (0h:0m:5s left)
+Iteration 70 / LogL: -14332.239 / Time: 0h:0m:4s (0h:0m:4s left)
+Iteration 80 / LogL: -14340.563 / Time: 0h:0m:5s (0h:0m:4s left)
+Iteration 90 / LogL: -14331.670 / Time: 0h:0m:5s (0h:0m:3s left)
+Iteration 100 / LogL: -14331.696 / Time: 0h:0m:6s (0h:0m:2s left)
+Log-likelihood cutoff on original alignment: -14372.201
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.994
+Iteration 110 / LogL: -14330.090 / Time: 0h:0m:6s (0h:0m:5s left)
+Iteration 120 / LogL: -14331.505 / Time: 0h:0m:7s (0h:0m:5s left)
+Iteration 130 / LogL: -14330.233 / Time: 0h:0m:8s (0h:0m:4s left)
+Iteration 140 / LogL: -14331.809 / Time: 0h:0m:8s (0h:0m:3s left)
+TREE SEARCH COMPLETED AFTER 142 ITERATIONS / Time: 0h:0m:8s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -14330.050
+Optimal log-likelihood: -14330.048
+Parameters optimization took 1 rounds (0.006 sec)
+BEST SCORE FOUND : -14330.048
+Creating bootstrap support values...
+Split supports printed to NEXUS file 6-IQTREE.splits.nex
+Total tree length: 13.648
+
+Total number of iterations: 142
+CPU time used for tree search: 8.795 sec (0h:0m:8s)
+Wall-clock time used for tree search: 8.821 sec (0h:0m:8s)
+Total CPU time used: 8.899 sec (0h:0m:8s)
+Total wall-clock time used: 8.933 sec (0h:0m:8s)
+
+Computing bootstrap consensus tree...
+Reading input file 6-IQTREE.splits.nex...
+34 taxa and 177 splits.
+Consensus tree written to 6-IQTREE.contree
+Reading input trees file 6-IQTREE.contree
+Log-likelihood of consensus tree: -14331.680
+
+Analysis results written to: 
+  IQ-TREE report:                6-IQTREE.iqtree
+  Maximum-likelihood tree:       6-IQTREE.treefile
+  Likelihood distances:          6-IQTREE.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          6-IQTREE.splits.nex
+  Consensus tree:                6-IQTREE.contree
+  Screen log file:               6-IQTREE.log
+
+Date and Time: Sat Jul 11 13:28:38 2026
