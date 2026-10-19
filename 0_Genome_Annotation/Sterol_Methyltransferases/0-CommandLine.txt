@@ -1,6 +1,26 @@
+# Goal of code:
+	# Part 1. Identify SMTs in unannotated genomes using Miniprot
+	# Part 2. Analyze genome coordinates 
+# Code designed by David Gold with assistance from GPT-6.1 Sol
+
+# Requires blast v2.16.0
+# Requires CD-HIT v4.8.1
+# Requires EDirect v22.4
+# Requires minimap2 v2.30-r1287
+# Requires miniprot v0.18-r281
+# Requires samtools v1.23.1
+# Requires seqtk v1.5-r133
+
+##############################################################
+##############################################################
+# Part 1. Identify SMTs in unannotated genomes using Miniprot
+##############################################################
+##############################################################
+
 #################################
 # Download and query the genomes
 #################################
+# Requires miniprot v0.18-r281
 
 # Pyramimonas parkeae
 wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/697/155/GCA_018697155.1_Pparkeae1.0/GCA_018697155.1_Pparkeae1.0_genomic.fna.gz
@@ -33,7 +53,7 @@ MGSLDKLSDSIKDAWDRAAEYSKDNKAVVGVVGAGVLVLGASWLLRPSKGKKKPSASQLTGGGIGRARVKKEFDEYSKSY
 " > Query.fasta
 
 
-# Search for protein with miniprot v0.18-r281
+# Search for protein with miniprot
 	# Edit settings to recover multiple paralogs (validated on Arabidopsis thaliana)
 miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Pparkeae-hits.gff
 miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Pparkeae-hits.trans 
@@ -75,6 +95,7 @@ rm *tmp
 #################################
 # Dereplicate with cd-hit v4.8.1
 #################################
+# Requires CD-HIT v4.8.1
 
 for file in *-hits.fasta; do
  cd-hit -i $file -o "${file%.fasta}.cd-hit.fasta"
@@ -83,6 +104,7 @@ done
 ###########################
 # Corroborate with tblastn 
 ###########################
+# Requires blast v2.16.0
 
 makeblastdb -in GCA_018697155.1_Pparkeae1.0_genomic.fna -dbtype nucl -out GCA_018697155.1
 tblastn -query Query.fasta -db GCA_018697155.1 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
@@ -109,6 +131,137 @@ cat *cd-hit.fasta > 4-SMT_Sequences.fasta
 # Sequences from 4-SMT_Sequences.fasta sent to InterProScan for protein domain identification 
 	# https://www.ebi.ac.uk/interpro/search/sequence/
 	# Results saved as file "5-InterProScan_Results.tsv"
+
+#####################################
+#####################################
+# Part 2. Analyze genome coordinates
+#####################################
+#####################################
+
+##########################
+# Extract genomic contigs
+##########################
+# Requires seqtk v1.5-r133
+
+# Identify contigs containing candidate SMT alignments.
+awk -F '\t' '$0 !~ /^#/ && $3 == "mRNA" {print $1}' \
+    1-Pparkeae-hits.gff \
+    | sort -u > 6-Pparkeae-SMT-contigs.txt
+    
+awk -F '\t' '$0 !~ /^#/ && $3 == "mRNA" {print $1}' \
+    1-Ctetramitiformis-hits.gff \
+    | sort -u > 6-Ctetramitiformis-SMT-contigs.txt
+    
+awk -F '\t' '$0 !~ /^#/ && $3 == "mRNA" {print $1}' \
+    1-Psp-hits.gff \
+    | sort -u > 6-Psp-SMT-contigs.txt
+
+# Extract complete contigs using seqtk.
+seqtk subseq \
+    GCA_018697155.1_Pparkeae1.0_genomic.fna \
+    6-Pparkeae-SMT-contigs.txt \
+    > 7-Pparkeae-SMT-contigs.fna
+    
+seqtk subseq \
+    GCA_001247695.2_ASM124769v2_genomic.fna \
+    6-Ctetramitiformis-SMT-contigs.txt \
+    > 7-Ctetramitiformis-SMT-contigs.fna
+    
+seqtk subseq \
+    GCA_979252865.1_ucPyrSpea1.1_genomic.fna \
+    6-Psp-SMT-contigs.txt \
+    > 7-Psp-SMT-contigs.fna
+
+#################################################################
+# Map Pyramimonas and Cymbomonas transcripts from TSA to genomes
+#################################################################
+# Requires EDirect v22.4
+
+# # Download TSA transcripts from all Pyramimonas species.
+# (
+# export PATH="/usr/bin:$PATH"
+# command -v curl
+# esearch -db nuccore \
+#     -query 'Pyramimonas[Organism] AND TSA[Keyword] NOT tsa-master[Properties]' \
+#     | efetch -format fasta \
+#     > Pyramimonas-TSA.fasta
+# )
+# 
+# # Download TSA transcripts from all Cymbomonas species.
+# (
+# export PATH="/usr/bin:$PATH"
+# command -v curl
+# esearch -db nuccore \
+#     -query 'Cymbomonas[Organism] AND TSA[Keyword] NOT tsa-master[Properties]' \
+#     | efetch -format fasta \
+#     > Cymbomonas-TSA.fasta
+# )
+# 
+# No transcripts for Cymbomonas in the TSA! Switch to proteins
+
+(
+export PATH="/usr/bin:$PATH"
+esearch -db protein \
+    -query 'Pyramimonas[Organism]' \
+    | efetch -format fasta \
+    > Pyramimonas-proteins.fasta
+)
+
+(
+export PATH="/usr/bin:$PATH"
+esearch -db protein \
+    -query 'Cymbomonas[Organism]' \
+    | efetch -format fasta \
+    > Cymbomonas-proteins.fasta
+)
+
+
+# Count downloaded transcripts.
+awk '/^>/ {n++} END {print n+0, "Pyramimonas proteins"}' \
+    Pyramimonas-proteins.fasta
+
+# 34588 Pyramimonas proteins
+
+awk '/^>/ {n++} END {print n+0, "Cymbomonas proteins"}' \
+    Cymbomonas-proteins.fasta
+
+# 57774 Cymbomonas proteins
+
+
+# ###########################################################
+# # Align the transcripts to the whole genome with minimap2
+# ###########################################################
+# # Requires minimap2 v2.30-r1287
+# # Requires samtools v1.23.1
+# 
+# minimap2 -t 8 -ax splice:hq \
+#     GCA_018697155.1_Pparkeae1.0_genomic.fna \
+#     Pparkeae-TSA.fasta \
+#     | samtools sort -@ 4 -o Pparkeae-TSA.sorted.bam
+# 
+# samtools index Pparkeae-TSA.sorted.bam
+
+###########################################################
+# Align the proteins to the genome contigs with minimap2
+###########################################################
+
+miniprot -t 8 \
+    --gff \
+    --outs 0.5 \
+    --outc 0.5 \
+    7-Pparkeae-SMT-contigs.fna \
+    Pyramimonas-proteins.fasta \
+    > 8-Pparkeae-neighbor-models.gff \
+    2> 8-Pparkeae-neighbor-models.log
+    
+miniprot -t 8 \
+    --gff \
+    --outs 0.5 \
+    --outc 0.5 \
+    7-Pparkeae-SMT-contigs.fna \
+    Pyramimonas-proteins.fasta \
+    > 8-Pparkeae-neighbor-models.gff \
+    2> 8-Pparkeae-neighbor-models.log
 
 ############
 # Cleanup 

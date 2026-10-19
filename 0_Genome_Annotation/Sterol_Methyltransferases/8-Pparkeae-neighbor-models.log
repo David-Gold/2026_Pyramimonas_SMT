@@ -1,0 +1,14 @@
+[M::mp_ntseq_read@0.001*7.32] read 34155 bases in 3 contigs
+[M::mp_idx_build@0.001*6.77] 270 blocks
+[M::mp_idx_build@0.002*5.45] collected syncmers
+[M::mp_idx_build@0.030*1.25] 19808 kmer-block pairs
+[M::mp_idx_print_stat] 19496 distinct k-mers; mean occ of infrequent k-mers: 1.02; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.066*3.76] mapped 6217 sequences
+[M::worker_pipeline::0.089*4.80] mapped 4977 sequences
+[M::worker_pipeline::0.114*5.38] mapped 4873 sequences
+[M::worker_pipeline::0.135*5.76] mapped 4756 sequences
+[M::worker_pipeline::0.157*6.05] mapped 7064 sequences
+[M::worker_pipeline::0.177*6.25] mapped 6701 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: miniprot -t 8 --gff --outs 0.5 --outc 0.5 7-Pparkeae-SMT-contigs.fna Pyramimonas-proteins.fasta
+[M::main] Real time: 0.178 sec; CPU: 1.110 sec; Peak RSS: 0.081 GB
