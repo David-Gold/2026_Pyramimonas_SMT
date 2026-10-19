@@ -1,0 +1,161 @@
+Processed 100 files
+
+
+Aggregate reconciliation:
+TrypanosomaXXXtheileri_A0A1X0NFC9: Leaf Node
+AngomonasXXXdeanei_A0A7G2C4A8: Leaf Node
+LeptomonasXXXpyrrhocoris_A0A0M9G112: Leaf Node
+LeishmaniaXXXtarentolae_A0A640KUQ1: Leaf Node
+m6 = LCA[LeptomonasXXXpyrrhocoris_A0A0M9G112, LeishmaniaXXXtarentolae_A0A640KUQ1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n4, 100 times].
+m4 = LCA[AngomonasXXXdeanei_A0A7G2C4A8, LeishmaniaXXXtarentolae_A0A640KUQ1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n3, 100 times].
+m2 = LCA[TrypanosomaXXXtheileri_A0A1X0NFC9, LeishmaniaXXXtarentolae_A0A640KUQ1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n2, 100 times].
+PyramimonasXXXparkeae_CAE8056733.1: Leaf Node
+CymbomonasXXXtetramitiformis_KAK3266281.1: Leaf Node
+m16 = LCA[PyramimonasXXXparkeae_CAE8056733.1, CymbomonasXXXtetramitiformis_KAK3266281.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n14, 100 times].
+PelagomonasXXXcalceolata_A0A8J2WQ70: Leaf Node
+AureococcusXXXanophagefferens_F0Y131: Leaf Node
+m20 = LCA[PelagomonasXXXcalceolata_A0A8J2WQ70, AureococcusXXXanophagefferens_F0Y131]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n26, 100 times].
+PelagococcusXXXsubviridis_CAE6636878.1: Leaf Node
+m19 = LCA[PelagomonasXXXcalceolata_A0A8J2WQ70, PelagococcusXXXsubviridis_CAE6636878.1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n26, 100 times].
+m15 = LCA[PyramimonasXXXparkeae_CAE8056733.1, PelagococcusXXXsubviridis_CAE6636878.1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n26, 100 times].
+ChrysophaeumXXXtaylorii_A0AAD7XHX6: Leaf Node
+AureoumbraXXXlagunensis_CAE0369979.1: Leaf Node
+m24 = LCA[ChrysophaeumXXXtaylorii_A0AAD7XHX6, AureoumbraXXXlagunensis_CAE0369979.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n24, 100 times].
+m14 = LCA[PyramimonasXXXparkeae_CAE8056733.1, AureoumbraXXXlagunensis_CAE0369979.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n23, 100 times].
+SymbiodiniumXXXmicroadriaticum_A0A1Q9CQA5: Leaf Node
+PerkinsusXXXmarinus_C5L3Q8: Leaf Node
+m27 = LCA[SymbiodiniumXXXmicroadriaticum_A0A1Q9CQA5, PerkinsusXXXmarinus_C5L3Q8]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n29, 100 times].
+m13 = LCA[PyramimonasXXXparkeae_CAE8056733.1, PerkinsusXXXmarinus_C5L3Q8]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n19, 100 times].
+CymbomonasXXXtetramitiformis_KAK3289553.1: Leaf Node
+PelagomonasXXXcalceolata_A0A7S4A241: Leaf Node
+PelagococcusXXXsubviridis_CAE6589955.1: Leaf Node
+PelagococcusXXXsubviridis_CAE6589952.1: Leaf Node
+m42 = LCA[PelagococcusXXXsubviridis_CAE6589955.1, PelagococcusXXXsubviridis_CAE6589952.1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> PelagococcusXXXsubviridis, 100 times].
+m40 = LCA[PelagomonasXXXcalceolata_A0A7S4A241, PelagococcusXXXsubviridis_CAE6589952.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n27, 100 times].
+AureococcusXXXanophagefferens_F0YC91: Leaf Node
+m39 = LCA[PelagomonasXXXcalceolata_A0A7S4A241, AureococcusXXXanophagefferens_F0YC91]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n26, 100 times].
+ChrysophaeumXXXtaylorii_A0AAD7UQ02: Leaf Node
+m38 = LCA[PelagomonasXXXcalceolata_A0A7S4A241, ChrysophaeumXXXtaylorii_A0AAD7UQ02]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n23, 100 times].
+AureoumbraXXXlagunensis_CAE0373822.1: Leaf Node
+m37 = LCA[PelagomonasXXXcalceolata_A0A7S4A241, AureoumbraXXXlagunensis_CAE0373822.1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n23, 100 times].
+PolarellaXXXglacialis_A0A813G1S1: Leaf Node
+ProrocentrumXXXcordatum_A0ABN9UU49: Leaf Node
+m48 = LCA[PolarellaXXXglacialis_A0A813G1S1, ProrocentrumXXXcordatum_A0ABN9UU49]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n30, 100 times].
+m36 = LCA[PelagomonasXXXcalceolata_A0A7S4A241, ProrocentrumXXXcordatum_A0ABN9UU49]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n19, 100 times].
+m34 = LCA[CymbomonasXXXtetramitiformis_KAK3289553.1, ProrocentrumXXXcordatum_A0ABN9UU49]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n19, 100 times].
+ThalassiosiraXXXpseudonana_B8C8Q5: Leaf Node
+m33 = LCA[CymbomonasXXXtetramitiformis_KAK3289553.1, ThalassiosiraXXXpseudonana_B8C8Q5]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n19, 100 times].
+EmilianiaXXXhuxleyi_A0A0D3IUP7: Leaf Node
+PrymnesiumXXXparvum_A0AB34JLY3: Leaf Node
+m53 = LCA[EmilianiaXXXhuxleyi_A0A0D3IUP7, PrymnesiumXXXparvum_A0AB34JLY3]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n33, 100 times].
+ChrysochromulinaXXXtobinii_A0A0M0JKD8: Leaf Node
+m52 = LCA[EmilianiaXXXhuxleyi_A0A0D3IUP7, ChrysochromulinaXXXtobinii_A0A0M0JKD8]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n32, 100 times].
+m32 = LCA[CymbomonasXXXtetramitiformis_KAK3289553.1, ChrysochromulinaXXXtobinii_A0A0M0JKD8]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n18, 100 times].
+SeminavisXXXrobusta_A0A9N8HNF1: Leaf Node
+m31 = LCA[CymbomonasXXXtetramitiformis_KAK3289553.1, SeminavisXXXrobusta_A0A9N8HNF1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n18, 100 times].
+AdinetaXXXsteineri_A0A814HII8: Leaf Node
+AdinetaXXXsteineri_A0A814MHG6: Leaf Node
+m61 = LCA[AdinetaXXXsteineri_A0A814HII8, AdinetaXXXsteineri_A0A814MHG6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> AdinetaXXXsteineri, 100 times].
+RotariaXXXsocialis_A0A820MLT7: Leaf Node
+m60 = LCA[AdinetaXXXsteineri_A0A814HII8, RotariaXXXsocialis_A0A820MLT7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+AdinetaXXXsteineri_A0A815EFA4: Leaf Node
+RotariaXXXsocialis_A0A820IM84: Leaf Node
+m65 = LCA[AdinetaXXXsteineri_A0A815EFA4, RotariaXXXsocialis_A0A820IM84]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+m59 = LCA[AdinetaXXXsteineri_A0A814HII8, RotariaXXXsocialis_A0A820IM84]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+AdinetaXXXsteineri_A0A815Y4Z0: Leaf Node
+AdinetaXXXsteineri_A0A816DSB9: Leaf Node
+m68 = LCA[AdinetaXXXsteineri_A0A815Y4Z0, AdinetaXXXsteineri_A0A816DSB9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> AdinetaXXXsteineri, 100 times].
+m58 = LCA[AdinetaXXXsteineri_A0A814HII8, AdinetaXXXsteineri_A0A816DSB9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+m30 = LCA[CymbomonasXXXtetramitiformis_KAK3289553.1, AdinetaXXXsteineri_A0A816DSB9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m12 = LCA[PyramimonasXXXparkeae_CAE8056733.1, AdinetaXXXsteineri_A0A816DSB9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+PyramimonasXXXparkeae_NHOP01000835: Leaf Node
+PyramimonasXXXsp_OZ409771: Leaf Node
+m75 = LCA[PyramimonasXXXparkeae_NHOP01000835, PyramimonasXXXsp_OZ409771]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n15, 100 times].
+PycnococcusXXXprovasolii_A0A830H9X2: Leaf Node
+m74 = LCA[PyramimonasXXXparkeae_NHOP01000835, PycnococcusXXXprovasolii_A0A830H9X2]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n11, 100 times].
+ArabidopsisXXXthaliana_Q9LM02: Leaf Node
+TetradesmusXXXobliquus_A0A383VBY7: Leaf Node
+m79 = LCA[ArabidopsisXXXthaliana_Q9LM02, TetradesmusXXXobliquus_A0A383VBY7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+m73 = LCA[PyramimonasXXXparkeae_NHOP01000835, TetradesmusXXXobliquus_A0A383VBY7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+OstreococcusXXXtauri_A0A090LZ63: Leaf Node
+MicromonasXXXcommoda_C1DZG2: Leaf Node
+m82 = LCA[OstreococcusXXXtauri_A0A090LZ63, MicromonasXXXcommoda_C1DZG2]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n13, 100 times].
+m72 = LCA[PyramimonasXXXparkeae_NHOP01000835, MicromonasXXXcommoda_C1DZG2]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+SaccharomycesXXXcerevisiae_P25087: Leaf Node
+CandidaXXXboidinii_A0A9W6T3P4: Leaf Node
+m87 = LCA[SaccharomycesXXXcerevisiae_P25087, CandidaXXXboidinii_A0A9W6T3P4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n47, 100 times].
+TilletiaXXXhorrida_A0AAN6GW86: Leaf Node
+VanrijaXXXalbida_A0ABR3Q4M5: Leaf Node
+m90 = LCA[TilletiaXXXhorrida_A0AAN6GW86, VanrijaXXXalbida_A0ABR3Q4M5]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n46, 100 times].
+m86 = LCA[SaccharomycesXXXcerevisiae_P25087, VanrijaXXXalbida_A0ABR3Q4M5]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n45, 100 times].
+MycoemiliaXXXscoparia_A0A9W8DQY6: Leaf Node
+m85 = LCA[SaccharomycesXXXcerevisiae_P25087, MycoemiliaXXXscoparia_A0A9W8DQY6]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n44, 100 times].
+m71 = LCA[PyramimonasXXXparkeae_NHOP01000835, MycoemiliaXXXscoparia_A0A9W8DQY6]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m11 = LCA[PyramimonasXXXparkeae_CAE8056733.1, MycoemiliaXXXscoparia_A0A9W8DQY6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+PyramimonasXXXparkeae_NHOP01001249: Leaf Node
+CymbomonasXXXtetramitiformis_KAK3263259.1: Leaf Node
+m98 = LCA[PyramimonasXXXparkeae_NHOP01001249, CymbomonasXXXtetramitiformis_KAK3263259.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n14, 100 times].
+OstreococcusXXXtauri_A0A090M8L4: Leaf Node
+MicromonasXXXcommoda_C1E3X7: Leaf Node
+m101 = LCA[OstreococcusXXXtauri_A0A090M8L4, MicromonasXXXcommoda_C1E3X7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n13, 100 times].
+m97 = LCA[PyramimonasXXXparkeae_NHOP01001249, MicromonasXXXcommoda_C1E3X7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n12, 100 times].
+ArabidopsisXXXthaliana_Q39227: Leaf Node
+ArabidopsisXXXthaliana_Q94JS4: Leaf Node
+m106 = LCA[ArabidopsisXXXthaliana_Q39227, ArabidopsisXXXthaliana_Q94JS4]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> ArabidopsisXXXthaliana, 100 times].
+PycnococcusXXXprovasolii_A0A830H528: Leaf Node
+m105 = LCA[ArabidopsisXXXthaliana_Q39227, PycnococcusXXXprovasolii_A0A830H528]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+ProtothecaXXXwickerhamii_A0AAD9IH62: Leaf Node
+TetradesmusXXXobliquus_A0ABY8U5K7: Leaf Node
+m110 = LCA[ProtothecaXXXwickerhamii_A0AAD9IH62, TetradesmusXXXobliquus_A0ABY8U5K7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n10, 100 times].
+m104 = LCA[ArabidopsisXXXthaliana_Q39227, TetradesmusXXXobliquus_A0ABY8U5K7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+m96 = LCA[PyramimonasXXXparkeae_NHOP01001249, TetradesmusXXXobliquus_A0ABY8U5K7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+GeodiaXXXbarretti_A0AA35X753: Leaf Node
+PoritesXXXlobata_A0ABN8NNV1: Leaf Node
+m115 = LCA[GeodiaXXXbarretti_A0AA35X753, PoritesXXXlobata_A0ABN8NNV1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n38, 100 times].
+AmphimedonXXXqueenslandica_A0AAN0JA60: Leaf Node
+m114 = LCA[GeodiaXXXbarretti_A0AA35X753, AmphimedonXXXqueenslandica_A0AAN0JA60]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n38, 100 times].
+RidgeiaXXXpiscesae_A0AAD9KQL4: Leaf Node
+ParalvinellaXXXpalmiformis_A0AAD9MVP9: Leaf Node
+m119 = LCA[RidgeiaXXXpiscesae_A0AAD9KQL4, ParalvinellaXXXpalmiformis_A0AAD9MVP9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n42, 100 times].
+m113 = LCA[GeodiaXXXbarretti_A0AA35X753, ParalvinellaXXXpalmiformis_A0AAD9MVP9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n38, 100 times].
+m95 = LCA[PyramimonasXXXparkeae_NHOP01001249, ParalvinellaXXXpalmiformis_A0AAD9MVP9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+AchlyaXXXhypogyna_A0A1V9ZB68: Leaf Node
+AphanomycesXXXinvadans_A0A418AQ21: Leaf Node
+m124 = LCA[AchlyaXXXhypogyna_A0A1V9ZB68, AphanomycesXXXinvadans_A0A418AQ21]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n28, 100 times].
+PelagomonasXXXcalceolata_A0A7S3ZSU1: Leaf Node
+ChrysophaeumXXXtaylorii_A0AAD7XPJ2: Leaf Node
+ChrysoreinhardiaXXXspCCMP2950_CAF8444621.1: Leaf Node
+m131 = LCA[ChrysophaeumXXXtaylorii_A0AAD7XPJ2, ChrysoreinhardiaXXXspCCMP2950_CAF8444621.1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n24, 100 times].
+AureococcusXXXanophagefferens_A0ABR1G6H9: Leaf Node
+m130 = LCA[ChrysophaeumXXXtaylorii_A0AAD7XPJ2, AureococcusXXXanophagefferens_A0ABR1G6H9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n23, 100 times].
+m128 = LCA[PelagomonasXXXcalceolata_A0A7S3ZSU1, AureococcusXXXanophagefferens_A0ABR1G6H9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n23, 100 times].
+SeminavisXXXrobusta_A0A9N8DP10: Leaf Node
+SeminavisXXXrobusta_A0A9N8HZJ2: Leaf Node
+m136 = LCA[SeminavisXXXrobusta_A0A9N8DP10, SeminavisXXXrobusta_A0A9N8HZJ2]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> SeminavisXXXrobusta, 100 times].
+ThalassiosiraXXXpseudonana_B8BTY9: Leaf Node
+m135 = LCA[SeminavisXXXrobusta_A0A9N8DP10, ThalassiosiraXXXpseudonana_B8BTY9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n22, 100 times].
+m127 = LCA[PelagomonasXXXcalceolata_A0A7S3ZSU1, ThalassiosiraXXXpseudonana_B8BTY9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n21, 100 times].
+m123 = LCA[AchlyaXXXhypogyna_A0A1V9ZB68, ThalassiosiraXXXpseudonana_B8BTY9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n20, 100 times].
+DictyosteliumXXXpurpureum_F0ZU96: Leaf Node
+CavenderiaXXXfasciculata_F4Q8V0: Leaf Node
+m141 = LCA[DictyosteliumXXXpurpureum_F0ZU96, CavenderiaXXXfasciculata_F4Q8V0]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n36, 100 times].
+AcanthamoebaXXXcastellanii_L8GNG7: Leaf Node
+m140 = LCA[DictyosteliumXXXpurpureum_F0ZU96, AcanthamoebaXXXcastellanii_L8GNG7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n35, 100 times].
+m122 = LCA[AchlyaXXXhypogyna_A0A1V9ZB68, AcanthamoebaXXXcastellanii_L8GNG7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m94 = LCA[PyramimonasXXXparkeae_NHOP01001249, AcanthamoebaXXXcastellanii_L8GNG7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m10 = LCA[PyramimonasXXXparkeae_CAE8056733.1, AcanthamoebaXXXcastellanii_L8GNG7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+RhodosorusXXXmarinus_A0AAV8UMG4: Leaf Node
+GaldieriaXXXyellowstonensis_A0AAV9IIT1: Leaf Node
+GaldieriaXXXyellowstonensis_A0AAV9IP41: Leaf Node
+m148 = LCA[GaldieriaXXXyellowstonensis_A0AAV9IIT1, GaldieriaXXXyellowstonensis_A0AAV9IP41]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> GaldieriaXXXyellowstonensis, 100 times].
+CyanidiumXXXcaldarium_A0AAV9IVD9: Leaf Node
+m147 = LCA[GaldieriaXXXyellowstonensis_A0AAV9IIT1, CyanidiumXXXcaldarium_A0AAV9IVD9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n17, 100 times].
+m145 = LCA[RhodosorusXXXmarinus_A0AAV8UMG4, CyanidiumXXXcaldarium_A0AAV9IVD9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n16, 100 times].
+m9 = LCA[PyramimonasXXXparkeae_CAE8056733.1, CyanidiumXXXcaldarium_A0AAV9IVD9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m1 = LCA[TrypanosomaXXXtheileri_A0A1X0NFC9, CyanidiumXXXcaldarium_A0AAV9IVD9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n1, 100 times].
+
+
+Percentage of events with 100% consistency = 100
+Percentage of mappings with 100% consistency = 100
+Total number of non-leaf nodes in gene tree: 75
+Total number of optimal solutions: 1

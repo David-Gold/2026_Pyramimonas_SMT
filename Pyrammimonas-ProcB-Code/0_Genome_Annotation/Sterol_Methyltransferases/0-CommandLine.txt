@@ -1,0 +1,118 @@
+#################################
+# Download and query the genomes
+#################################
+
+# Pyramimonas parkeae
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/697/155/GCA_018697155.1_Pparkeae1.0/GCA_018697155.1_Pparkeae1.0_genomic.fna.gz
+gunzip GCA_018697155.1_Pparkeae1.0_genomic.fna.gz
+# Cymbomonas tetramitiformis 
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/247/695/GCA_001247695.2_ASM124769v2/GCA_001247695.2_ASM124769v2_genomic.fna.gz
+gunzip GCA_001247695.2_ASM124769v2_genomic.fna.gz
+# 	Pyramimonas sp. RCC4209 
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/979/252/865/GCA_979252865.1_ucPyrSpea1.1/GCA_979252865.1_ucPyrSpea1.1_genomic.fna.gz
+gunzip GCA_979252865.1_ucPyrSpea1.1_genomic.fna.gz
+# 	Arabidopsis thaliana  (control)
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_genomic.fna.gz
+gunzip GCF_000001735.4_TAIR10.1_genomic.fna.gz
+
+# Create queries file
+echo ">Pyramimonas|CAE8056733.1
+MKLKASHIVMVGLPVLTSIFIMKVDYPGKFSLDAERASLMGGHEKFYDGAHEWDAGAQPAHDEANNKDAAERYFTLITDFFEYGWGDAFHMSPLKPGYSFRASMAYWENNFALSMGIKPGMRVADLGMGIGGPLRRIAEFTGANITGLTNCKYQVNRAETITSKITSQWHKDRCNYVVGDYNHLPEEFEDNSYDAVYFLESLSHSEDRVPPLSEALRIVKPGGIVAGWQWMLRPSFNYSDPYHMELKRGMEYGGGLRNLNKPAERHEEYRKAGLEVLESWDLGMQAIERGWNGWWTSLTTGHDIPSMLTSSHFGRRLTMWTVWVLETLGVAEKGTLRTAEMLEHCGFSAAVAGEMHIFTPAWVTISRKPLSS
+>Saccharomyces|NP_013706.1
+MSETELRKRQAQFTRELHGDDIGKKTGLSALMSKNNSAQKEAVQKYLRNWDGRTDKDAEERRLEDYNEATHSYYNVVTDFYEYGWGSSFHFSRFYKGESFAASIARHEHYLAYKAGIQRGDLVLDVGCGVGGPAREIARFTGCNVIGLNNNDYQIAKAKYYAKKYNLSDQMDFVKGDFMKMDFEENTFDKVYAIEATCHAPKLEGVYSEIYKVLKPGGTFAVYEWVMTDKYDENNPEHRKIAYEIELGDGIPKMFHVDVARKALKNCGFEVLVSEDLADNDDEIPWYYPLTGEWKYVQNLANLATFFRTSYLGRQFTTAMVTVMEKLGLAPEGSKEVTAALENAAVGLVAGGKSKLFTPMMLFVARKPENAETPSQTSQEATQ
+>Ostreococcus|XP_022838556.1
+MASAASGLAQVRHLGGNVGRDESEKATKDYEEYFAEEDDSKRTGNYADVVNKYYDLATSFYEYGWGESFHFAHRYRWETLRESIARHEHYLASKLGVKKGDRVLDVGCGVGGPLREISAFTGAAVTGLNNNAFQIARGETLNRRTGRHDHCGFIKADFMNIPCDDNSFDGVYQIEATCHAPDAVGCYSEIFRVLKPGGVFASYEWCLTDEYDEKNPEHRAIRQDILLGNGLPTARTTHEVLDALEKAGFEIIEEEDLVKTADIAWYEPIDPYRRWSPFRDFWSFKTTSWGRNITHYFVLALEKLGIAPKGSVNVSTFLKKGADALVAGGKTGTYTTMYLTVARKPLSKSELKAELKRAASTPRKR
+>Micromonas|XP_002499387.1
+MASKSSGLKLRHMAGNLDSKETGKVTKDYEEYFKEEDDSKRTGNYTDVVNKYYDLATSFYEYGWGESFHFAHRYKWETLRESIIRHEHFLASKLNVGPGKKVLDVGCGVGGPLREIAAFTGASVTGLNNNAFQISRGEELNRRTGRHDHCDFIKADFMNIPVPDATYDAVYQIEATCHAPDAVGCYSEIFRVLKPGGVFASYEWCLTDEYDPQNEEHRKIRQEILIGNGLPTARHTHEVLDALKKAGFEVTEEQDLVKTADVSWYEPIDPDRAWRPWRDFWSFKTTWWGRNITHYLVLALETVGIAPKGSMGVSGFLKKGADGLVAGGKKGIYTVMYFTAAKKPLK
+>Bathycoccus|XP_007510983.1
+MASKNKKFNVKHMGGNVDRNESERVTKDYEEYFKEQDDSKRTGNYTDVVNKYYDLATSFYEYGWGESFHFAHRYKWETLRESIVRHEHYLASKLNVKKGDKVLDVGCGIGGPLREIAAFTGADVTGLNNNAFQISRGEQINKSTGRHDNCGFIKADFMNIPVPDNTYDAVYQIEATCHAPDAEKCYAEIFRVLKPGGVFASYEWCLTEEYDPKNEKHKQIRQDILLGNGLPTARSCKDVSNAMKKAGFKLEEEEDLVKTSDVNWYEPIDPYRRWSPFRDFWSFKTTIWGRAITHYLVLFLEMVRIAPKGSVGVSGFLKKGADALVDGGKTGIYTVMYFTKAVKPSKK
+>Volvox|XP_002948023.1
+MVTVPAVVTKTVDRLTAEFDKLSTTQKYAVGVAGGVASLYLVGSLLYKGNDKSKPSTFELTGGSIEASKVKEEFDAYADSYGKNAGEGIVDRSKTVHLVDIFYSLVTDIYEWGWGQSFHFSPKLPNKDLRASEAAHEARIAALLRLKPGMKALDCGCGVGGPMRTVASVSGAHVTGITINQYQVDRAKHHNAKQGVAPLTNVVRGDFLNMPFKDCTFDGAYAIEATCHAPKLEGVYGEIFRVLKPGCYFVSYEWVSTHKYDPKNPEHVRIIDEINFGNGLPEMRTWKEAEDAGKNVGFELVMSLDLATASIVSGPWYERLRMGKYTHAINHALVTAVDAVGMAPKGLKEVHHMLVEVAKSLIKGGETGVFTPMHLLLFQKPEATASA
+>Coccomyxa|XP_005649905.1
+MGSLDKLSDSIKDAWDRAAEYSKDNKAVVGVVGAGVLVLGASWLLRPSKGKKKPSASQLTGGGIGRARVKKEFDEYSKSYSTDAGAGIIERSKTTELVDTFYNLVTDIYEWGWGQSFHFSPRLPGKDWASSEAAHEARLAALLKLGPGKKCLDVGCGVGGPMRTIASTSGAHVTGITINDYQVSRGVHHNTRLGLENLCQPTQGNFLDMPFENEVFDAAYAIEATCHANKLEEVYGEVFRVLKPGSYFASYEWVATKDYNPSNPDHVRIMDEINYGNGLPEMRTYKEAEAAGKHVGFELVTSIDIATASPVAGPWYGRLKWLRDSHLITVNRVLVNIVSALHIAPNGMYDVHEMLVKVSLSLVQGGESGVFSPMHLLLFRKPESPKPQ
+" > Query.fasta
+
+
+# Search for protein with miniprot v0.18-r281
+	# Edit settings to recover multiple paralogs (validated on Arabidopsis thaliana)
+miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Pparkeae-hits.gff
+miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Pparkeae-hits.trans 
+
+miniprot GCA_001247695.2_ASM124769v2_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Ctetramitiformis-hits.gff 
+miniprot GCA_001247695.2_ASM124769v2_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Ctetramitiformis-hits.trans 
+
+miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Psp-hits.gff
+miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Psp-hits.trans
+
+miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --gff > 1-Athaliana-hits.gff
+miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --trans > 1-Athaliana-hits.trans
+
+
+######################################
+# Convert transcript output to fasta
+######################################
+
+for file in *-hits.trans; do
+  awk '
+  $0 !~ /^#/ {
+      h=$1 "|" $6 ":" $8 "-" $9 "(" $5 ")"
+  }
+  /^##STA/ {
+      seq=$2
+      sub(/\*$/, "", seq)
+      print ">" h "\n" seq
+  }
+  ' "$file" > "${file%.trans}.tmp"
+done
+
+sed '/^>/ s/^>.*|/>Arabidopsis_thaliana|/' 1-Athaliana-hits.tmp > 2-Athaliana-hits.fasta
+sed '/^>/ s/^>.*|/>Cymbomonas_tetramitiformis|/' 1-Ctetramitiformis-hits.tmp > 2-Ctetramitiformis-hits.fasta
+sed '/^>/ s/^>.*|/>Pyramimonas_parkeae|/' 1-Pparkeae-hits.tmp > 2-Pparkeae-hits.fasta
+sed '/^>/ s/^>.*|/>Pyramimonas_sp|/' 1-Psp-hits.tmp > 2-Psp-hits.fasta
+
+rm *tmp
+
+#################################
+# Dereplicate with cd-hit v4.8.1
+#################################
+
+for file in *-hits.fasta; do
+ cd-hit -i $file -o "${file%.fasta}.cd-hit.fasta"
+done
+
+###########################
+# Corroborate with tblastn 
+###########################
+
+makeblastdb -in GCA_018697155.1_Pparkeae1.0_genomic.fna -dbtype nucl -out GCA_018697155.1
+tblastn -query Query.fasta -db GCA_018697155.1 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
+ > 3-Pparkeae.hits.tblastn.tsv
+
+makeblastdb -in GCA_001247695.2_ASM124769v2_genomic.fna -dbtype nucl -out CA_001247695.2
+tblastn -query Query.fasta -db CA_001247695.2 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
+ > 3-Ctetramitiformis.hits.tblastn.tsv
+
+makeblastdb -in GCA_979252865.1_ucPyrSpea1.1_genomic.fna -dbtype nucl -out GCA_979252865.1
+tblastn -query Query.fasta -db GCA_979252865.1 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
+ > 3-Psp.hits.tblastn.tsv
+
+makeblastdb -in GCF_000001735.4_TAIR10.1_genomic.fna -dbtype nucl -out GCF_000001735.4
+tblastn -query Query.fasta -db GCF_000001735.4 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
+ > 3-Athaliana.hits.tblastn.tsv
+
+####################
+# Collect sequences
+####################
+
+cat *cd-hit.fasta > 4-SMT_Sequences.fasta
+
+# Sequences from 4-SMT_Sequences.fasta sent to InterProScan for protein domain identification 
+	# https://www.ebi.ac.uk/interpro/search/sequence/
+	# Results saved as file "5-InterProScan_Results.tsv"
+
+############
+# Cleanup 
+############
+
+rm GC*
+rm CA*

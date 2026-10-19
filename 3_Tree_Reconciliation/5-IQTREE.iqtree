@@ -1,0 +1,399 @@
+IQ-TREE 3.1.2 built May 17 2026
+
+Input file name: 4_All_Vetted_SMT_Data.trimal.fasta
+Type of analysis: tree reconstruction + non-parametric bootstrap (100 replicates)
+Random seed number: 753998
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 76 sequences with 279 amino-acid sites
+Number of constant sites: 12 (= 4.30108% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 12 (= 4.30108% of all sites)
+Number of parsimony informative sites: 260
+Number of distinct site patterns: 275
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -25137.6586 (s.e. 825.3436)
+Unconstrained log-likelihood (without tree): -1563.0609
+Number of free parameters (#branches + #model parameters): 149
+Akaike information criterion (AIC) score: 50573.3172
+Corrected Akaike information criterion (AICc) score: 50919.8289
+Bayesian information criterion (BIC) score: 51114.3678
+
+Total tree length (sum of branch lengths): 23.1987
+Sum of internal branch lengths: 9.8644 (42.5214% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Leishmania_tarentolae||A0A640KUQ1' is drawn at root
+Numbers in parentheses are  standard bootstrap support (%)
+
+                                                     +--Pyramimonas_parkeae||CAE8056733.1
+                                                  +--| (67)
+                                                  |  +--Cymbomonas_tetramitiformis||KAK3266281.1
+                                               +--| (59)
+                                               |  |        +--Pelagomonas_calceolata||A0A8J2WQ70
+                                               |  |     +--| (51)
+                                               |  |     |  +--Aureococcus_anophagefferens||F0Y131
+                                               |  +-----| (99)
+                                               |        +--Pelagococcus_subviridis||CAE6636878.1
+                       +-----------------------| (100)
+                       |                       |    +---Chrysophaeum_taylorii||A0AAD7XHX6
+                       |                       +----| (98)
+                       |                            +--Aureoumbra_lagunensis||CAE0369979.1
+                +------| (87)
+                |      |    +-----------------Symbiodinium_microadriaticum||A0A1Q9CQA5
+                |      +----| (96)
+                |           +------------Perkinsus_marinus||C5L3Q8
+             +--| (5)
+             |  |                    +-----Pyramimonas_parkeae||NHOP01001249
+             |  |                +---| (99)
+             |  |                |   +-----Cymbomonas_tetramitiformis||KAK3263259.1
+             |  |           +----| (100)
+             |  |           |    |      +--Ostreococcus_tauri||A0A090M8L4
+             |  |           |    +------| (100)
+             |  |           |           +--Micromonas_commoda||C1E3X7
+             |  |     +-----| (99)
+             |  |     |     |                    +--Arabidopsis_thaliana||Q39227
+             |  |     |     |         +----------| (100)
+             |  |     |     |         |          +--Arabidopsis_thaliana||Q94JS4
+             |  |     |     |     +---| (53)
+             |  |     |     |     |   +---------Pycnococcus_provasolii||A0A830H528
+             |  |     |     +-----| (99)
+             |  |     |           |     +---------Prototheca_wickerhamii||A0AAD9IH62
+             |  |     |           +-----| (100)
+             |  |     |                 +----------Tetradesmus_obliquus||A0ABY8U5K7
+             |  |  +--| (49)
+             |  |  |  |                +-----------Geodia_barretti||A0AA35X753
+             |  |  |  |             +--| (74)
+             |  |  |  |             |  +------------Porites_lobata||A0ABN8NNV1
+             |  |  |  |  +----------| (100)
+             |  |  |  |  |          +----------Amphimedon_queenslandica||A0AAN0JA60
+             |  |  |  +--| (58)
+             |  |  |     |      +-------Ridgeia_piscesae||A0AAD9KQL4
+             |  |  |     +------| (100)
+             |  |  |            +---------Paralvinella_palmiformis||A0AAD9MVP9
+             |  +--| (15)
+             |     |          +---Dictyostelium_purpureum||F0ZU96
+             |     |    +-----| (100)
+             |     |    |     +----Cavenderia_fasciculata||F4Q8V0
+             |     +----| (95)
+             |          +---------Acanthamoeba_castellanii||L8GNG7
+          +--| (6)
+          |  |               +---Pyramimonas_parkeae||NHOP01000835
+          |  |           +---| (100)
+          |  |           |   +--Pyramimonas_sp||OZ409771
+          |  |        +--| (66)
+          |  |        |  +-------Pycnococcus_provasolii||A0A830H9X2
+          |  |     +--| (40)
+          |  |     |  |  +-------Arabidopsis_thaliana||Q9LM02
+          |  |     |  +--| (30)
+          |  |     |     +---------Tetradesmus_obliquus||A0A383VBY7
+          |  |  +--| (95)
+          |  |  |  |      +--Ostreococcus_tauri||A0A090LZ63
+          |  |  |  +------| (100)
+          |  |  |         +--Micromonas_commoda||C1DZG2
+          |  +--| (60)
+          |     |           +------Saccharomyces_cerevisiae||P25087
+          |     |       +---| (92)
+          |     |       |   +-----Candida_boidinii||A0A9W6T3P4
+          |     |    +--| (67)
+          |     |    |  |     +------Tilletia_horrida||A0AAN6GW86
+          |     |    |  +-----| (100)
+          |     |    |        +-----Vanrija_albida||A0ABR3Q4M5
+          |     +----| (98)
+          |          +------------Mycoemilia_scoparia||A0A9W8DQY6
++---------| (100)
+|         |                       +---------Cymbomonas_tetramitiformis||KAK3289553.1
+|         |                  +----| (100)
+|         |                  |    |              +--Pelagomonas_calceolata||A0A7S4A241
+|         |                  |    |           +--| (46)
+|         |                  |    |           |  |  +**Pelagococcus_subviridis||CAE6589955.1
+|         |                  |    |           |  +--| (100)
+|         |                  |    |           |     +---Pelagococcus_subviridis||CAE6589952.1
+|         |                  |    |        +--| (98)
+|         |                  |    |        |  +--Aureococcus_anophagefferens||F0YC91
+|         |                  |    |     +--| (77)
+|         |                  |    |     |  +--Chrysophaeum_taylorii||A0AAD7UQ02
+|         |                  |    |  +--| (92)
+|         |                  |    |  |  +-----Aureoumbra_lagunensis||CAE0373822.1
+|         |                  |    +--| (69)
+|         |                  |       |  +--------Polarella_glacialis||A0A813G1S1
+|         |                  |       +--| (55)
+|         |                  |          +----Prorocentrum_cordatum||A0ABN9UU49
+|         |               +--| (55)
+|         |               |  +----------Thalassiosira_pseudonana||B8C8Q5
+|         |            +--| (68)
+|         |            |  |           +-------Emiliania_huxleyi||A0A0D3IUP7
+|         |            |  |        +--| (72)
+|         |            |  |        |  +----Prymnesium_parvum||A0AB34JLY3
+|         |            |  +--------| (100)
+|         |            |           +----Chrysochromulina_tobinii||A0A0M0JKD8
+|         |        +---| (95)
+|         |        |   +--------------------Seminavis_robusta||A0A9N8HNF1
+|         |     +--| (23)
+|         |     |  |                    +--Adineta_steineri||A0A814HII8
+|         |     |  |                 +--| (100)
+|         |     |  |                 |  +**Adineta_steineri||A0A814MHG6
+|         |     |  |              +--| (72)
+|         |     |  |              |  +--Rotaria_socialis||A0A820MLT7
+|         |     |  |          +---| (99)
+|         |     |  |          |   |  +---Adineta_steineri||A0A815EFA4
+|         |     |  |          |   +--| (96)
+|         |     |  |          |      +--Rotaria_socialis||A0A820IM84
+|         |     |  +----------| (100)
+|         |     |             |            +--Adineta_steineri||A0A815Y4Z0
+|         |     |             +------------| (100)
+|         |     |                          +**Adineta_steineri||A0A816DSB9
+|         |  +--| (1)
+|         |  |  |               +--Achlya_hypogyna||A0A1V9ZB68
+|         |  |  |       +-------| (100)
+|         |  |  |       |       +---Aphanomyces_invadans||A0A418AQ21
+|         |  |  +-------| (100)
+|         |  |          |       +--Pelagomonas_calceolata||A0A7S3ZSU1
+|         |  |          |  +----| (100)
+|         |  |          |  |    |     +--Chrysophaeum_taylorii||A0AAD7XPJ2
+|         |  |          |  |    |  +--| (93)
+|         |  |          |  |    |  |  +--Chrysoreinhardia_spCCMP2950||CAF8444621.1
+|         |  |          |  |    +--| (69)
+|         |  |          |  |       +--Aureococcus_anophagefferens||A0ABR1G6H9
+|         |  |          +--| (99)
+|         |  |             |     +--Seminavis_robusta||A0A9N8DP10
+|         |  |             |  +--| (100)
+|         |  |             |  |  +--Seminavis_robusta||A0A9N8HZJ2
+|         |  |             +--| (99)
+|         |  |                +--------Thalassiosira_pseudonana||B8BTY9
+|         +--| (10)
+|            |     +------------------Rhodosorus_marinus||A0AAV8UMG4
+|            +-----| (82)
+|                  |        +------Galdieria_yellowstonensis||A0AAV9IIT1
+|                  |  +-----| (97)
+|                  |  |     +------Galdieria_yellowstonensis||A0AAV9IP41
+|                  +--| (55)
+|                     +------------Cyanidium_caldarium||A0AAV9IVD9
+|
+|     +--Leptomonas_pyrrhocoris||A0A0M9G112
+|  +--| (98)
+|  |  +---Leishmania_tarentolae||A0A640KUQ1
++--| (93)
+|  +----Angomonas_deanei||A0A7G2C4A8
+|
++------Trypanosoma_theileri||A0A1X0NFC9
+
+Tree in newick format:
+
+((((((((Pyramimonas_parkeae||CAE8056733.1:0.0641505675,Cymbomonas_tetramitiformis||KAK3266281.1:0.0657028693)67:0.0863723058,((Pelagomonas_calceolata||A0A8J2WQ70:0.0417478397,Aureococcus_anophagefferens||F0Y131:0.0710899512)51:0.0217148201,Pelagococcus_subviridis||CAE6636878.1:0.0243915453)99:0.1800342757)59:0.1100785980,(Chrysophaeum_taylorii||A0AAD7XHX6:0.1191998574,Aureoumbra_lagunensis||CAE0369979.1:0.0975843768)98:0.1574145259)100:0.7110174147,(Symbiodinium_microadriaticum||A0A1Q9CQA5:0.5271822409,Perkinsus_marinus||C5L3Q8:0.3912535656)96:0.1493235785)87:0.2270989168,(((((Pyramimonas_parkeae||NHOP01001249:0.1809603816,Cymbomonas_tetramitiformis||KAK3263259.1:0.1797322931)99:0.1343573007,(Ostreococcus_tauri||A0A090M8L4:0.0779766505,Micromonas_commoda||C1E3X7:0.0485378404)100:0.2058869002)100:0.1692637969,(((Arabidopsis_thaliana||Q39227:0.0653421667,Arabidopsis_thaliana||Q94JS4:0.0947966895)100:0.3178932813,Pycnococcus_provasolii||A0A830H528:0.2885942476)53:0.1194260989,(Prototheca_wickerhamii||A0AAD9IH62:0.3059956173,Tetradesmus_obliquus||A0ABY8U5K7:0.3353593513)100:0.1965288979)99:0.1979016070)99:0.1969586293,(((Geodia_barretti||A0AA35X753:0.3463870237,Porites_lobata||A0ABN8NNV1:0.3744298342)74:0.0971338017,Amphimedon_queenslandica||A0AAN0JA60:0.3198608665)100:0.3144201852,(Ridgeia_piscesae||A0AAD9KQL4:0.2319738596,Paralvinella_palmiformis||A0AAD9MVP9:0.3067217409)100:0.2250609935)58:0.0558523309)49:0.0767230388,((Dictyostelium_purpureum||F0ZU96:0.1421484201,Cavenderia_fasciculata||F4Q8V0:0.1453131796)100:0.1766418296,Acanthamoeba_castellanii||L8GNG7:0.3036899568)95:0.1455172512)15:0.0248777664)5:0.0526076878,(((((Pyramimonas_parkeae||NHOP01000835:0.1143760923,Pyramimonas_sp||OZ409771:0.0944468847)100:0.1392296581,Pycnococcus_provasolii||A0A830H9X2:0.2373444450)66:0.0598840531,(Arabidopsis_thaliana||Q9LM02:0.2312237092,Tetradesmus_obliquus||A0A383VBY7:0.3121871985)30:0.0436522150)40:0.0473898341,(Ostreococcus_tauri||A0A090LZ63:0.1062482970,Micromonas_commoda||C1DZG2:0.0782799532)100:0.2112055256)95:0.1098352090,(((Saccharomyces_cerevisiae||P25087:0.2185974936,Candida_boidinii||A0A9W6T3P4:0.1950884953)92:0.1274619202,(Tilletia_horrida||A0AAN6GW86:0.2055563201,Vanrija_albida||A0ABR3Q4M5:0.1992162226)100:0.1791950147)67:0.1045920425,Mycoemilia_scoparia||A0A9W8DQY6:0.3938686493)98:0.1669671427)60:0.0718417197)6:0.0333773499,(((((((Cymbomonas_tetramitiformis||KAK3289553.1:0.2945800534,(((((Pelagomonas_calceolata||A0A7S4A241:0.0448926908,(Pelagococcus_subviridis||CAE6589955.1:0.0000021463,Pelagococcus_subviridis||CAE6589952.1:0.1185027521)100:0.0505404517)46:0.0223613739,Aureococcus_anophagefferens||F0YC91:0.0540100574)98:0.0995797655,Chrysophaeum_taylorii||A0AAD7UQ02:0.1028851181)77:0.0520375597,Aureoumbra_lagunensis||CAE0373822.1:0.1819651849)92:0.0611768609,(Polarella_glacialis||A0A813G1S1:0.2581471368,Prorocentrum_cordatum||A0ABN9UU49:0.1582489593)55:0.0395292005)69:0.0741112608)100:0.1450516457,Thalassiosira_pseudonana||B8C8Q5:0.3247420794)55:0.0773132492,((Emiliania_huxleyi||A0A0D3IUP7:0.2544534917,Prymnesium_parvum||A0AB34JLY3:0.1563074925)72:0.0487729340,Chrysochromulina_tobinii||A0A0M0JKD8:0.1655998720)100:0.2597766127)68:0.0631668286,Seminavis_robusta||A0A9N8HNF1:0.6086625287)95:0.1232883339,((((Adineta_steineri||A0A814HII8:0.0037347529,Adineta_steineri||A0A814MHG6:0.0000010000)100:0.0989324017,Rotaria_socialis||A0A820MLT7:0.0879746815)72:0.0365194859,(Adineta_steineri||A0A815EFA4:0.1371605648,Rotaria_socialis||A0A820IM84:0.0851838923)96:0.0653714688)99:0.1158075596,(Adineta_steineri||A0A815Y4Z0:0.0036573883,Adineta_steineri||A0A816DSB9:0.0000010000)100:0.3778776842)100:0.3169314058)23:0.0501956394,((Achlya_hypogyna||A0A1V9ZB68:0.0551041866,Aphanomyces_invadans||A0A418AQ21:0.1193295535)100:0.2293709637,((Pelagomonas_calceolata||A0A7S3ZSU1:0.0549072885,((Chrysophaeum_taylorii||A0AAD7XPJ2:0.0845484984,Chrysoreinhardia_spCCMP2950||CAF8444621.1:0.0804285614)93:0.0546045849,Aureococcus_anophagefferens||A0ABR1G6H9:0.0701413690)69:0.0444538566)100:0.1507054125,((Seminavis_robusta||A0A9N8DP10:0.0314947416,Seminavis_robusta||A0A9N8HZJ2:0.0616784743)100:0.0904679127,Thalassiosira_pseudonana||B8BTY9:0.2630025103)99:0.1065661381)99:0.1067611510)100:0.2525636143)1:0.0204986006,(Rhodosorus_marinus||A0AAV8UMG4:0.5493624479,((Galdieria_yellowstonensis||A0AAV9IIT1:0.2044279242,Galdieria_yellowstonensis||A0AAV9IP41:0.2265552357)97:0.1805852834,Cyanidium_caldarium||A0AAV9IVD9:0.3773026138)55:0.0956114380)82:0.1781084251)10:0.0569968135)100:0.3044032667,((Leptomonas_pyrrhocoris||A0A0M9G112:0.0775863663,Leishmania_tarentolae||A0A640KUQ1:0.1313461689)98:0.0792785696,Angomonas_deanei||A0A7G2C4A8:0.1627350514)93:0.0903633327,Trypanosoma_theileri||A0A1X0NFC9:0.2070715776);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 100 bootstrap trees
+Log-likelihood of consensus tree: -25145.321386
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                          +--Pyramimonas_parkeae||CAE8056733.1
+                                                       +--| (67)
+                                                       |  +--Cymbomonas_tetramitiformis||KAK3266281.1
+                                                    +--| (59)
+                                                    |  |       +--Pelagomonas_calceolata||A0A8J2WQ70
+                                                    |  |    +--| (51)
+                                                    |  |    |  +--Aureococcus_anophagefferens||F0Y131
+                                                    |  +----| (99)
+                                                    |       +--Pelagococcus_subviridis||CAE6636878.1
+                              +---------------------| (100)
+                              |                     |    +--Chrysophaeum_taylorii||A0AAD7XHX6
+                              |                     +----| (98)
+                              |                          +--Aureoumbra_lagunensis||CAE0369979.1
+                        +-----| (87)
+                        |     |    +----------------Symbiodinium_microadriaticum||A0A1Q9CQA5
+                        |     +----| (96)
+                        |          +-----------Perkinsus_marinus||C5L3Q8
+                     +--| (15)
+                     |  |                +--------Cymbomonas_tetramitiformis||KAK3289553.1
+                     |  |            +---| (100)
+                     |  |            |   |              +--Pelagomonas_calceolata||A0A7S4A241
+                     |  |            |   |           +--| (46)
+                     |  |            |   |           |  |  +--Pelagococcus_subviridis||CAE6589955.1
+                     |  |            |   |           |  +--| (100)
+                     |  |            |   |           |     +--Pelagococcus_subviridis||CAE6589952.1
+                     |  |            |   |        +--| (98)
+                     |  |            |   |        |  +--Aureococcus_anophagefferens||F0YC91
+                     |  |            |   |     +--| (77)
+                     |  |            |   |     |  +--Chrysophaeum_taylorii||A0AAD7UQ02
+                     |  |            |   |  +--| (92)
+                     |  |            |   |  |  +----Aureoumbra_lagunensis||CAE0373822.1
+                     |  |            |   +--| (69)
+                     |  |            |      |  +-------Polarella_glacialis||A0A813G1S1
+                     |  |            |      +--| (55)
+                     |  |            |         +----Prorocentrum_cordatum||A0ABN9UU49
+                     |  |         +--| (55)
+                     |  |         |  +---------Thalassiosira_pseudonana||B8C8Q5
+                     |  |      +--| (68)
+                     |  |      |  |          +-------Emiliania_huxleyi||A0A0D3IUP7
+                     |  |      |  |       +--| (72)
+                     |  |      |  |       |  +---Prymnesium_parvum||A0AB34JLY3
+                     |  |      |  +-------| (100)
+                     |  |      |          +----Chrysochromulina_tobinii||A0A0M0JKD8
+                     |  |  +---| (95)
+                     |  |  |   +------------------Seminavis_robusta||A0A9N8HNF1
+                     |  +--| (23)
+                     |     |                 +--Adineta_steineri||A0A814HII8
+                     |     |              +--| (100)
+                     |     |              |  +--Adineta_steineri||A0A814MHG6
+                     |     |           +--| (72)
+                     |     |           |  +--Rotaria_socialis||A0A820MLT7
+                     |     |        +--| (99)
+                     |     |        |  |  +---Adineta_steineri||A0A815EFA4
+                     |     |        |  +--| (96)
+                     |     |        |     +--Rotaria_socialis||A0A820IM84
+                     |     +--------| (100)
+                     |              |           +--Adineta_steineri||A0A815Y4Z0
+                     |              +-----------| (100)
+                     |                          +--Adineta_steineri||A0A816DSB9
+                  +--|
+                  |  |               +--Pyramimonas_parkeae||NHOP01000835
+                  |  |           +---| (100)
+                  |  |           |   +--Pyramimonas_sp||OZ409771
+                  |  |        +--| (66)
+                  |  |        |  +------Pycnococcus_provasolii||A0A830H9X2
+                  |  |     +--| (40)
+                  |  |     |  |  +------Arabidopsis_thaliana||Q9LM02
+                  |  |     |  +--| (30)
+                  |  |     |     +--------Tetradesmus_obliquus||A0A383VBY7
+                  |  |  +--| (95)
+                  |  |  |  |     +--Ostreococcus_tauri||A0A090LZ63
+                  |  |  |  +-----| (100)
+                  |  |  |        +--Micromonas_commoda||C1DZG2
+                  |  +--| (60)
+                  |     |           +------Saccharomyces_cerevisiae||P25087
+                  |     |       +---| (92)
+                  |     |       |   +-----Candida_boidinii||A0A9W6T3P4
+                  |     |    +--| (67)
+                  |     |    |  |    +-----Tilletia_horrida||A0AAN6GW86
+                  |     |    |  +----| (100)
+                  |     |    |       +-----Vanrija_albida||A0ABR3Q4M5
+                  |     +----| (98)
+                  |          +-----------Mycoemilia_scoparia||A0A9W8DQY6
+               +--| (5)
+               |  |                   +----Pyramimonas_parkeae||NHOP01001249
+               |  |               +---| (99)
+               |  |               |   +----Cymbomonas_tetramitiformis||KAK3263259.1
+               |  |          +----| (100)
+               |  |          |    |     +--Ostreococcus_tauri||A0A090M8L4
+               |  |          |    +-----| (100)
+               |  |          |          +--Micromonas_commoda||C1E3X7
+               |  |     +----| (99)
+               |  |     |    |                 +--Arabidopsis_thaliana||Q39227
+               |  |     |    |        +--------| (100)
+               |  |     |    |        |        +--Arabidopsis_thaliana||Q94JS4
+               |  |     |    |     +--| (53)
+               |  |     |    |     |  +--------Pycnococcus_provasolii||A0A830H528
+               |  |     |    +-----| (99)
+               |  |     |          |     +--------Prototheca_wickerhamii||A0AAD9IH62
+               |  |     |          +-----| (100)
+               |  |     |                +---------Tetradesmus_obliquus||A0ABY8U5K7
+               |  |  +--| (49)
+               |  |  |  |              +----------Geodia_barretti||A0AA35X753
+               |  |  |  |           +--| (74)
+               |  |  |  |           |  +----------Porites_lobata||A0ABN8NNV1
+               |  |  |  |  +--------| (100)
+               |  |  |  |  |        +---------Amphimedon_queenslandica||A0AAN0JA60
+               |  |  |  +--| (58)
+               |  |  |     |      +------Ridgeia_piscesae||A0AAD9KQL4
+               |  |  |     +------| (100)
+               |  |  |            +--------Paralvinella_palmiformis||A0AAD9MVP9
+               |  +--| (7)
+               |     |               +--Achlya_hypogyna||A0A1V9ZB68
+               |     |         +-----| (100)
+               |     |         |     +--Aphanomyces_invadans||A0A418AQ21
+               |     |  +------| (100)
+               |     |  |      |      +--Pelagomonas_calceolata||A0A7S3ZSU1
+               |     |  |      |  +---| (100)
+               |     |  |      |  |   |     +--Chrysophaeum_taylorii||A0AAD7XPJ2
+               |     |  |      |  |   |  +--| (93)
+               |     |  |      |  |   |  |  +--Chrysoreinhardia_spCCMP2950||CAF8444621.1
+               |     |  |      |  |   +--| (69)
+               |     |  |      |  |      +--Aureococcus_anophagefferens||A0ABR1G6H9
+               |     |  |      +--| (99)
+               |     |  |         |     +--Seminavis_robusta||A0A9N8DP10
+               |     |  |         |  +--| (100)
+               |     |  |         |  |  +--Seminavis_robusta||A0A9N8HZJ2
+               |     |  |         +--| (99)
+               |     |  |            +-------Thalassiosira_pseudonana||B8BTY9
+               |     +--| (28)
+               |        |        +---Dictyostelium_purpureum||F0ZU96
+               |        |  +-----| (100)
+               |        |  |     +---Cavenderia_fasciculata||F4Q8V0
+               |        +--| (95)
+               |           +--------Acanthamoeba_castellanii||L8GNG7
+      +--------| (17)
+      |        |     +----------------Rhodosorus_marinus||A0AAV8UMG4
+      |        +-----| (82)
+      |              |       +-----Galdieria_yellowstonensis||A0AAV9IIT1
+      |              |  +----| (97)
+      |              |  |    +------Galdieria_yellowstonensis||A0AAV9IP41
+      |              +--| (55)
+      |                 +-----------Cyanidium_caldarium||A0AAV9IVD9
+   +--| (100)
+   |  +-----Trypanosoma_theileri||A0A1X0NFC9
++--| (93)
+|  +----Angomonas_deanei||A0A7G2C4A8
+| (98)
++--Leptomonas_pyrrhocoris||A0A0M9G112
+|
++---Leishmania_tarentolae||A0A640KUQ1
+
+
+Consensus tree in newick format: 
+
+(((((((((((Pyramimonas_parkeae||CAE8056733.1:0.0641701914,Cymbomonas_tetramitiformis||KAK3266281.1:0.0658868162)67:0.0866269484,((Pelagomonas_calceolata||A0A8J2WQ70:0.0416478930,Aureococcus_anophagefferens||F0Y131:0.0712391797)51:0.0200152994,Pelagococcus_subviridis||CAE6636878.1:0.0261117539)99:0.1789275267)59:0.0948864127,(Chrysophaeum_taylorii||A0AAD7XHX6:0.1217749216,Aureoumbra_lagunensis||CAE0369979.1:0.0948978037)98:0.1721564929)100:0.7155508695,(Symbiodinium_microadriaticum||A0A1Q9CQA5:0.5360606929,Perkinsus_marinus||C5L3Q8:0.3962018626)96:0.1598602148)87:0.1907086299,(((((Cymbomonas_tetramitiformis||KAK3289553.1:0.2884358382,(((((Pelagomonas_calceolata||A0A7S4A241:0.0448243466,(Pelagococcus_subviridis||CAE6589955.1:0.0000027566,Pelagococcus_subviridis||CAE6589952.1:0.1185034775)100:0.0505700641)46:0.0220218569,Aureococcus_anophagefferens||F0YC91:0.0542438935)98:0.0999255700,Chrysophaeum_taylorii||A0AAD7UQ02:0.1031486238)77:0.0511294009,Aureoumbra_lagunensis||CAE0373822.1:0.1826732955)92:0.0601367593,(Polarella_glacialis||A0A813G1S1:0.2575935798,Prorocentrum_cordatum||A0ABN9UU49:0.1596544753)55:0.0406463422)69:0.0772366596)100:0.1498887906,Thalassiosira_pseudonana||B8C8Q5:0.3246755677)55:0.0717954279,((Emiliania_huxleyi||A0A0D3IUP7:0.2537802437,Prymnesium_parvum||A0AB34JLY3:0.1566693191)72:0.0472223505,Chrysochromulina_tobinii||A0A0M0JKD8:0.1656484165)100:0.2542280992)68:0.0708758747,Seminavis_robusta||A0A9N8HNF1:0.6063394425)95:0.1293802422,((((Adineta_steineri||A0A814HII8:0.0037340732,Adineta_steineri||A0A814MHG6:0.0000027530)100:0.1020231539,Rotaria_socialis||A0A820MLT7:0.0853424138)72:0.0345307881,(Adineta_steineri||A0A815EFA4:0.1378996301,Rotaria_socialis||A0A820IM84:0.0831961908)96:0.0659958874)99:0.1155651372,(Adineta_steineri||A0A815Y4Z0:0.0036573519,Adineta_steineri||A0A816DSB9:0.0000027530)100:0.3789474132)100:0.2979686301)23:0.0474467382)15:0.0666114861,(((((Pyramimonas_parkeae||NHOP01000835:0.1132963556,Pyramimonas_sp||OZ409771:0.0948031388)100:0.1419868006,Pycnococcus_provasolii||A0A830H9X2:0.2364696912)66:0.0620492351,(Arabidopsis_thaliana||Q9LM02:0.2319660920,Tetradesmus_obliquus||A0A383VBY7:0.3087731143)30:0.0396969646)40:0.0454974732,(Ostreococcus_tauri||A0A090LZ63:0.1028524291,Micromonas_commoda||C1DZG2:0.0824027148)100:0.2152924160)95:0.1139376935,(((Saccharomyces_cerevisiae||P25087:0.2211584606,Candida_boidinii||A0A9W6T3P4:0.1925751988)92:0.1268356859,(Tilletia_horrida||A0AAN6GW86:0.2096061200,Vanrija_albida||A0ABR3Q4M5:0.1949589118)100:0.1769514431)67:0.1023846366,Mycoemilia_scoparia||A0A9W8DQY6:0.3982857098)98:0.1611938973)60:0.0766226624):0.0343027582,(((((Pyramimonas_parkeae||NHOP01001249:0.1815391754,Cymbomonas_tetramitiformis||KAK3263259.1:0.1792648714)99:0.1366151388,(Ostreococcus_tauri||A0A090M8L4:0.0774054349,Micromonas_commoda||C1E3X7:0.0493418071)100:0.2038735256)100:0.1732471796,(((Arabidopsis_thaliana||Q39227:0.0676165100,Arabidopsis_thaliana||Q94JS4:0.0925418082)100:0.3126093759,Pycnococcus_provasolii||A0A830H528:0.2935663372)53:0.1172081108,(Prototheca_wickerhamii||A0AAD9IH62:0.3037223021,Tetradesmus_obliquus||A0ABY8U5K7:0.3366757534)100:0.1984056182)99:0.1962311972)99:0.1844791756,(((Geodia_barretti||A0AA35X753:0.3490720653,Porites_lobata||A0ABN8NNV1:0.3702598926)74:0.0966810462,Amphimedon_queenslandica||A0AAN0JA60:0.3200438632)100:0.3078293255,(Ridgeia_piscesae||A0AAD9KQL4:0.2248585879,Paralvinella_palmiformis||A0AAD9MVP9:0.3132114328)100:0.2362352304)58:0.0644263368)49:0.0879053723,(((Achlya_hypogyna||A0A1V9ZB68:0.0571802975,Aphanomyces_invadans||A0A418AQ21:0.1173286589)100:0.2191540714,((Pelagomonas_calceolata||A0A7S3ZSU1:0.0554547635,((Chrysophaeum_taylorii||A0AAD7XPJ2:0.0837963030,Chrysoreinhardia_spCCMP2950||CAF8444621.1:0.0807427239)93:0.0534243835,Aureococcus_anophagefferens||A0ABR1G6H9:0.0715017318)69:0.0446999308)100:0.1367847343,((Seminavis_robusta||A0A9N8DP10:0.0330480083,Seminavis_robusta||A0A9N8HZJ2:0.0600222172)100:0.0909146804,Thalassiosira_pseudonana||B8BTY9:0.2608808428)99:0.1223775974)99:0.1104481448)100:0.2359407144,((Dictyostelium_purpureum||F0ZU96:0.1469791482,Cavenderia_fasciculata||F4Q8V0:0.1386968368)100:0.1945617948,Acanthamoeba_castellanii||L8GNG7:0.2833667235)95:0.1180040085)28:0.0560368702)7:0.0465431925)5:0.0554593746,(Rhodosorus_marinus||A0AAV8UMG4:0.5509718958,((Galdieria_yellowstonensis||A0AAV9IIT1:0.2023064197,Galdieria_yellowstonensis||A0AAV9IP41:0.2281116469)97:0.1794550401,Cyanidium_caldarium||A0AAV9IVD9:0.3846635722)55:0.0728559236)82:0.1912415090)17:0.2889512662,Trypanosoma_theileri||A0A1X0NFC9:0.2027265689)100:0.0938700736,Angomonas_deanei||A0A7G2C4A8:0.1651668747)93:0.0781988671,Leptomonas_pyrrhocoris||A0A0M9G112:0.0772264632,Leishmania_tarentolae||A0A640KUQ1:0.1313436698)98;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 5-IQTREE.treefile -m "LG" --length 279
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 4_All_Vetted_SMT_Data.trimal.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 4_All_Vetted_SMT_Data.trimal.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Jul 14 16:00:34 2026
+Total CPU time used: 1544.989453 seconds (0h:25m:44s)
+Total wall-clock time used: 1573.941191 seconds (0h:26m:13s)
+

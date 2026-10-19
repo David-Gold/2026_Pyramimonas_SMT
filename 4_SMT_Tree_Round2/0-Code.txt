@@ -1,0 +1,46 @@
+
+###########################
+# Align and trim sequences
+###########################
+# Requires MAFFT v7.490
+# Requires trimAl v1.4.rev15
+
+mafft --auto Test.fasta > Test.mafft.fasta
+
+trimal -gappyout -in Test.mafft.fasta -out Test.trimal.fasta
+
+###################################################
+# Remove sequences with less than 50% of alignment 
+###################################################
+
+Python3
+from Bio import AlignIO
+from Bio.Align import MultipleSeqAlignment
+
+	# Input/output files
+input_file = "Test.trimal.fasta"
+output_file = "Test.filtered.fasta"
+threshold = 0.50
+
+	# Load alignment
+alignment = AlignIO.read(input_file, "fasta")
+length = alignment.get_alignment_length()
+
+	# Calculate coverage and filter sequences
+kept = []
+
+for record in alignment:
+    coverage = sum(aa not in "-." for aa in str(record.seq)) / length
+
+    if coverage >= threshold:
+        kept.append(record)
+    else:
+        print(f"Removed: {record.id} ({coverage:.1%} coverage)")
+
+	# Save filtered alignment
+filtered = MultipleSeqAlignment(kept)
+AlignIO.write(filtered, output_file, "fasta")
+
+
+# IQTree
+Iqtree3 -s Test.filtered.fasta --alrt 1000 -B 1000
