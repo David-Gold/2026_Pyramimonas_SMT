@@ -172,9 +172,9 @@ seqtk subseq \
     6-Psp-SMT-contigs.txt \
     > 7-Psp-SMT-contigs.fna
 
-#################################################################
-# Map Pyramimonas and Cymbomonas transcripts from TSA to genomes
-#################################################################
+##################################################
+# Map Pyramimonas and Cymbomonas genes to genomes
+##################################################
 # Requires EDirect v22.4
 
 # # Download TSA transcripts from all Pyramimonas species.
@@ -258,14 +258,25 @@ miniprot -t 8 \
     --gff \
     --outs 0.5 \
     --outc 0.5 \
-    7-Pparkeae-SMT-contigs.fna \
+    7-Psp-SMT-contigs.fna \
     Pyramimonas-proteins.fasta \
-    > 8-Pparkeae-neighbor-models.gff \
-    2> 8-Pparkeae-neighbor-models.log
+    > 8-Psp-neighbor-models.gff \
+    2> 8-Psp-neighbor-models.log
+
+miniprot -t 8 \
+    --gff \
+    --outs 0.5 \
+    --outc 0.5 \
+    7-Ctetramitiformis-SMT-contigs.fna \
+    Cymbomonas-proteins.fasta \
+    > 8-Ctetramitiformis-neighbor-models.gff \
+    2> 8-Ctetramitiformis-neighbor-models.log
 
 ############
 # Cleanup 
 ############
 
+rm Cymbomonas-proteins.fasta
+rm Pyramimonas-proteins.fasta
 rm GC*
 rm CA*
