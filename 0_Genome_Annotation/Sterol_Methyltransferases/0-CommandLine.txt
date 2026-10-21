@@ -55,17 +55,25 @@ MGSLDKLSDSIKDAWDRAAEYSKDNKAVVGVVGAGVLVLGASWLLRPSKGKKKPSASQLTGGGIGRARVKKEFDEYSKSY
 
 # Search for protein with miniprot
 	# Edit settings to recover multiple paralogs (validated on Arabidopsis thaliana)
-miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Pparkeae-hits.gff
-miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Pparkeae-hits.trans 
+miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Pparkeae-hits.gff
+miniprot GCA_018697155.1_Pparkeae1.0_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Pparkeae-hits.trans 
 
-miniprot GCA_001247695.2_ASM124769v2_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Ctetramitiformis-hits.gff 
-miniprot GCA_001247695.2_ASM124769v2_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Ctetramitiformis-hits.trans 
+miniprot GCA_001247695.2_ASM124769v2_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Ctetramitiformis-hits.gff 
+miniprot GCA_001247695.2_ASM124769v2_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Ctetramitiformis-hits.trans 
 
-miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Psp-hits.gff
-miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Psp-hits.trans
+miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --gff > 1-Psp-hits.gff
+miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05  --trans > 1-Psp-hits.trans
 
-miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --gff > 1-Athaliana-hits.gff
-miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --trans > 1-Athaliana-hits.trans
+miniprot GCF_000001735.4_TAIR10.1_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --gff > 1-Athaliana-hits.gff
+miniprot GCF_000001735.4_TAIR10.1_genomic.fna \
+Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --trans > 1-Athaliana-hits.trans
 
 
 ######################################
@@ -241,41 +249,150 @@ awk '/^>/ {n++} END {print n+0, "Cymbomonas proteins"}' \
 # 
 # samtools index Pparkeae-TSA.sorted.bam
 
-###########################################################
-# Align the proteins to the genome contigs with minimap2
-###########################################################
+############################################
+# Align the proteins to the genome miniprot
+############################################
+
+# More stringent cutoffs for this mapping run compared to the earlier exploratory analysis
 
 miniprot -t 8 \
     --gff \
-    --outs 0.5 \
-    --outc 0.5 \
-    7-Pparkeae-SMT-contigs.fna \
+    GCA_018697155.1_Pparkeae1.0_genomic.fna \
     Pyramimonas-proteins.fasta \
     > 8-Pparkeae-neighbor-models.gff \
     2> 8-Pparkeae-neighbor-models.log
-    
+
 miniprot -t 8 \
     --gff \
-    --outs 0.5 \
-    --outc 0.5 \
-    7-Psp-SMT-contigs.fna \
+    GCA_979252865.1_ucPyrSpea1.1_genomic.fna \
     Pyramimonas-proteins.fasta \
     > 8-Psp-neighbor-models.gff \
     2> 8-Psp-neighbor-models.log
 
+
 miniprot -t 8 \
     --gff \
-    --outs 0.5 \
-    --outc 0.5 \
-    7-Ctetramitiformis-SMT-contigs.fna \
+    GCA_001247695.2_ASM124769v2_genomic.fna \
     Cymbomonas-proteins.fasta \
     > 8-Ctetramitiformis-neighbor-models.gff \
     2> 8-Ctetramitiformis-neighbor-models.log
 
+
+# Only keep lines from GFF file that match contigs (reduces file size)
+
+awk '
+FILENAME == ARGV[1] {
+    if ($0 ~ /^>/) {
+        id = $1
+        sub(/^>/, "", id)
+        contigs[id] = 1
+    }
+    next
+}
+FNR == 1 {print "##gff-version 3"}
+$0 !~ /^#/ && ($1 in contigs) {print}
+' 7-Pparkeae-SMT-contigs.fna \
+    8-Pparkeae-neighbor-models.gff \
+    > 8-Pparkeae-neighbor-models.selected-contigs.gff
+
+
+
+awk '
+FILENAME == ARGV[1] {
+    if ($0 ~ /^>/) {
+        id = $1
+        sub(/^>/, "", id)
+        contigs[id] = 1
+    }
+    next
+}
+FNR == 1 {print "##gff-version 3"}
+$0 !~ /^#/ && ($1 in contigs) {print}
+' 7-Psp-SMT-contigs.fna \
+    8-Psp-neighbor-models.gff \
+    > 8-Psp-neighbor-models.selected-contigs.gff
+
+
+awk '
+FILENAME == ARGV[1] {
+    if ($0 ~ /^>/) {
+        id = $1
+        sub(/^>/, "", id)
+        contigs[id] = 1
+    }
+    next
+}
+FNR == 1 {print "##gff-version 3"}
+$0 !~ /^#/ && ($1 in contigs) {print}
+' 7-Ctetramitiformis-SMT-contigs.fna \
+    8-Ctetramitiformis-neighbor-models.gff \
+    > 8-Ctetramitiformis-neighbor-models.selected-contigs.gff
+
+
+
+##########################################
+# Remove redundant proteins with gffread
+##########################################
+
+# remove miniprot’s ##PAF alignments
+
+awk '!/^##PAF/' \
+    8-Pparkeae-neighbor-models.gff \
+    > temp-Pparkeae-models.clean.gff
+
+awk '!/^##PAF/' \
+    8-Psp-neighbor-models.gff \
+    > temp-Psp-models.clean.gff
+
+awk '!/^##PAF/' \
+    8-Ctetramitiformis-neighbor-models.gff \
+    > temp-Ctetramitiformis-models.clean.gff
+
+# Collapse protein models with gffread
+gffread \
+    temp-Pparkeae-models.clean.gff \
+    -M -F \
+    -d 9-Pparkeae-duplicates.txt \
+    -o 9-Pparkeae-collapsed.gff
+
+gffread \
+    temp-Psp-models.clean.gff \
+    -M -F \
+    -d 9-Psp-duplicates.txt \
+    -o 9-Psp-collapsed.gff
+
+gffread \
+    temp-Ctetramitiformis-models.clean.gff \
+    -M -F \
+    -d 9-Ctetramitiformis-duplicates.txt \
+    -o 9-Ctetramitiformis-collapsed.gff
+
+# Extract protein sequences
+gffread \
+    9-Pparkeae-collapsed.gff \
+    -g 7-Pparkeae-SMT-contigs.fna \
+    -y 9-Pparkeae-collapsed.proteins.fasta
+
+gffread \
+    9-Psp-collapsed.gff \
+    -g 7-Psp-SMT-contigs.fna \
+    -y 9-Psp-collapsed.proteins.fasta
+
+gffread \
+    9-Ctetramitiformis-collapsed.gff \
+    -g 7-Ctetramitiformis-SMT-contigs.fna \
+    -y 9-Ctetramitiformis-collapsed.proteins.fasta
+    
 ############
 # Cleanup 
 ############
 
+# Remove large files
+
+rm 8-Ctetramitiformis-neighbor-models.gff
+rm 8-Psp-neighbor-models.gff
+rm 8-Pparkeae-neighbor-models.gff
+rm 7-Psp-SMT-contigs.fna
 rm Cymbomonas-proteins.fasta
 rm Pyramimonas-proteins.fasta
 rm GC*

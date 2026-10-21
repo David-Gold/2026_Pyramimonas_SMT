@@ -1,22 +1,22 @@
-[M::mp_ntseq_read@0.003*2.68] read 193681 bases in 3 contigs
-[M::mp_idx_build@0.003*2.61] 1516 blocks
-[M::mp_idx_build@0.009*2.00] collected syncmers
-[M::mp_idx_build@0.038*1.23] 122808 kmer-block pairs
-[M::mp_idx_print_stat] 108985 distinct k-mers; mean occ of infrequent k-mers: 1.13; 0 frequent k-mers accounting for 0 occurrences
-[M::worker_pipeline::1.132*7.47] mapped 3983 sequences
-[M::worker_pipeline::2.136*7.52] mapped 4196 sequences
-[M::worker_pipeline::3.365*7.23] mapped 4227 sequences
-[M::worker_pipeline::4.280*7.28] mapped 4343 sequences
-[M::worker_pipeline::5.220*7.22] mapped 4326 sequences
-[M::worker_pipeline::6.067*7.22] mapped 4566 sequences
-[M::worker_pipeline::6.770*7.18] mapped 4675 sequences
-[M::worker_pipeline::7.405*7.23] mapped 5060 sequences
-[M::worker_pipeline::8.443*7.25] mapped 4459 sequences
-[M::worker_pipeline::9.386*7.30] mapped 4439 sequences
-[M::worker_pipeline::10.311*7.31] mapped 4373 sequences
-[M::worker_pipeline::11.621*7.22] mapped 3911 sequences
-[M::worker_pipeline::12.709*7.20] mapped 3967 sequences
-[M::worker_pipeline::13.169*7.15] mapped 1249 sequences
+[M::mp_ntseq_read@1.421*1.00] read 914255959 bases in 35945 contigs
+[M::mp_idx_build@1.421*1.00] 7178504 blocks
+[M::mp_idx_build@5.719*6.19] collected syncmers
+[M::mp_idx_build@13.019*3.25] 565204670 kmer-block pairs
+[M::mp_idx_print_stat] 2389126 distinct k-mers; mean occ of infrequent k-mers: 236.19; 31 frequent k-mers accounting for 925807 occurrences
+[M::worker_pipeline::33.652*5.97] mapped 3983 sequences
+[M::worker_pipeline::53.045*6.68] mapped 4196 sequences
+[M::worker_pipeline::70.182*6.98] mapped 4227 sequences
+[M::worker_pipeline::88.042*7.10] mapped 4343 sequences
+[M::worker_pipeline::103.533*7.21] mapped 4326 sequences
+[M::worker_pipeline::119.106*7.30] mapped 4566 sequences
+[M::worker_pipeline::132.369*7.35] mapped 4675 sequences
+[M::worker_pipeline::145.073*7.39] mapped 5060 sequences
+[M::worker_pipeline::164.517*7.44] mapped 4459 sequences
+[M::worker_pipeline::181.815*7.48] mapped 4439 sequences
+[M::worker_pipeline::199.927*7.51] mapped 4373 sequences
+[M::worker_pipeline::217.500*7.53] mapped 3911 sequences
+[M::worker_pipeline::237.931*7.55] mapped 3967 sequences
+[M::worker_pipeline::244.219*7.55] mapped 1249 sequences
 [M::main] Version: 0.18-r281
-[M::main] CMD: miniprot -t 8 --gff --outs 0.5 --outc 0.5 7-Ctetramitiformis-SMT-contigs.fna Cymbomonas-proteins.fasta
-[M::main] Real time: 13.170 sec; CPU: 94.188 sec; Peak RSS: 0.870 GB
+[M::main] CMD: miniprot -t 8 --gff GCA_001247695.2_ASM124769v2_genomic.fna Cymbomonas-proteins.fasta
+[M::main] Real time: 244.221 sec; CPU: 1843.767 sec; Peak RSS: 6.341 GB
