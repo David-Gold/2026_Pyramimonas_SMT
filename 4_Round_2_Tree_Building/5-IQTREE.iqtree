@@ -1,0 +1,530 @@
+IQ-TREE 3.1.1 built Apr  8 2026
+
+Input file name: 4-Round2_SMT_Seqeunces.reduced.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 964875
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 107 sequences with 312 amino-acid sites
+Number of constant sites: 14 (= 4.48718% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 14 (= 4.48718% of all sites)
+Number of parsimony informative sites: 287
+Number of distinct site patterns: 311
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30190.5720 (s.e. 1105.3069)
+Unconstrained log-likelihood (without tree): -1790.4307
+Number of free parameters (#branches + #model parameters): 211
+Akaike information criterion (AIC) score: 60803.1440
+Corrected Akaike information criterion (AICc) score: 61697.7840
+Bayesian information criterion (BIC) score: 61592.9176
+
+Total tree length (sum of branch lengths): 23.5317
+Sum of internal branch lengths: 9.6499 (41.0083% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae
+|
+|                                                                     +--Amphiprora||MMETSP0725|TRINITY_DN11190_c0_g1_i1|1-1221-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae
+|                                                                  +--| (100)
+|                                                                  |  +--Entomoneis_sp_||MMETSP1443|TRINITY_DN10655_c0_g1_i1|105-1280-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+|                                                               +--| (100)
+|                                                               |  +--Amphora_coffeaeformis||MMETSP0316|TRINITY_DN190_c0_g1_i1|1101-1-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+|                                                           +---| (100)
+|                                                           |   |     +--Craspedostauros_australis||MMETSP1442|TRINITY_DN10879_c0_g1_i1|983-315-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Mastogloiales--family-Achnanthaceae
+|                                                           |   |  +--| (99)
+|                                                           |   |  |  +--Stauroneis_constricta||MMETSP1352|TRINITY_DN8644_c0_g2_i1|1141-197-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Stauroneidaceae
+|                                                           |   +--| (100)
+|                                                           |      |  +--Nitzschia_RCC80||MMETSP0014|TRINITY_DN8051_c0_g1_i1|1294-134-R|kingdom-Metazoa--phylum-Platyhelminthes--class-Monogenea--order-Capsalidea--family-Capsalidae
+|                                                           |      +--| (100)
+|                                                           |         +--Tryblionella_compressa||MMETSP0744|TRINITY_DN159_c0_g1_i1|252-1463-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                                                        +--| (60)
+|                                                        |  |  +---------Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN1382_c0_g1_i1|1247-81-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae
+|                                                        |  +--| (58)
+|                                                        |     +---Licmophora_paradoxa||MMETSP1360|TRINITY_DN5164_c0_g1_i1|1-1140-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Licmophorales--family-Licmophoraceae
+|                                                     +--| (52)
+|                                                     |  +-----Staurosira||MMETSP1361|TRINITY_DN5818_c0_g1_i1|1346-177-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae
+|                                                  +--| (53)
+|                                                  |  |           +--Attheya_septentrionalis||MMETSP1449|TRINITY_DN5397_c0_g1_i1|1264-41-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae
+|                                                  |  |        +--| (76)
+|                                                  |  |        |  |     +--Chaetoceros_affinis||MMETSP0090|TRINITY_DN4459_c0_g1_i1|1-1137-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|                                                  |  |        |  |  +--| (99)
+|                                                  |  |        |  |  |  |  +--Pseudo-nitzschia_delicatissima_B596||MMETSP0327|TRINITY_DN7752_c0_g1_i1|1-606-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                                                  |  |        |  |  |  +--| (100)
+|                                                  |  |        |  |  |     +-----Thalassionema_frauenfeldii||MMETSP0786|TRINITY_DN5112_c0_g1_i1|112-1299-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Thalassionematales--family-Thalassionemataceae
+|                                                  |  |        |  +--| (78)
+|                                                  |  |        |     |     +---Coscinodiscus_wailesii||MMETSP1066|TRINITY_DN23563_c1_g1_i1|147-1325-F|phylum-Bacillariophyta--class-Coscinodiscophyceae--order-Coscinodiscales--family-Coscinodiscaceae
+|                                                  |  |        |     |  +--| (80)
+|                                                  |  |        |     |  |  |     +--Cyclotella_meneghiniana||MMETSP1057|TRINITY_DN1982_c0_g1_i1|1-771-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                                  |  |        |     |  |  |  +--| (100)
+|                                                  |  |        |     |  |  |  |  |     +--Detonula_confervacea||MMETSP1058|TRINITY_DN9160_c0_g2_i2|1262-3-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                                  |  |        |     |  |  |  |  |  +--| (99)
+|                                                  |  |        |     |  |  |  |  |  |  +--Thalassiosira_antarctica||MMETSP0903|TRINITY_DN18799_c0_g1_i1|1737-202-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                                  |  |        |     |  |  |  |  +--| (99)
+|                                                  |  |        |     |  |  |  |     +--Thalassiosira_NH16||MMETSP1071|TRINITY_DN9793_c0_g1_i1|118-1518-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                                  |  |        |     |  |  +--| (86)
+|                                                  |  |        |     |  |     +----Proboscia_alata_PI-D3||MMETSP0174|TRINITY_DN20692_c0_g1_i1|1237-14-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Probosciales--family-Probosciaceae
+|                                                  |  |        |     +--| (87)
+|                                                  |  |        |        +---Stephanopyxis_turris||MMETSP0794|TRINITY_DN29558_c0_g1_i1|70-1329-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|                                                  |  |     +--| (79)
+|                                                  |  |     |  |  +--Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN14232_c0_g1_i1|1403-219-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|                                                  |  |     |  +--| (100)
+|                                                  |  |     |     +--Helicotheca_tamesis||MMETSP1171|TRINITY_DN2711_c0_g1_i1|1295-129-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|                                                  |  |  +--| (90)
+|                                                  |  |  |  +---Odontella_aurita_isolate_1302-5||MMETSP0015|TRINITY_DN23122_c0_g1_i1|1582-353-R|kingdom-Metazoa--phylum-Arthropoda--class-Collembola--order-Poduromorpha--family-Odontellidae
+|                                                  |  +--| (91)
+|                                                  |     |  +--Extubocellulus_spinifer||MMETSP0699|TRINITY_DN9332_c3_g2_i1|1819-581-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae
+|                                                  |     +--| (100)
+|                                                  |        +--Minutocellus_polymorphus||MMETSP1434|TRINITY_DN10808_c0_g2_i2|1376-171-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae
+|                                               +--| (53)
+|                                               |  |  +--Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN1632_c0_g1_i1|139-1323-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|                                               |  +--| (100)
+|                                               |     +--Asterionellopsis_glacialis||MMETSP0713|TRINITY_DN1092_c0_g1_i1|878-54-R|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|                                            +--| (59)
+|                                            |  +----Synedropsis_cf__recta||MMETSP1176|TRINITY_DN8692_c1_g2_i1|1-1242-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Fragilariales--family-Fragilariaceae
+|                                         +--| (59)
+|                                         |  +----Grammatophora_oceanica||MMETSP0009|TRINITY_DN7343_c0_g1_i1|1260-220-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Rhabdonematales--family-Grammatophoraceae
+|                                      +--| (55)
+|                                      |  |  +-----Astrosyne_radiata_13vi08-1A||MMETSP0418|TRINITY_DN16231_c0_g1_i1|1344-151-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Cyclophorales--family-Cyclophoraceae
+|                                      |  +--| (64)
+|                                      |     +-----------Striatella_unipunctata||MMETSP0800|TRINITY_DN1895_c0_g1_i1|1202-54-R|kingdom-Metazoa--phylum-Arthropoda--class-Insecta--order-Lepidoptera--family-Erebidae
+|                                   +--| (92)
+|                                   |  +--------Eucampia_antarctica||MMETSP1437|TRINITY_DN15503_c11_g2_i1|744-100-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae
+|                              +----| (100)
+|                              |    |                     +--Aureococcus_anophagefferens||MMETSP0917|TRINITY_DN11620_c0_g1_i1|1230-67-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                              |    |                  +--| (98)
+|                              |    |                  |  +--Pelagococcus_subviridis||MMETSP0883|TRINITY_DN10938_c0_g1_i1|1190-60-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                              |    |               +--| (100)
+|                              |    |               |  +--Pelagomonas_calceolata||MMETSP0889|TRINITY_DN14302_c0_g1_i1|1-1194-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                              |    |            +--| (100)
+|                              |    |            |  |     +--Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5969_c0_g1_i1|2-1183-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|                              |    |            |  |  +--| (100)
+|                              |    |            |  |  |  +--Chrysoreinhardia||MMETSP1164|TRINITY_DN7427_c0_g1_i1|2-979-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|                              |    |            |  +--| (98)
+|                              |    |            |     +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN7031_c0_g1_i1|2-1216-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|                              |    |         +--| (94)
+|                              |    |         |  |     +------Polarella_glacialis||CAE8616630.1|class-Dinophyceae--order-Suessiales--family-Suessiaceae
+|                              |    |         |  |  +--| (78)
+|                              |    |         |  |  |  |  +--Prorocentrum_cordatum||CAK0851277.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae
+|                              |    |         |  |  |  +--| (100)
+|                              |    |         |  |  |     +--Prorocentrum_cordatum||CAK0882570.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae
+|                              |    |         |  +--| (100)
+|                              |    |         |     |  +--Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN12934_c0_g1_i1|1307-93-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                              |    |         |     +--| (100)
+|                              |    |         |        +--Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN59923_c0_g1_i1|3-1211-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                              |    |      +--| (100)
+|                              |    |      |  |        +--Dictyocha_speculum||MMETSP1174|TRINITY_DN5134_c0_g1_i1|1537-404-R|class-Dictyochophyceae--order-Dictyochales--family-Dictyochaceae
+|                              |    |      |  |     +--| (99)
+|                              |    |      |  |     |  +--Rhizochromulina_marina||MMETSP1173|TRINITY_DN9494_c0_g1_i1|3-1121-F|class-Dictyochophyceae--order-Rhizochromulinales
+|                              |    |      |  |  +--| (99)
+|                              |    |      |  |  |  +---Pteridomonas_danica_PT||MMETSP0101|TRINITY_DN17144_c0_g2_i1|1112-3-R|class-Dictyochophyceae--order-Pedinellales
+|                              |    |      |  +--| (100)
+|                              |    |      |     +--Florenciella_parvula||MMETSP1344|TRINITY_DN17434_c0_g1_i4|363-1550-F|class-Dictyochophyceae--order-Florenciellales
+|                              |    |  +---| (100)
+|                              |    |  |   +-----Cymbomonas_tetramitiformis||KAK3289553.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                              |    +--| (73)
+|                              |       +-------Stephanopyxis_turris||MMETSP0794|TRINITY_DN6842_c0_g1_i1|1458-34-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|                           +--| (82)
+|                           |  |            +--Pyramimonas_parkeae||NHOP01000835|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                           |  |  +---------| (100)
+|                           |  |  |         +--Pyramimonas_sp||OZ409771|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                           |  +--| (67)
+|                           |     +------------Symbiodinium_sp._KB8||CAE7612171.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|                        +--| (59)
+|                        |  |  +------------------Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida
+|                        |  +--| (99)
+|                        |     |  +-------Chromera_velia||CEM40917.1|family-Chromeraceae
+|                        |     +--| (74)
+|                        |        +------------Vitrella_brassicaformis||CEL97673.1|family-Vitrellaceae
+|                     +--| (36)
+|                     |  |            +---Cymbomonas_tetramitiformis||KAK3263259.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                     |  +------------| (100)
+|                     |               +---Pyramimonas_parkeae||NHOP01001249|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                  +--| (64)
+|                  |  +--------Staurosira||MMETSP1361|TRINITY_DN7729_c0_g1_i1|886-8-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae
+|           +------| (100)
+|           |      |                                 +--Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                              +--| (99)
+|           |      |                              |  |  +--Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                              |  +--| (99)
+|           |      |                              |     +--Pelagomonas_calceolata||MMETSP0888|TRINITY_DN2774_c0_g2_i1|1446-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                           +--| (100)
+|           |      |                           |  +--Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales
+|           |      |     +---------------------| (100)
+|           |      |     |                     |                  +--Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|           |      |     |                     |               +--| (94)
+|           |      |     |                     |               |  +--uncultured_Pelagophyceae||CAI0242190.1|class-Pelagophyceae
+|           |      |     |                     |            +--| (90)
+|           |      |     |                     |            |  +--Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|           |      |     |                     |         +--| (92)
+|           |      |     |                     |         |  |  +**Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|           |      |     |                     |         |  +--| (100)
+|           |      |     |                     |         |     +**uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae
+|           |      |     |                     |  +------| (100)
+|           |      |     |                     |  |      +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|           |      |     |                     +--| (75)
+|           |      |     |                        |  +--Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|           |      |     |                        +--| (89)
+|           |      |     |                           +--Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|           |      +-----| (100)
+|           |            |                  +--Durusdinium_trenchii||CAK9006285.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |               +--| (90)
+|           |            |               |  |     +**Symbiodinium_microadriaticum||OLP85101.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |               |  |  +--| (100)
+|           |            |               |  |  |  +--Symbiodinium_necroappetens||CAE7376308.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |               |  +--| (100)
+|           |            |               |     +--Symbiodinium_pilosum||CAE7638357.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |  +------------| (100)
+|           |            |  |            +--Effrenium_voratum||CAJ1428667.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            +--| (98)
+|           |               |        +--Perkinsus_chesapeaki||CAO6007542.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |               |     +--| (100)
+|           |               |     |  |     +--Perkinsus_marinus_ATCC_50983||XP_002776821.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |               |     |  |  +--| (100)
+|           |               |     |  |  |  +--Perkinsus_marinus||CAO6021164.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |               |     |  +--| (100)
+|           |               |     |     +--Perkinsus_olseni||CAO6000954.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |               +-----| (100)
+|           |                     +--Perkinsus_chesapeaki||KAF4677673.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|        +--| (79)
+|        |  +------Symbiodinium_microadriaticum||CAE7659762.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|     +--| (100)
+|     |  |         +--Aureococcus_anophagefferens||MMETSP0914|TRINITY_DN9800_c0_g1_i1|1463-84-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|     |  |      +--| (98)
+|     |  |      |  |     +--Aureoumbra_lagunensis||MMETSP0892|TRINITY_DN10256_c0_g1_i1|2289-1009-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|     |  |      |  |  +--| (95)
+|     |  |      |  |  |  |     +**Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |  |  |  |  +--| (100)
+|     |  |      |  |  |  |  |  +**Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |  |  |  +--| (83)
+|     |  |      |  |  |     +--uncultured_Pelagophyceae||CAH9876374.1|class-Pelagophyceae
+|     |  |      |  +--| (98)
+|     |  |      |     |  +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN9930_c1_g2_i1|2433-1198-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |     +--| (100)
+|     |  |      |        |  +**Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|     |  |      |        +--| (100)
+|     |  |      |           +**uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae
+|     |  |   +--| (87)
+|     |  |   |  +--Pelagococcus_subviridis||MMETSP0882|TRINITY_DN11022_c0_g1_i1|114-1532-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|     |  +---| (100)
+|     |      +--Pelagomonas_calceolata||MMETSP0886|TRINITY_DN11304_c0_g1_i1|3-1313-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|  +--| (61)
+|  |  +--Amphora_coffeaeformis||MMETSP0316|TRINITY_DN11131_c0_g1_i1|1239-34-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
++--| (100)
+|  |  +--Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN589_c0_g2_i1|2-1261-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|  +--| (73)
+|     |           +--Attheya_septentrionalis||MMETSP1449|TRINITY_DN7904_c1_g1_i1|1488-289-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae
+|     |        +--| (33)
+|     |        |  |  +--Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN15607_c0_g1_i1|1677-472-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|     |        |  +--| (100)
+|     |        |     +--Helicotheca_tamesis||MMETSP1171|TRINITY_DN7977_c0_g1_i1|1569-364-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|     |     +--| (37)
+|     |     |  +--Chaetoceros_dichaeta||MMETSP1447|TRINITY_DN1755_c0_g1_i1|1500-298-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|     |  +--| (68)
+|     |  |  |     +--Detonula_confervacea||MMETSP1058|TRINITY_DN6560_c0_g1_i1|105-1334-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     |  |  |  +--| (100)
+|     |  |  |  |  +--Thalassiosira_antarctica||MMETSP0903|TRINITY_DN13392_c1_g1_i1|203-1426-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     |  |  +--| (100)
+|     |  |     +--Skeletonema_costatum_1716||MMETSP0013|TRINITY_DN7628_c0_g1_i1|1367-153-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     +--| (73)
+|        |  +--Chaetoceros_affinis||MMETSP0090|TRINITY_DN6463_c8_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|        +--| (37)
+|           |     +----Eucampia_antarctica||MMETSP1437|TRINITY_DN3910_c0_g2_i1|867-151-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae
+|           |  +--| (29)
+|           |  |  +--Stephanopyxis_turris||MMETSP0794|TRINITY_DN35135_c0_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|           +--| (37)
+|              +--Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN3778_c0_g1_i1|1550-315-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae
+|
++--Entomoneis_sp_||MMETSP1443|TRINITY_DN5805_c0_g1_i1|1625-444-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+
+Tree in newick format:
+
+(Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae:0.0347328582,(((((((((((((((((((((Amphiprora||MMETSP0725|TRINITY_DN11190_c0_g1_i1|1-1221-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae:0.0358733207,Entomoneis_sp_||MMETSP1443|TRINITY_DN10655_c0_g1_i1|105-1280-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0424241089)100:0.0968342869,Amphora_coffeaeformis||MMETSP0316|TRINITY_DN190_c0_g1_i1|1101-1-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.1267479791)100:0.0998606178,((Craspedostauros_australis||MMETSP1442|TRINITY_DN10879_c0_g1_i1|983-315-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Mastogloiales--family-Achnanthaceae:0.1291293703,Stauroneis_constricta||MMETSP1352|TRINITY_DN8644_c0_g2_i1|1141-197-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Stauroneidaceae:0.1426520653)99:0.0803015543,(Nitzschia_RCC80||MMETSP0014|TRINITY_DN8051_c0_g1_i1|1294-134-R|kingdom-Metazoa--phylum-Platyhelminthes--class-Monogenea--order-Capsalidea--family-Capsalidae:0.1319780912,Tryblionella_compressa||MMETSP0744|TRINITY_DN159_c0_g1_i1|252-1463-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0714759370)100:0.0903781553)100:0.1335403718)100:0.1514043007,(Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN1382_c0_g1_i1|1247-81-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae:0.3783658415,Licmophora_paradoxa||MMETSP1360|TRINITY_DN5164_c0_g1_i1|1-1140-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Licmophorales--family-Licmophoraceae:0.1833594800)58:0.0700582695)60:0.0700714516,Staurosira||MMETSP1361|TRINITY_DN5818_c0_g1_i1|1346-177-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae:0.2372981527)52:0.0337666559,((((Attheya_septentrionalis||MMETSP1449|TRINITY_DN5397_c0_g1_i1|1264-41-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae:0.1487476442,((Chaetoceros_affinis||MMETSP0090|TRINITY_DN4459_c0_g1_i1|1-1137-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.0770984073,(Pseudo-nitzschia_delicatissima_B596||MMETSP0327|TRINITY_DN7752_c0_g1_i1|1-606-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0569428466,Thalassionema_frauenfeldii||MMETSP0786|TRINITY_DN5112_c0_g1_i1|112-1299-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Thalassionematales--family-Thalassionemataceae:0.2563343743)100:0.0623739353)99:0.0452655853,((Coscinodiscus_wailesii||MMETSP1066|TRINITY_DN23563_c1_g1_i1|147-1325-F|phylum-Bacillariophyta--class-Coscinodiscophyceae--order-Coscinodiscales--family-Coscinodiscaceae:0.1846543921,((Cyclotella_meneghiniana||MMETSP1057|TRINITY_DN1982_c0_g1_i1|1-771-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.1348797706,((Detonula_confervacea||MMETSP1058|TRINITY_DN9160_c0_g2_i2|1262-3-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0360929349,Thalassiosira_antarctica||MMETSP0903|TRINITY_DN18799_c0_g1_i1|1737-202-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0483085921)99:0.0058834184,Thalassiosira_NH16||MMETSP1071|TRINITY_DN9793_c0_g1_i1|118-1518-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0442881853)99:0.0547316850)100:0.1217207176,Proboscia_alata_PI-D3||MMETSP0174|TRINITY_DN20692_c0_g1_i1|1237-14-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Probosciales--family-Probosciaceae:0.2114847294)86:0.0435780873)80:0.0560716973,Stephanopyxis_turris||MMETSP0794|TRINITY_DN29558_c0_g1_i1|70-1329-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.1674458528)87:0.0272878955)78:0.0304967361)76:0.0207250870,(Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN14232_c0_g1_i1|1403-219-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0413001417,Helicotheca_tamesis||MMETSP1171|TRINITY_DN2711_c0_g1_i1|1295-129-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0634688993)100:0.0653873230)79:0.0348739913,Odontella_aurita_isolate_1302-5||MMETSP0015|TRINITY_DN23122_c0_g1_i1|1582-353-R|kingdom-Metazoa--phylum-Arthropoda--class-Collembola--order-Poduromorpha--family-Odontellidae:0.1508175686)90:0.0348459077,(Extubocellulus_spinifer||MMETSP0699|TRINITY_DN9332_c3_g2_i1|1819-581-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae:0.0549698736,Minutocellus_polymorphus||MMETSP1434|TRINITY_DN10808_c0_g2_i2|1376-171-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae:0.0488282902)100:0.0899927911)91:0.0286620173)53:0.0376923556,(Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN1632_c0_g1_i1|139-1323-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0763109618,Asterionellopsis_glacialis||MMETSP0713|TRINITY_DN1092_c0_g1_i1|878-54-R|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0833558265)100:0.0955228153)53:0.0386190967,Synedropsis_cf__recta||MMETSP1176|TRINITY_DN8692_c1_g2_i1|1-1242-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Fragilariales--family-Fragilariaceae:0.1886040129)59:0.0602013755,Grammatophora_oceanica||MMETSP0009|TRINITY_DN7343_c0_g1_i1|1260-220-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Rhabdonematales--family-Grammatophoraceae:0.2161281725)59:0.0405319461,(Astrosyne_radiata_13vi08-1A||MMETSP0418|TRINITY_DN16231_c0_g1_i1|1344-151-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Cyclophorales--family-Cyclophoraceae:0.2625787786,Striatella_unipunctata||MMETSP0800|TRINITY_DN1895_c0_g1_i1|1202-54-R|kingdom-Metazoa--phylum-Arthropoda--class-Insecta--order-Lepidoptera--family-Erebidae:0.4874789728)64:0.1057830855)55:0.0548493045,Eucampia_antarctica||MMETSP1437|TRINITY_DN15503_c11_g2_i1|744-100-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae:0.3450384389)92:0.0774665721,(((((((Aureococcus_anophagefferens||MMETSP0917|TRINITY_DN11620_c0_g1_i1|1230-67-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0748108997,Pelagococcus_subviridis||MMETSP0883|TRINITY_DN10938_c0_g1_i1|1190-60-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0660010990)98:0.0284909355,Pelagomonas_calceolata||MMETSP0889|TRINITY_DN14302_c0_g1_i1|1-1194-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0587382715)100:0.0628772194,((Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5969_c0_g1_i1|2-1183-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.1468782290,Chrysoreinhardia||MMETSP1164|TRINITY_DN7427_c0_g1_i1|2-979-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0963221820)100:0.0803414038,Chrysocystis_fragilis||MMETSP1165|TRINITY_DN7031_c0_g1_i1|2-1216-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.1208625679)98:0.0617722115)100:0.1127651478,((Polarella_glacialis||CAE8616630.1|class-Dinophyceae--order-Suessiales--family-Suessiaceae:0.2723365806,(Prorocentrum_cordatum||CAK0851277.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae:0.0981977916,Prorocentrum_cordatum||CAK0882570.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae:0.0852723731)100:0.0910097012)78:0.0252220615,(Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN12934_c0_g1_i1|1307-93-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.1167264119,Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN59923_c0_g1_i1|3-1211-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0971009461)100:0.0703602542)100:0.0701323944)94:0.0392485648,(((Dictyocha_speculum||MMETSP1174|TRINITY_DN5134_c0_g1_i1|1537-404-R|class-Dictyochophyceae--order-Dictyochales--family-Dictyochaceae:0.1357574798,Rhizochromulina_marina||MMETSP1173|TRINITY_DN9494_c0_g1_i1|3-1121-F|class-Dictyochophyceae--order-Rhizochromulinales:0.1448911386)99:0.0717121133,Pteridomonas_danica_PT||MMETSP0101|TRINITY_DN17144_c0_g2_i1|1112-3-R|class-Dictyochophyceae--order-Pedinellales:0.1515840259)99:0.0382067733,Florenciella_parvula||MMETSP1344|TRINITY_DN17434_c0_g1_i4|363-1550-F|class-Dictyochophyceae--order-Florenciellales:0.1425680702)100:0.0836881697)100:0.1157165441,Cymbomonas_tetramitiformis||KAK3289553.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.2422091523)100:0.1627374216,Stephanopyxis_turris||MMETSP0794|TRINITY_DN6842_c0_g1_i1|1458-34-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.3152359844)73:0.0504935834)100:0.2138184342,((Pyramimonas_parkeae||NHOP01000835|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.0942851687,Pyramimonas_sp||OZ409771|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1428583191)100:0.3811592292,Symbiodinium_sp._KB8||CAE7612171.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.5040309208)67:0.0704910106)82:0.0805211282,(Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida:0.7212805419,(Chromera_velia||CEM40917.1|family-Chromeraceae:0.3347310248,Vitrella_brassicaformis||CEL97673.1|family-Vitrellaceae:0.5156984336)74:0.1166657766)99:0.1261997695)59:0.0675785544,(Cymbomonas_tetramitiformis||KAK3263259.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1852209774,Pyramimonas_parkeae||NHOP01001249|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1743554040)100:0.4959761562)36:0.0728440975,Staurosira||MMETSP1361|TRINITY_DN7729_c0_g1_i1|886-8-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae:0.3686791130)64:0.0654289383,((((Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0543292410,(Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0482498587,Pelagomonas_calceolata||MMETSP0888|TRINITY_DN2774_c0_g2_i1|1446-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0560521828)99:0.0319811378)99:0.0473929791,Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales:0.1111674839)100:0.0871570494,(((((Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0691351667,uncultured_Pelagophyceae||CAI0242190.1|class-Pelagophyceae:0.1267805997)94:0.0310264223,Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0934293109)90:0.0254039235,(Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0000010000,uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae:0.0000010000)100:0.0352066385)92:0.0426511444,Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0599716935)100:0.2891628373,(Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.0620275651,Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1078677318)89:0.1203934496)75:0.0775795065)100:0.8416189748,(((Durusdinium_trenchii||CAK9006285.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0883910462,((Symbiodinium_microadriaticum||OLP85101.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0000024061,Symbiodinium_necroappetens||CAE7376308.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0246244111)100:0.0322429941,Symbiodinium_pilosum||CAE7638357.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0226684605)100:0.0689468433)90:0.0417414178,Effrenium_voratum||CAJ1428667.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0646995898)100:0.5113791432,((Perkinsus_chesapeaki||CAO6007542.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0603674647,((Perkinsus_marinus_ATCC_50983||XP_002776821.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0136975468,Perkinsus_marinus||CAO6021164.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0097163216)100:0.0689505830,Perkinsus_olseni||CAO6000954.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0286670010)100:0.0830660946)100:0.0826933248,Perkinsus_chesapeaki||KAF4677673.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.1218625087)100:0.2470873208)98:0.1483922829)100:0.2287690260)100:0.2690745044,Symbiodinium_microadriaticum||CAE7659762.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.2750705297)79:0.0651828461,(((Aureococcus_anophagefferens||MMETSP0914|TRINITY_DN9800_c0_g1_i1|1463-84-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0573338378,((Aureoumbra_lagunensis||MMETSP0892|TRINITY_DN10256_c0_g1_i1|2289-1009-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0829989862,((Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0000010000,Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0000010000)100:0.0640652452,uncultured_Pelagophyceae||CAH9876374.1|class-Pelagophyceae:0.1308800488)83:0.0355691071)95:0.0350080157,(Chrysocystis_fragilis||MMETSP1165|TRINITY_DN9930_c1_g2_i1|2433-1198-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0421929640,(Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0000010000,uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae:0.0000010000)100:0.1115441785)100:0.0607553138)98:0.0622666510)98:0.0453156094,Pelagococcus_subviridis||MMETSP0882|TRINITY_DN11022_c0_g1_i1|114-1532-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0284255295)87:0.0287415460,Pelagomonas_calceolata||MMETSP0886|TRINITY_DN11304_c0_g1_i1|3-1313-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0736056886)100:0.1738845604)100:0.1187299996,Amphora_coffeaeformis||MMETSP0316|TRINITY_DN11131_c0_g1_i1|1239-34-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0785885800)61:0.0496603942,(Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN589_c0_g2_i1|2-1261-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0737220971,((((Attheya_septentrionalis||MMETSP1449|TRINITY_DN7904_c1_g1_i1|1488-289-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae:0.1107310958,(Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN15607_c0_g1_i1|1677-472-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.1104606091,Helicotheca_tamesis||MMETSP1171|TRINITY_DN7977_c0_g1_i1|1569-364-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0764532313)100:0.1268586942)33:0.0363021995,Chaetoceros_dichaeta||MMETSP1447|TRINITY_DN1755_c0_g1_i1|1500-298-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.1212520984)37:0.0237129966,((Detonula_confervacea||MMETSP1058|TRINITY_DN6560_c0_g1_i1|105-1334-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0636686787,Thalassiosira_antarctica||MMETSP0903|TRINITY_DN13392_c1_g1_i1|203-1426-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0594985278)100:0.1002666928,Skeletonema_costatum_1716||MMETSP0013|TRINITY_DN7628_c0_g1_i1|1367-153-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0685773217)100:0.0682654513)68:0.0387446374,(Chaetoceros_affinis||MMETSP0090|TRINITY_DN6463_c8_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.1332071571,((Eucampia_antarctica||MMETSP1437|TRINITY_DN3910_c0_g2_i1|867-151-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae:0.1968361971,Stephanopyxis_turris||MMETSP0794|TRINITY_DN35135_c0_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.1454954150)29:0.0179895719,Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN3778_c0_g1_i1|1550-315-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae:0.1462255387)37:0.0479350475)37:0.0315223996)73:0.0536549354)73:0.0489951254)100:0.0896382490,Entomoneis_sp_||MMETSP1443|TRINITY_DN5805_c0_g1_i1|1625-444-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0661514894);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30194.069763
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae
+|
+|                                                                  +--Amphiprora||MMETSP0725|TRINITY_DN11190_c0_g1_i1|1-1221-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae
+|                                                               +--| (100)
+|                                                               |  +--Entomoneis_sp_||MMETSP1443|TRINITY_DN10655_c0_g1_i1|105-1280-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+|                                                            +--| (100)
+|                                                            |  +--Amphora_coffeaeformis||MMETSP0316|TRINITY_DN190_c0_g1_i1|1101-1-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+|                                                        +---| (100)
+|                                                        |   |     +--Craspedostauros_australis||MMETSP1442|TRINITY_DN10879_c0_g1_i1|983-315-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Mastogloiales--family-Achnanthaceae
+|                                                        |   |  +--| (99)
+|                                                        |   |  |  +--Stauroneis_constricta||MMETSP1352|TRINITY_DN8644_c0_g2_i1|1141-197-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Stauroneidaceae
+|                                                        |   +--| (100)
+|                                                        |      |  +--Nitzschia_RCC80||MMETSP0014|TRINITY_DN8051_c0_g1_i1|1294-134-R|kingdom-Metazoa--phylum-Platyhelminthes--class-Monogenea--order-Capsalidea--family-Capsalidae
+|                                                        |      +--| (100)
+|                                                        |         +--Tryblionella_compressa||MMETSP0744|TRINITY_DN159_c0_g1_i1|252-1463-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                                                     +--| (60)
+|                                                     |  |  +---------Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN1382_c0_g1_i1|1247-81-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae
+|                                                     |  +--| (58)
+|                                                     |     +---Licmophora_paradoxa||MMETSP1360|TRINITY_DN5164_c0_g1_i1|1-1140-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Licmophorales--family-Licmophoraceae
+|                                                  +--| (52)
+|                                                  |  +-----Staurosira||MMETSP1361|TRINITY_DN5818_c0_g1_i1|1346-177-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae
+|                                               +--| (53)
+|                                               |  |           +--Attheya_septentrionalis||MMETSP1449|TRINITY_DN5397_c0_g1_i1|1264-41-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae
+|                                               |  |        +--| (76)
+|                                               |  |        |  |     +--Chaetoceros_affinis||MMETSP0090|TRINITY_DN4459_c0_g1_i1|1-1137-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|                                               |  |        |  |  +--| (99)
+|                                               |  |        |  |  |  |  +--Pseudo-nitzschia_delicatissima_B596||MMETSP0327|TRINITY_DN7752_c0_g1_i1|1-606-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                                               |  |        |  |  |  +--| (100)
+|                                               |  |        |  |  |     +-----Thalassionema_frauenfeldii||MMETSP0786|TRINITY_DN5112_c0_g1_i1|112-1299-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Thalassionematales--family-Thalassionemataceae
+|                                               |  |        |  +--| (78)
+|                                               |  |        |     |     +---Coscinodiscus_wailesii||MMETSP1066|TRINITY_DN23563_c1_g1_i1|147-1325-F|phylum-Bacillariophyta--class-Coscinodiscophyceae--order-Coscinodiscales--family-Coscinodiscaceae
+|                                               |  |        |     |  +--| (80)
+|                                               |  |        |     |  |  |     +--Cyclotella_meneghiniana||MMETSP1057|TRINITY_DN1982_c0_g1_i1|1-771-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                               |  |        |     |  |  |  +--| (100)
+|                                               |  |        |     |  |  |  |  |     +--Detonula_confervacea||MMETSP1058|TRINITY_DN9160_c0_g2_i2|1262-3-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                               |  |        |     |  |  |  |  |  +--| (99)
+|                                               |  |        |     |  |  |  |  |  |  +--Thalassiosira_antarctica||MMETSP0903|TRINITY_DN18799_c0_g1_i1|1737-202-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                               |  |        |     |  |  |  |  +--| (99)
+|                                               |  |        |     |  |  |  |     +--Thalassiosira_NH16||MMETSP1071|TRINITY_DN9793_c0_g1_i1|118-1518-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|                                               |  |        |     |  |  +--| (86)
+|                                               |  |        |     |  |     +----Proboscia_alata_PI-D3||MMETSP0174|TRINITY_DN20692_c0_g1_i1|1237-14-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Probosciales--family-Probosciaceae
+|                                               |  |        |     +--| (87)
+|                                               |  |        |        +---Stephanopyxis_turris||MMETSP0794|TRINITY_DN29558_c0_g1_i1|70-1329-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|                                               |  |     +--| (79)
+|                                               |  |     |  |  +--Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN14232_c0_g1_i1|1403-219-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|                                               |  |     |  +--| (100)
+|                                               |  |     |     +--Helicotheca_tamesis||MMETSP1171|TRINITY_DN2711_c0_g1_i1|1295-129-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|                                               |  |  +--| (90)
+|                                               |  |  |  +---Odontella_aurita_isolate_1302-5||MMETSP0015|TRINITY_DN23122_c0_g1_i1|1582-353-R|kingdom-Metazoa--phylum-Arthropoda--class-Collembola--order-Poduromorpha--family-Odontellidae
+|                                               |  +--| (91)
+|                                               |     |  +--Extubocellulus_spinifer||MMETSP0699|TRINITY_DN9332_c3_g2_i1|1819-581-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae
+|                                               |     +--| (100)
+|                                               |        +--Minutocellus_polymorphus||MMETSP1434|TRINITY_DN10808_c0_g2_i2|1376-171-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae
+|                                            +--| (53)
+|                                            |  |  +--Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN1632_c0_g1_i1|139-1323-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|                                            |  +--| (100)
+|                                            |     +--Asterionellopsis_glacialis||MMETSP0713|TRINITY_DN1092_c0_g1_i1|878-54-R|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|                                         +--| (59)
+|                                         |  +----Synedropsis_cf__recta||MMETSP1176|TRINITY_DN8692_c1_g2_i1|1-1242-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Fragilariales--family-Fragilariaceae
+|                                      +--| (59)
+|                                      |  +----Grammatophora_oceanica||MMETSP0009|TRINITY_DN7343_c0_g1_i1|1260-220-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Rhabdonematales--family-Grammatophoraceae
+|                                   +--| (55)
+|                                   |  |  +-----Astrosyne_radiata_13vi08-1A||MMETSP0418|TRINITY_DN16231_c0_g1_i1|1344-151-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Cyclophorales--family-Cyclophoraceae
+|                                   |  +--| (64)
+|                                   |     +-----------Striatella_unipunctata||MMETSP0800|TRINITY_DN1895_c0_g1_i1|1202-54-R|kingdom-Metazoa--phylum-Arthropoda--class-Insecta--order-Lepidoptera--family-Erebidae
+|                                +--| (92)
+|                                |  +--------Eucampia_antarctica||MMETSP1437|TRINITY_DN15503_c11_g2_i1|744-100-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae
+|                           +----| (100)
+|                           |    |                     +--Aureococcus_anophagefferens||MMETSP0917|TRINITY_DN11620_c0_g1_i1|1230-67-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                           |    |                  +--| (98)
+|                           |    |                  |  +--Pelagococcus_subviridis||MMETSP0883|TRINITY_DN10938_c0_g1_i1|1190-60-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                           |    |               +--| (100)
+|                           |    |               |  +--Pelagomonas_calceolata||MMETSP0889|TRINITY_DN14302_c0_g1_i1|1-1194-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|                           |    |            +--| (100)
+|                           |    |            |  |     +--Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5969_c0_g1_i1|2-1183-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|                           |    |            |  |  +--| (100)
+|                           |    |            |  |  |  +--Chrysoreinhardia||MMETSP1164|TRINITY_DN7427_c0_g1_i1|2-979-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|                           |    |            |  +--| (98)
+|                           |    |            |     +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN7031_c0_g1_i1|2-1216-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|                           |    |         +--| (94)
+|                           |    |         |  |     +------Polarella_glacialis||CAE8616630.1|class-Dinophyceae--order-Suessiales--family-Suessiaceae
+|                           |    |         |  |  +--| (78)
+|                           |    |         |  |  |  |  +--Prorocentrum_cordatum||CAK0851277.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae
+|                           |    |         |  |  |  +--| (100)
+|                           |    |         |  |  |     +--Prorocentrum_cordatum||CAK0882570.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae
+|                           |    |         |  +--| (100)
+|                           |    |         |     |  +--Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN12934_c0_g1_i1|1307-93-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                           |    |         |     +--| (100)
+|                           |    |         |        +--Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN59923_c0_g1_i1|3-1211-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae
+|                           |    |      +--| (100)
+|                           |    |      |  |        +--Dictyocha_speculum||MMETSP1174|TRINITY_DN5134_c0_g1_i1|1537-404-R|class-Dictyochophyceae--order-Dictyochales--family-Dictyochaceae
+|                           |    |      |  |     +--| (99)
+|                           |    |      |  |     |  +--Rhizochromulina_marina||MMETSP1173|TRINITY_DN9494_c0_g1_i1|3-1121-F|class-Dictyochophyceae--order-Rhizochromulinales
+|                           |    |      |  |  +--| (99)
+|                           |    |      |  |  |  +---Pteridomonas_danica_PT||MMETSP0101|TRINITY_DN17144_c0_g2_i1|1112-3-R|class-Dictyochophyceae--order-Pedinellales
+|                           |    |      |  +--| (100)
+|                           |    |      |     +--Florenciella_parvula||MMETSP1344|TRINITY_DN17434_c0_g1_i4|363-1550-F|class-Dictyochophyceae--order-Florenciellales
+|                           |    |  +---| (100)
+|                           |    |  |   +-----Cymbomonas_tetramitiformis||KAK3289553.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                           |    +--| (73)
+|                           |       +-------Stephanopyxis_turris||MMETSP0794|TRINITY_DN6842_c0_g1_i1|1458-34-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|                        +--| (82)
+|                        |  |            +--Pyramimonas_parkeae||NHOP01000835|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                        |  |  +---------| (100)
+|                        |  |  |         +--Pyramimonas_sp||OZ409771|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                        |  +--| (67)
+|                        |     +------------Symbiodinium_sp._KB8||CAE7612171.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|                     +--| (59)
+|                     |  |  +------------------Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida
+|                     |  +--| (99)
+|                     |     |  +-------Chromera_velia||CEM40917.1|family-Chromeraceae
+|                     |     +--| (74)
+|                     |        +------------Vitrella_brassicaformis||CEL97673.1|family-Vitrellaceae
+|                  +--| (64)
+|                  |  |              +----Cymbomonas_tetramitiformis||KAK3263259.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                  |  |  +-----------| (100)
+|                  |  |  |           +---Pyramimonas_parkeae||NHOP01001249|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|                  |  +--| (58)
+|                  |     +--------Staurosira||MMETSP1361|TRINITY_DN7729_c0_g1_i1|886-8-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae
+|           +------| (100)
+|           |      |                                 +--Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                              +--| (99)
+|           |      |                              |  |  +--Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                              |  +--| (99)
+|           |      |                              |     +--Pelagomonas_calceolata||MMETSP0888|TRINITY_DN2774_c0_g2_i1|1446-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|           |      |                           +--| (100)
+|           |      |                           |  +--Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales
+|           |      |     +---------------------| (100)
+|           |      |     |                     |                  +--Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|           |      |     |                     |               +--| (94)
+|           |      |     |                     |               |  +--uncultured_Pelagophyceae||CAI0242190.1|class-Pelagophyceae
+|           |      |     |                     |            +--| (90)
+|           |      |     |                     |            |  +--Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|           |      |     |                     |         +--| (92)
+|           |      |     |                     |         |  |  +--Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|           |      |     |                     |         |  +--| (100)
+|           |      |     |                     |         |     +--uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae
+|           |      |     |                     |  +------| (100)
+|           |      |     |                     |  |      +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|           |      |     |                     +--| (75)
+|           |      |     |                        |  +--Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|           |      |     |                        +--| (89)
+|           |      |     |                           +--Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+|           |      +-----| (100)
+|           |            |                   +--Durusdinium_trenchii||CAK9006285.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |                +--| (90)
+|           |            |                |  |     +--Symbiodinium_microadriaticum||OLP85101.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |                |  |  +--| (100)
+|           |            |                |  |  |  +--Symbiodinium_necroappetens||CAE7376308.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |                |  +--| (100)
+|           |            |                |     +--Symbiodinium_pilosum||CAE7638357.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            |   +------------| (100)
+|           |            |   |            +--Effrenium_voratum||CAJ1428667.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|           |            +---| (98)
+|           |                |        +--Perkinsus_chesapeaki||CAO6007542.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |                |     +--| (100)
+|           |                |     |  |     +--Perkinsus_marinus_ATCC_50983||XP_002776821.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |                |     |  |  +--| (100)
+|           |                |     |  |  |  +--Perkinsus_marinus||CAO6021164.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |                |     |  +--| (100)
+|           |                |     |     +--Perkinsus_olseni||CAO6000954.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|           |                +-----| (100)
+|           |                      +--Perkinsus_chesapeaki||KAF4677673.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae
+|        +--| (79)
+|        |  +------Symbiodinium_microadriaticum||CAE7659762.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae
+|     +--| (100)
+|     |  |         +--Aureococcus_anophagefferens||MMETSP0914|TRINITY_DN9800_c0_g1_i1|1463-84-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|     |  |      +--| (98)
+|     |  |      |  |     +--Aureoumbra_lagunensis||MMETSP0892|TRINITY_DN10256_c0_g1_i1|2289-1009-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|     |  |      |  |  +--| (95)
+|     |  |      |  |  |  |     +--Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |  |  |  |  +--| (100)
+|     |  |      |  |  |  |  |  +--Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |  |  |  +--| (83)
+|     |  |      |  |  |     +--uncultured_Pelagophyceae||CAH9876374.1|class-Pelagophyceae
+|     |  |      |  +--| (98)
+|     |  |      |     |  +--Chrysocystis_fragilis||MMETSP1165|TRINITY_DN9930_c1_g2_i1|2433-1198-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae
+|     |  |      |     +--| (100)
+|     |  |      |        |  +--Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae
+|     |  |      |        +--| (100)
+|     |  |      |           +--uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae
+|     |  |   +--| (87)
+|     |  |   |  +--Pelagococcus_subviridis||MMETSP0882|TRINITY_DN11022_c0_g1_i1|114-1532-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|     |  +---| (100)
+|     |      +--Pelagomonas_calceolata||MMETSP0886|TRINITY_DN11304_c0_g1_i1|3-1313-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae
+|  +--| (61)
+|  |  +--Amphora_coffeaeformis||MMETSP0316|TRINITY_DN11131_c0_g1_i1|1239-34-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
++--| (100)
+|  |  +--Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN589_c0_g2_i1|2-1261-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae
+|  +--| (73)
+|     |              +--Attheya_septentrionalis||MMETSP1449|TRINITY_DN7904_c1_g1_i1|1488-289-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae
+|     |           +--| (33)
+|     |           |  |  +--Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN15607_c0_g1_i1|1677-472-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|     |           |  +--| (100)
+|     |           |     +--Helicotheca_tamesis||MMETSP1171|TRINITY_DN7977_c0_g1_i1|1569-364-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae
+|     |        +--| (37)
+|     |        |  +--Chaetoceros_dichaeta||MMETSP1447|TRINITY_DN1755_c0_g1_i1|1500-298-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|     |     +--| (68)
+|     |     |  |     +--Detonula_confervacea||MMETSP1058|TRINITY_DN6560_c0_g1_i1|105-1334-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     |     |  |  +--| (100)
+|     |     |  |  |  +--Thalassiosira_antarctica||MMETSP0903|TRINITY_DN13392_c1_g1_i1|203-1426-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     |     |  +--| (100)
+|     |     |     +--Skeletonema_costatum_1716||MMETSP0013|TRINITY_DN7628_c0_g1_i1|1367-153-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae
+|     |  +--| (39)
+|     |  |  +----Eucampia_antarctica||MMETSP1437|TRINITY_DN3910_c0_g2_i1|867-151-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae
+|     +--| (73)
+|        |  +--Chaetoceros_affinis||MMETSP0090|TRINITY_DN6463_c8_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae
+|        +--| (37)
+|           |  +--Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN3778_c0_g1_i1|1550-315-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae
+|           +--| (49)
+|              +---Stephanopyxis_turris||MMETSP0794|TRINITY_DN35135_c0_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae
+|
++--Entomoneis_sp_||MMETSP1443|TRINITY_DN5805_c0_g1_i1|1625-444-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae
+
+
+Consensus tree in newick format: 
+
+(Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae:0.0358284486,((((((((((((((((((((Amphiprora||MMETSP0725|TRINITY_DN11190_c0_g1_i1|1-1221-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae:0.0356717321,Entomoneis_sp_||MMETSP1443|TRINITY_DN10655_c0_g1_i1|105-1280-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0426166071)100:0.0967557792,Amphora_coffeaeformis||MMETSP0316|TRINITY_DN190_c0_g1_i1|1101-1-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.1270181424)100:0.1000024961,((Craspedostauros_australis||MMETSP1442|TRINITY_DN10879_c0_g1_i1|983-315-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Mastogloiales--family-Achnanthaceae:0.1291191028,Stauroneis_constricta||MMETSP1352|TRINITY_DN8644_c0_g2_i1|1141-197-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Stauroneidaceae:0.1426822903)99:0.0802199485,(Nitzschia_RCC80||MMETSP0014|TRINITY_DN8051_c0_g1_i1|1294-134-R|kingdom-Metazoa--phylum-Platyhelminthes--class-Monogenea--order-Capsalidea--family-Capsalidae:0.1319765761,Tryblionella_compressa||MMETSP0744|TRINITY_DN159_c0_g1_i1|252-1463-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0714765093)100:0.0904716148)100:0.1333940527)100:0.1517046432,(Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN1382_c0_g1_i1|1247-81-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae:0.3779810225,Licmophora_paradoxa||MMETSP1360|TRINITY_DN5164_c0_g1_i1|1-1140-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Licmophorales--family-Licmophoraceae:0.1837673665)58:0.0696857043)60:0.0701108170,Staurosira||MMETSP1361|TRINITY_DN5818_c0_g1_i1|1346-177-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae:0.2372432515)52:0.0338589443,((((Attheya_septentrionalis||MMETSP1449|TRINITY_DN5397_c0_g1_i1|1264-41-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae:0.1487650826,((Chaetoceros_affinis||MMETSP0090|TRINITY_DN4459_c0_g1_i1|1-1137-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.0771462615,(Pseudo-nitzschia_delicatissima_B596||MMETSP0327|TRINITY_DN7752_c0_g1_i1|1-606-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0569376719,Thalassionema_frauenfeldii||MMETSP0786|TRINITY_DN5112_c0_g1_i1|112-1299-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Thalassionematales--family-Thalassionemataceae:0.2563630573)100:0.0623003799)99:0.0452642231,((Coscinodiscus_wailesii||MMETSP1066|TRINITY_DN23563_c1_g1_i1|147-1325-F|phylum-Bacillariophyta--class-Coscinodiscophyceae--order-Coscinodiscales--family-Coscinodiscaceae:0.1846492339,((Cyclotella_meneghiniana||MMETSP1057|TRINITY_DN1982_c0_g1_i1|1-771-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.1348811250,((Detonula_confervacea||MMETSP1058|TRINITY_DN9160_c0_g2_i2|1262-3-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0360932278,Thalassiosira_antarctica||MMETSP0903|TRINITY_DN18799_c0_g1_i1|1737-202-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0483052402)99:0.0058830257,Thalassiosira_NH16||MMETSP1071|TRINITY_DN9793_c0_g1_i1|118-1518-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0442914769)99:0.0547272174)100:0.1217126889,Proboscia_alata_PI-D3||MMETSP0174|TRINITY_DN20692_c0_g1_i1|1237-14-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Probosciales--family-Probosciaceae:0.2114859497)86:0.0435778690)80:0.0561233333,Stephanopyxis_turris||MMETSP0794|TRINITY_DN29558_c0_g1_i1|70-1329-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.1673929232)87:0.0272745871)78:0.0304316074)76:0.0206559258,(Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN14232_c0_g1_i1|1403-219-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0412959005,Helicotheca_tamesis||MMETSP1171|TRINITY_DN2711_c0_g1_i1|1295-129-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0634793432)100:0.0655135032)79:0.0348195781,Odontella_aurita_isolate_1302-5||MMETSP0015|TRINITY_DN23122_c0_g1_i1|1582-353-R|kingdom-Metazoa--phylum-Arthropoda--class-Collembola--order-Poduromorpha--family-Odontellidae:0.1507752928)90:0.0347560897,(Extubocellulus_spinifer||MMETSP0699|TRINITY_DN9332_c3_g2_i1|1819-581-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae:0.0549933018,Minutocellus_polymorphus||MMETSP1434|TRINITY_DN10808_c0_g2_i2|1376-171-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae:0.0489694627)100:0.0899828128)91:0.0285607280)53:0.0375000171,(Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN1632_c0_g1_i1|139-1323-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0767430338,Asterionellopsis_glacialis||MMETSP0713|TRINITY_DN1092_c0_g1_i1|878-54-R|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0831949034)100:0.0956401817)53:0.0382384673,Synedropsis_cf__recta||MMETSP1176|TRINITY_DN8692_c1_g2_i1|1-1242-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Fragilariales--family-Fragilariaceae:0.1881131520)59:0.0594824458,Grammatophora_oceanica||MMETSP0009|TRINITY_DN7343_c0_g1_i1|1260-220-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Rhabdonematales--family-Grammatophoraceae:0.2178305693)59:0.0403323221,(Astrosyne_radiata_13vi08-1A||MMETSP0418|TRINITY_DN16231_c0_g1_i1|1344-151-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Cyclophorales--family-Cyclophoraceae:0.2624823796,Striatella_unipunctata||MMETSP0800|TRINITY_DN1895_c0_g1_i1|1202-54-R|kingdom-Metazoa--phylum-Arthropoda--class-Insecta--order-Lepidoptera--family-Erebidae:0.4874930298)64:0.1064822162)55:0.0548384520,Eucampia_antarctica||MMETSP1437|TRINITY_DN15503_c11_g2_i1|744-100-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae:0.3461328832)92:0.0755248902,(((((((Aureococcus_anophagefferens||MMETSP0917|TRINITY_DN11620_c0_g1_i1|1230-67-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0748098089,Pelagococcus_subviridis||MMETSP0883|TRINITY_DN10938_c0_g1_i1|1190-60-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0660025314)98:0.0284972595,Pelagomonas_calceolata||MMETSP0889|TRINITY_DN14302_c0_g1_i1|1-1194-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0587333709)100:0.0628334680,((Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5969_c0_g1_i1|2-1183-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.1470163525,Chrysoreinhardia||MMETSP1164|TRINITY_DN7427_c0_g1_i1|2-979-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0962559611)100:0.0804589701,Chrysocystis_fragilis||MMETSP1165|TRINITY_DN7031_c0_g1_i1|2-1216-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.1206793645)98:0.0618110647)100:0.1128684027,((Polarella_glacialis||CAE8616630.1|class-Dinophyceae--order-Suessiales--family-Suessiaceae:0.2724250953,(Prorocentrum_cordatum||CAK0851277.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae:0.0983110360,Prorocentrum_cordatum||CAK0882570.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae:0.0851584504)100:0.0910045242)78:0.0252504060,(Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN12934_c0_g1_i1|1307-93-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.1166855225,Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN59923_c0_g1_i1|3-1211-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae:0.0971635406)100:0.0703411413)100:0.0700482645)94:0.0391023516,(((Dictyocha_speculum||MMETSP1174|TRINITY_DN5134_c0_g1_i1|1537-404-R|class-Dictyochophyceae--order-Dictyochales--family-Dictyochaceae:0.1357606236,Rhizochromulina_marina||MMETSP1173|TRINITY_DN9494_c0_g1_i1|3-1121-F|class-Dictyochophyceae--order-Rhizochromulinales:0.1448768828)99:0.0715961815,Pteridomonas_danica_PT||MMETSP0101|TRINITY_DN17144_c0_g2_i1|1112-3-R|class-Dictyochophyceae--order-Pedinellales:0.1516927727)99:0.0383034163,Florenciella_parvula||MMETSP1344|TRINITY_DN17434_c0_g1_i4|363-1550-F|class-Dictyochophyceae--order-Florenciellales:0.1425345617)100:0.0836835142)100:0.1158628777,Cymbomonas_tetramitiformis||KAK3289553.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.2419707622)100:0.1646785941,Stephanopyxis_turris||MMETSP0794|TRINITY_DN6842_c0_g1_i1|1458-34-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.3129747988)73:0.0505449636)100:0.2157924853,((Pyramimonas_parkeae||NHOP01000835|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.0989013784,Pyramimonas_sp||OZ409771|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1380576661)100:0.3821356511,Symbiodinium_sp._KB8||CAE7612171.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.5057476582)67:0.0674890545)82:0.0798438478,(Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida:0.7279784597,(Chromera_velia||CEM40917.1|family-Chromeraceae:0.3324561486,Vitrella_brassicaformis||CEL97673.1|family-Vitrellaceae:0.5162432933)74:0.1114479354)99:0.1325172219)59:0.0802832397,((Cymbomonas_tetramitiformis||KAK3263259.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1886593362,Pyramimonas_parkeae||NHOP01001249|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1687941550)100:0.4748693373,Staurosira||MMETSP1361|TRINITY_DN7729_c0_g1_i1|886-8-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae:0.3382778590)58:0.0875186808)64:0.0765723134,((((Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0542972051,(Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0482421878,Pelagomonas_calceolata||MMETSP0888|TRINITY_DN2774_c0_g2_i1|1446-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0560719785)99:0.0319977281)99:0.0482161545,Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales:0.1102249005)100:0.0886686712,(((((Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0691389598,uncultured_Pelagophyceae||CAI0242190.1|class-Pelagophyceae:0.1267723794)94:0.0310186919,Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0934476635)90:0.0253663404,(Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0000025672,uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae:0.0000025672)100:0.0352216763)92:0.0425994592,Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0600398384)100:0.2885252681,(Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.0620205758,Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae:0.1078791941)89:0.1203489258)75:0.0765145748)100:0.8340839269,(((Durusdinium_trenchii||CAK9006285.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0885033358,((Symbiodinium_microadriaticum||OLP85101.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0000021859,Symbiodinium_necroappetens||CAE7376308.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0246242829)100:0.0322093390,Symbiodinium_pilosum||CAE7638357.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0226901929)100:0.0688309562)90:0.0411000086,Effrenium_voratum||CAJ1428667.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.0653141232)100:0.5154490716,((Perkinsus_chesapeaki||CAO6007542.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0608129148,((Perkinsus_marinus_ATCC_50983||XP_002776821.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0136983787,Perkinsus_marinus||CAO6021164.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0097153908)100:0.0689140649,Perkinsus_olseni||CAO6000954.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.0287132053)100:0.0829003437)100:0.0811150045,Perkinsus_chesapeaki||KAF4677673.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae:0.1227780654)100:0.2420067289)98:0.1597928618)100:0.2311457702)100:0.2688870711,Symbiodinium_microadriaticum||CAE7659762.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae:0.2761433826)79:0.0662097628,(((Aureococcus_anophagefferens||MMETSP0914|TRINITY_DN9800_c0_g1_i1|1463-84-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0572890086,((Aureoumbra_lagunensis||MMETSP0892|TRINITY_DN10256_c0_g1_i1|2289-1009-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0828537467,((Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0000025672,Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0000025672)100:0.0640972591,uncultured_Pelagophyceae||CAH9876374.1|class-Pelagophyceae:0.1308415767)83:0.0357083904)95:0.0350083214,(Chrysocystis_fragilis||MMETSP1165|TRINITY_DN9930_c1_g2_i1|2433-1198-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae:0.0422124698,(Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae:0.0000025672,uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae:0.0000025672)100:0.1115646158)100:0.0608401983)98:0.0622043365)98:0.0452277393,Pelagococcus_subviridis||MMETSP0882|TRINITY_DN11022_c0_g1_i1|114-1532-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0289478777)87:0.0269681867,Pelagomonas_calceolata||MMETSP0886|TRINITY_DN11304_c0_g1_i1|3-1313-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae:0.0751969461)100:0.1702827346)100:0.1209304908,Amphora_coffeaeformis||MMETSP0316|TRINITY_DN11131_c0_g1_i1|1239-34-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0803358508)61:0.0445152974,(Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN589_c0_g2_i1|2-1261-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae:0.0771501379,(((((Attheya_septentrionalis||MMETSP1449|TRINITY_DN7904_c1_g1_i1|1488-289-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae:0.1123976989,(Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN15607_c0_g1_i1|1677-472-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.1105517142,Helicotheca_tamesis||MMETSP1171|TRINITY_DN7977_c0_g1_i1|1569-364-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae:0.0766047886)100:0.1251985176)33:0.0301695207,Chaetoceros_dichaeta||MMETSP1447|TRINITY_DN1755_c0_g1_i1|1500-298-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.1309946528)37:0.0258370539,((Detonula_confervacea||MMETSP1058|TRINITY_DN6560_c0_g1_i1|105-1334-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0646571712,Thalassiosira_antarctica||MMETSP0903|TRINITY_DN13392_c1_g1_i1|203-1426-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0580569551)100:0.0971663054,Skeletonema_costatum_1716||MMETSP0013|TRINITY_DN7628_c0_g1_i1|1367-153-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae:0.0716891748)100:0.0658010496)68:0.0293973654,Eucampia_antarctica||MMETSP1437|TRINITY_DN3910_c0_g2_i1|867-151-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae:0.1977521843)39:0.0180587699,(Chaetoceros_affinis||MMETSP0090|TRINITY_DN6463_c8_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae:0.1353065204,(Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN3778_c0_g1_i1|1550-315-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae:0.1372958032,Stephanopyxis_turris||MMETSP0794|TRINITY_DN35135_c0_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae:0.1548730859)49:0.0503181852)37:0.0304003058)73:0.0520524371)73:0.0484690889)100:0.0955510655,Entomoneis_sp_||MMETSP1443|TRINITY_DN5805_c0_g1_i1|1625-444-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae:0.0654727925);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 5-IQTREE.treefile -m "LG" --length 312
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 4-Round2_SMT_Seqeunces.reduced.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 4-Round2_SMT_Seqeunces.reduced.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Oct 22 14:43:30 2026
+Total CPU time used: 33.159712 seconds (0h:0m:33s)
+Total wall-clock time used: 33.37495303 seconds (0h:0m:33s)
+

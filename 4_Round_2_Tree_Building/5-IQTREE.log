@@ -1,0 +1,235 @@
+IQ-TREE version 3.1.1 for MacOS ARM 64-bit built Apr  8 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    LS-260086-EPS (SSE4.2, 16 GB RAM)
+Command: iqtree3 -s 4-Round2_SMT_Seqeunces.reduced.fasta -m LG -B 1000 --prefix 5-IQTREE
+Seed:    964875 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Oct 22 14:42:56 2026
+Kernel:  SSE2 - 1 threads (8 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 8 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file 4-Round2_SMT_Seqeunces.reduced.fasta ... Fasta format detected
+Reading fasta file: done in 0.000895977 secs using 54.58% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00041914 secs using 73.25% CPU
+Alignment has 107 sequences with 312 columns, 311 distinct patterns
+287 parsimony-informative, 11 singleton sites, 14 constant sites
+                                                                                                                                                                                 Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.91278e-05 secs using 69.34% CPU
+   1  Amphiprora||MMETSP0725|TRINITY_DN2894_c0_g1_i1|1-1269-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae                                 0.00%    passed     70.57%
+   2  Amphiprora||MMETSP0725|TRINITY_DN11190_c0_g1_i1|1-1221-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Amphipleuraceae                                0.00%    passed     76.99%
+   3  Amphora_coffeaeformis||MMETSP0316|TRINITY_DN190_c0_g1_i1|1101-1-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae                        2.24%    passed     82.35%
+   4  Amphora_coffeaeformis||MMETSP0316|TRINITY_DN11131_c0_g1_i1|1239-34-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae                     0.00%    passed     87.81%
+   5  Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN1632_c0_g1_i1|139-1323-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae    0.00%    passed     99.14%
+   6  Asterionellopsis_glacialis||MMETSP1394|TRINITY_DN589_c0_g2_i1|2-1261-F|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae       0.00%    passed     94.65%
+   7  Asterionellopsis_glacialis||MMETSP0713|TRINITY_DN1092_c0_g1_i1|878-54-R|phylum-Bacillariophyta--class-Plagiogrammaphyceae--order-Rhaphoneidales--family-Asterionellopsidaceae     20.19%    passed     33.08%
+   8  Astrosyne_radiata_13vi08-1A||MMETSP0418|TRINITY_DN16231_c0_g1_i1|1344-151-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Cyclophorales--family-Cyclophoraceae            0.00%    passed     31.55%
+   9  Attheya_septentrionalis||MMETSP1449|TRINITY_DN5397_c0_g1_i1|1264-41-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae                        0.00%    passed     99.39%
+  10  Attheya_septentrionalis||MMETSP1449|TRINITY_DN7904_c1_g1_i1|1488-289-R|phylum-Bacillariophyta--class-Biddulphiophyceae--order-Attheyales--family-Attheyaceae                       0.00%    passed     97.83%
+  11  Aureococcus_anophagefferens||MMETSP0914|TRINITY_DN9800_c0_g1_i1|1463-84-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                      0.00%    passed     97.63%
+  12  Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                     0.00%    passed     13.13%
+  13  Aureococcus_anophagefferens||MMETSP0917|TRINITY_DN11620_c0_g1_i1|1230-67-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                     0.32%    passed     79.85%
+  14  Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae                                       0.00%    passed     32.70%
+  15  Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5969_c0_g1_i1|2-1183-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae                                       0.00%    passed     62.55%
+  16  Aureoumbra_lagunensis||MMETSP0892|TRINITY_DN10256_c0_g1_i1|2289-1009-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae                                   0.64%    passed     99.88%
+  17  Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida                                                                                    1.60%    passed     44.25%
+  18  Chaetoceros_affinis||MMETSP0090|TRINITY_DN6463_c8_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae                0.00%    passed     79.44%
+  19  Chaetoceros_affinis||MMETSP0090|TRINITY_DN4459_c0_g1_i1|1-1137-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae                0.00%    passed     99.82%
+  20  Chaetoceros_dichaeta||MMETSP1447|TRINITY_DN1755_c0_g1_i1|1500-298-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Chaetocerotales--family-Chaetocerotaceae             0.00%    passed     81.40%
+  21  Chromera_velia||CEM40917.1|family-Chromeraceae                                                                                                                                     0.64%    passed     89.91%
+  22  Chrysocystis_fragilis||MMETSP1165|TRINITY_DN9930_c1_g2_i1|2433-1198-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                        0.00%    passed     92.98%
+  23  Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                         0.00%    passed     16.96%
+  24  Chrysocystis_fragilis||MMETSP1165|TRINITY_DN7031_c0_g1_i1|2-1216-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                           0.00%    passed     31.14%
+  25  Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                                                           0.64%    passed     95.74%
+  26  Chrysoreinhardia||MMETSP1164|TRINITY_DN7427_c0_g1_i1|2-979-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                                 0.32%    passed     58.24%
+  27  Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                             0.00%    failed      2.38%
+  28  Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae                                                0.64%    passed     95.74%
+  29  Coscinodiscus_wailesii||MMETSP1066|TRINITY_DN23563_c1_g1_i1|147-1325-F|phylum-Bacillariophyta--class-Coscinodiscophyceae--order-Coscinodiscales--family-Coscinodiscaceae           0.00%    passed     99.55%
+  30  Craspedostauros_australis||MMETSP1442|TRINITY_DN10879_c0_g1_i1|983-315-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Mastogloiales--family-Achnanthaceae               33.33%    passed     81.92%
+  31  Cyclotella_meneghiniana||MMETSP1057|TRINITY_DN1982_c0_g1_i1|1-771-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae          30.13%    passed     94.01%
+  32  Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                      0.00%    passed     26.33%
+  33  Cymbomonas_tetramitiformis||KAK3263259.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                      2.88%    passed     73.39%
+  34  Cymbomonas_tetramitiformis||KAK3289553.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                      0.00%    passed     99.79%
+  35  Detonula_confervacea||MMETSP1058|TRINITY_DN9160_c0_g2_i2|1262-3-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae             5.77%    passed     90.83%
+  36  Detonula_confervacea||MMETSP1058|TRINITY_DN6560_c0_g1_i1|105-1334-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae           0.00%    passed     78.10%
+  37  Dictyocha_speculum||MMETSP1174|TRINITY_DN5134_c0_g1_i1|1537-404-R|class-Dictyochophyceae--order-Dictyochales--family-Dictyochaceae                                                 0.00%    passed    100.00%
+  38  Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN15607_c0_g1_i1|1677-472-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae       0.00%    passed     92.91%
+  39  Ditylum_brightwellii_GSO103||MMETSP1005|TRINITY_DN14232_c0_g1_i1|1403-219-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae       0.00%    passed     87.93%
+  40  Durusdinium_trenchii||CAK9006285.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                                     1.60%    passed     93.49%
+  41  Effrenium_voratum||CAJ1428667.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                                        1.60%    passed     62.64%
+  42  Entomoneis_sp_||MMETSP1443|TRINITY_DN10655_c0_g1_i1|105-1280-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae                           0.00%    passed     91.49%
+  43  Entomoneis_sp_||MMETSP1443|TRINITY_DN5805_c0_g1_i1|1625-444-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Surirellales--family-Surirellaceae                            0.00%    passed     71.73%
+  44  Eucampia_antarctica||MMETSP1437|TRINITY_DN15503_c11_g2_i1|744-100-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae                    36.54%    failed      3.36%
+  45  Eucampia_antarctica||MMETSP1437|TRINITY_DN3910_c0_g2_i1|867-151-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Eucampiales--family-Eucampiaceae                      26.28%    passed     72.76%
+  46  Extubocellulus_spinifer||MMETSP0699|TRINITY_DN9332_c3_g2_i1|1819-581-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae              0.00%    passed     85.68%
+  47  Florenciella_parvula||MMETSP1344|TRINITY_DN17434_c0_g1_i4|363-1550-F|class-Dictyochophyceae--order-Florenciellales                                                                 0.00%    passed     97.36%
+  48  Grammatophora_oceanica||MMETSP0009|TRINITY_DN7343_c0_g1_i1|1260-220-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Rhabdonematales--family-Grammatophoraceae             1.60%    passed     97.95%
+  49  Helicotheca_tamesis||MMETSP1171|TRINITY_DN7977_c0_g1_i1|1569-364-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae                0.00%    passed     98.33%
+  50  Helicotheca_tamesis||MMETSP1171|TRINITY_DN2711_c0_g1_i1|1295-129-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Lithodesmiales--family-Lithodesmiaceae                0.00%    passed     92.29%
+  51  Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN1382_c0_g1_i1|1247-81-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae      0.96%    passed     99.99%
+  52  Leptocylindrus_aporus_B651||MMETSP0322|TRINITY_DN3778_c0_g1_i1|1550-315-R|phylum-Bacillariophyta--class-Leptocylindrophyceae--order-Leptocylindrales--family-Leptocylindraceae     0.00%    passed     36.40%
+  53  Licmophora_paradoxa||MMETSP1360|TRINITY_DN5164_c0_g1_i1|1-1140-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Licmophorales--family-Licmophoraceae                       0.00%    passed     72.31%
+  54  Minutocellus_polymorphus||MMETSP1434|TRINITY_DN10808_c0_g2_i2|1376-171-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Cymatosirales--family-Cymatosiraceae            0.00%    passed     99.81%
+  55  Nitzschia_RCC80||MMETSP0014|TRINITY_DN8051_c0_g1_i1|1294-134-R|kingdom-Metazoa--phylum-Platyhelminthes--class-Monogenea--order-Capsalidea--family-Capsalidae                       0.64%    passed     86.10%
+  56  Odontella_aurita_isolate_1302-5||MMETSP0015|TRINITY_DN23122_c0_g1_i1|1582-353-R|kingdom-Metazoa--phylum-Arthropoda--class-Collembola--order-Poduromorpha--family-Odontellidae      0.00%    passed     99.92%
+  57  Pelagococcus_subviridis||MMETSP0882|TRINITY_DN11022_c0_g1_i1|114-1532-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                        0.00%    passed     95.95%
+  58  Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                         0.00%    passed     27.44%
+  59  Pelagococcus_subviridis||MMETSP0883|TRINITY_DN10938_c0_g1_i1|1190-60-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                         0.32%    passed     69.15%
+  60  Pelagomonas_calceolata||MMETSP0886|TRINITY_DN11304_c0_g1_i1|3-1313-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                           0.00%    passed     96.10%
+  61  Pelagomonas_calceolata||MMETSP0888|TRINITY_DN2774_c0_g2_i1|1446-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                           0.00%    passed     53.02%
+  62  Pelagomonas_calceolata||MMETSP0889|TRINITY_DN14302_c0_g1_i1|1-1194-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae                                           0.32%    passed     46.54%
+  63  Perkinsus_chesapeaki||CAO6007542.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae                                                                                        0.32%    passed     87.13%
+  64  Perkinsus_chesapeaki||KAF4677673.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae                                                                                        2.88%    passed     87.25%
+  65  Perkinsus_marinus_ATCC_50983||XP_002776821.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae                                                                              0.32%    passed     93.70%
+  66  Perkinsus_marinus||CAO6021164.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae                                                                                           0.32%    passed     95.42%
+  67  Perkinsus_olseni||CAO6000954.1|phylum-Perkinsozoa--order-Perkinsida--family-Perkinsidae                                                                                            0.32%    passed     99.11%
+  68  Polarella_glacialis||CAE8616630.1|class-Dinophyceae--order-Suessiales--family-Suessiaceae                                                                                          0.00%    passed     99.27%
+  69  Proboscia_alata_PI-D3||MMETSP0174|TRINITY_DN20692_c0_g1_i1|1237-14-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Probosciales--family-Probosciaceae                       2.24%    passed     80.74%
+  70  Prorocentrum_cordatum||CAK0851277.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae                                                                                0.32%    passed     99.01%
+  71  Prorocentrum_cordatum||CAK0882570.1|class-Dinophyceae--order-Prorocentrales--family-Prorocentraceae                                                                                0.00%    passed     98.94%
+  72  Pseudo-nitzschia_delicatissima_B596||MMETSP0327|TRINITY_DN7752_c0_g1_i1|1-606-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae       40.71%    passed     69.83%
+  73  Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN12934_c0_g1_i1|1307-93-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae       0.00%    passed     99.77%
+  74  Pseudo-nitzschia_fraudulenta_WWA7||MMETSP0851|TRINITY_DN59923_c0_g1_i1|3-1211-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae        0.00%    passed     98.27%
+  75  Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales                                                                0.00%    passed     66.08%
+  76  Pteridomonas_danica_PT||MMETSP0101|TRINITY_DN17144_c0_g2_i1|1112-3-R|class-Dictyochophyceae--order-Pedinellales                                                                    0.32%    passed     94.19%
+  77  Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                             0.00%    passed     19.24%
+  78  Pyramimonas_parkeae||NHOP01000835|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                             0.32%    passed     75.18%
+  79  Pyramimonas_parkeae||NHOP01001249|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                             7.05%    passed     93.45%
+  80  Pyramimonas_sp||OZ409771|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae                                      0.32%    passed     89.05%
+  81  Rhizochromulina_marina||MMETSP1173|TRINITY_DN9494_c0_g1_i1|3-1121-F|class-Dictyochophyceae--order-Rhizochromulinales                                                               0.32%    passed     97.92%
+  82  Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae                                              39.10%    passed     42.79%
+  83  Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae                                              47.44%    passed     85.38%
+  84  Skeletonema_costatum_1716||MMETSP0013|TRINITY_DN7628_c0_g1_i1|1367-153-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae      0.00%    passed     83.29%
+  85  Stauroneis_constricta||MMETSP1352|TRINITY_DN8644_c0_g2_i1|1141-197-R|phylum-Bacillariophyta--class-Bacillariophyceae--order-Naviculales--family-Stauroneidaceae                    5.13%    passed     96.96%
+  86  Staurosira||MMETSP1361|TRINITY_DN7729_c0_g1_i1|886-8-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae                                 8.65%    passed     94.65%
+  87  Staurosira||MMETSP1361|TRINITY_DN5818_c0_g1_i1|1346-177-R|phylum-Bacillariophyta--class-Fragilariophyceae--order-Staurosirales--family-Staurosiraceae                              0.00%    passed     71.90%
+  88  Stephanopyxis_turris||MMETSP0794|TRINITY_DN6842_c0_g1_i1|1458-34-R|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae                 0.00%    passed     88.30%
+  89  Stephanopyxis_turris||MMETSP0794|TRINITY_DN29558_c0_g1_i1|70-1329-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae                0.00%    passed     96.32%
+  90  Stephanopyxis_turris||MMETSP0794|TRINITY_DN35135_c0_g1_i1|2-1243-F|phylum-Bacillariophyta--class-Melosirophyceae--order-Stephanopyxales--family-Stephanopyxidaceae                 0.00%    passed     96.89%
+  91  Striatella_unipunctata||MMETSP0800|TRINITY_DN1895_c0_g1_i1|1202-54-R|kingdom-Metazoa--phylum-Arthropoda--class-Insecta--order-Lepidoptera--family-Erebidae                         0.00%    passed     97.33%
+  92  Symbiodinium_microadriaticum||OLP85101.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                               1.60%    passed     63.02%
+  93  Symbiodinium_microadriaticum||CAE7659762.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                            23.40%    passed     65.22%
+  94  Symbiodinium_necroappetens||CAE7376308.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                              17.63%    passed     64.02%
+  95  Symbiodinium_pilosum||CAE7638357.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                                     1.60%    passed     83.46%
+  96  Symbiodinium_sp._KB8||CAE7612171.1|class-Dinophyceae--order-Suessiales--family-Symbiodiniaceae                                                                                     2.24%    passed     67.11%
+  97  Synedropsis_cf__recta||MMETSP1176|TRINITY_DN8692_c1_g2_i1|1-1242-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Fragilariales--family-Fragilariaceae                     0.00%    passed     97.71%
+  98  Thalassionema_frauenfeldii||MMETSP0786|TRINITY_DN5112_c0_g1_i1|112-1299-F|phylum-Bacillariophyta--class-Fragilariophyceae--order-Thalassionematales--family-Thalassionemataceae    0.00%    passed     95.49%
+  99  Thalassiosira_antarctica||MMETSP0903|TRINITY_DN18799_c0_g1_i1|1737-202-R|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae      0.00%    passed     99.69%
+ 100  Thalassiosira_antarctica||MMETSP0903|TRINITY_DN13392_c1_g1_i1|203-1426-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae      0.00%    passed     72.71%
+ 101  Thalassiosira_NH16||MMETSP1071|TRINITY_DN9793_c0_g1_i1|118-1518-F|phylum-Bacillariophyta--class-Thalassiosirophyceae--order-Thalassiosirales--family-Thalassiosiraceae             0.00%    passed     88.05%
+ 102  Tryblionella_compressa||MMETSP0744|TRINITY_DN159_c0_g1_i1|252-1463-F|phylum-Bacillariophyta--class-Bacillariophyceae--order-Bacillariales--family-Bacillariaceae                   0.64%    passed     97.53%
+ 103  uncultured_Pelagophyceae||CAH9876374.1|class-Pelagophyceae                                                                                                                         0.64%    passed     89.15%
+ 104  uncultured_Pelagophyceae||CAI0242190.1|class-Pelagophyceae                                                                                                                         0.00%    passed     53.57%
+ 105  uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae                                                                                                                        47.44%    passed     85.38%
+ 106  uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae                                                                                                                        39.10%    passed     42.79%
+ 107  Vitrella_brassicaformis||CEL97673.1|family-Vitrellaceae                                                                                                                            0.00%    passed     77.77%
+****  TOTAL                                                                                                                                                                              4.30%  2 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: Chrysoreinhardia||MMETSP1164|TRINITY_DN8811_c8_g1_i1|1-1323-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae is identical to Chrysoreinhardia_sp.||CAF8444621.1|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae but kept for subsequent analysis
+NOTE: uncultured_Pelagophyceae||CAH7540235.1|class-Pelagophyceae is identical to Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae but kept for subsequent analysis
+NOTE: uncultured_Pelagophyceae||CAH7556281.1|class-Pelagophyceae is identical to Sarcinochrysis||MMETSP1170|TRINITY_DN6646_c2_g1_i1|1-513-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000195026 secs using 68.2% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.014 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 964875)...
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -30490.395
+Optimal log-likelihood: -30306.934
+Parameters optimization took 1 rounds (0.040 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.249379 secs using 99.83% CPU
+Computing ML distances took 0.249498 sec (of wall-clock time) 0.249024 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000148058 secs using 88.48% CPU
+Constructing RapidNJ tree: done in 0.000314951 secs using 173% CPU
+Computing RapidNJ tree took 0.000486 sec (of wall-clock time) 0.000698 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -30416.352
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.962 second
+Computing log-likelihood of 98 initial trees ... 1.114 seconds
+Current best score: -30282.535
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -30222.567
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -30213.810
+Iteration 10 / LogL: -30223.278 / Time: 0h:0m:3s
+Iteration 20 / LogL: -30240.855 / Time: 0h:0m:5s
+Finish initializing candidate tree set (20)
+Current best tree score: -30213.810 / CPU time: 5.170
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 28: -30211.776
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 30: -30209.294
+Iteration 30 / LogL: -30209.294 / Time: 0h:0m:7s (0h:0m:26s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 37: -30203.315
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 38: -30198.923
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 40: -30190.572
+Iteration 40 / LogL: -30190.572 / Time: 0h:0m:10s (0h:0m:26s left)
+Iteration 50 / LogL: -30198.852 / Time: 0h:0m:12s (0h:0m:23s left)
+Log-likelihood cutoff on original alignment: -30317.586
+Iteration 60 / LogL: -30196.888 / Time: 0h:0m:14s (0h:0m:20s left)
+Iteration 70 / LogL: -30190.583 / Time: 0h:0m:17s (0h:0m:17s left)
+Iteration 80 / LogL: -30192.070 / Time: 0h:0m:19s (0h:0m:14s left)
+Iteration 90 / LogL: -30190.638 / Time: 0h:0m:21s (0h:0m:12s left)
+Iteration 100 / LogL: -30192.294 / Time: 0h:0m:23s (0h:0m:9s left)
+Log-likelihood cutoff on original alignment: -30317.586
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+Iteration 110 / LogL: -30199.866 / Time: 0h:0m:26s (0h:0m:21s left)
+Iteration 120 / LogL: -30190.587 / Time: 0h:0m:28s (0h:0m:19s left)
+Iteration 130 / LogL: -30190.804 / Time: 0h:0m:30s (0h:0m:16s left)
+Iteration 140 / LogL: -30202.253 / Time: 0h:0m:32s (0h:0m:14s left)
+TREE SEARCH COMPLETED AFTER 141 ITERATIONS / Time: 0h:0m:33s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -30190.572
+Optimal log-likelihood: -30190.572
+Parameters optimization took 1 rounds (0.017 sec)
+BEST SCORE FOUND : -30190.572
+Creating bootstrap support values...
+Split supports printed to NEXUS file 5-IQTREE.splits.nex
+Total tree length: 23.532
+
+Total number of iterations: 141
+CPU time used for tree search: 32.703 sec (0h:0m:32s)
+Wall-clock time used for tree search: 32.846 sec (0h:0m:32s)
+Total CPU time used: 33.160 sec (0h:0m:33s)
+Total wall-clock time used: 33.318 sec (0h:0m:33s)
+
+Computing bootstrap consensus tree...
+Reading input file 5-IQTREE.splits.nex...
+107 taxa and 601 splits.
+Consensus tree written to 5-IQTREE.contree
+Reading input trees file 5-IQTREE.contree
+Log-likelihood of consensus tree: -30194.070
+
+Analysis results written to: 
+  IQ-TREE report:                5-IQTREE.iqtree
+  Maximum-likelihood tree:       5-IQTREE.treefile
+  Likelihood distances:          5-IQTREE.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          5-IQTREE.splits.nex
+  Consensus tree:                5-IQTREE.contree
+  Screen log file:               5-IQTREE.log
+
+Date and Time: Thu Oct 22 14:43:30 2026

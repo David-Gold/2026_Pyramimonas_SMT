@@ -1,6 +1,6 @@
-#################################
-# Collect Sequences from UniProt
-#################################
+###################################
+# 1. Collect Sequences from UniProt
+###################################
 
 # start with enzyme commission number search: 2.1.1.41
 # Downloaded 298 sequences, as well as their taxonomy
@@ -12,9 +12,9 @@
 	# [2795258], Haptista [2608109], Glaucocystophyceae [38254], Discoba [2611352], \
 	# Cryptophyceae [3027], Apusozoa [554296], Amoebozoa [554915]
 
-#############################
-# Identify conserved domains
-#############################
+################################
+# 2. Identify conserved domains
+################################
 # Requires HMMER v3.4
 # Requires seqkit v2.13.0
 
@@ -50,22 +50,25 @@ awk '$1=="Sterol_MT_C" {print $2}' 2-domains_summary.tsv | sort -u > 2-sterol_mt
 # Extract sequences from FASTA file
 seqkit grep -f 2-sterol_mt_c_genes.txt 1-Annotated_Proteins.fasta > 2-sterol_mt_c_proteins.fasta
 
-###########################
-# Align and trim sequences
-###########################
+######################
+# 3. Align sequences
+######################
 # Requires MAFFT v7.490
-# Requires trimAl v1.4.rev15
 
 mafft --auto 2-sterol_mt_c_proteins.fasta > 3-sterol_mt_c_proteins.mafft.fasta
 
+######################
+# 4. Trim sequences
+######################
+# Requires trimAl v1.4.rev15
+
 trimal -gappyout -in 3-sterol_mt_c_proteins.mafft.fasta -out 4-sterol_mt_c_proteins.trimal.fasta
 
-
-######################
-# Create initial tree
-######################
+#########################
+# 5. Create initial tree
+#########################
 # Requires IQ-TREE v3.1.2-h6cc7423_0 
 
 iqtree3 -s 4-sterol_mt_c_proteins.trimal.fasta -m LG --alrt 1000 -B 1000 --prefix 5-IQTREE
 
-mv 5-IQTREE.contree 6-IQTREE.contree.tree 
+mv 5-IQTREE.contree 5-IQTREE.contree.tree 

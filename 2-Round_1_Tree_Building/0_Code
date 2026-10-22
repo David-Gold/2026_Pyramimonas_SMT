@@ -1,6 +1,6 @@
-################################################
-# Prepare files to collect taxonomic information
-################################################
+###################################################
+# 1. Prepare files to collect taxonomic information
+###################################################
  
 # Create species list
 sed -n 's/^>\([^|]*\)|.*/\1/p' 1_Additional_SMTs.fasta > species_names.txt
@@ -9,9 +9,9 @@ sort -u species_names.txt > tmp && mv tmp species_names.txt
 # Remove underscores
 sed -i '' 's/_/ /' species_names.txt
 
-#############################################
-# Collect taxonomic information using Python
-#############################################
+###############################################
+# 2. Collect taxonomic information using Python
+###############################################
 # Requires python (v3.11.6)
 # Requires Biopython 
 
@@ -50,9 +50,7 @@ with open("taxonomic_info.txt", "w") as output_file:
 
 quit()
 
-##################################################
-# Append taxonomic information to fasta sequences
-##################################################
+## Append taxonomic information to fasta sequences ##
 # Requires python (v3.11.6)
 
 # Format "taxonomic_info.txt" to match fasta file
@@ -93,9 +91,9 @@ quit()
 rm species_names.txt
 rm taxonomic_info.txt
 
-##########################################
-# Combine with starting dataset and align
-##########################################
+#############################################
+# 3. Combine with starting dataset and align
+#############################################
 # Requires MAFFT (v7.490)
 
 cat 2_Additional_SMTs.annotated.fasta ../1_SMT_Starting_Dataset/8-Vetted_Seqs.fasta \
@@ -103,15 +101,18 @@ cat 2_Additional_SMTs.annotated.fasta ../1_SMT_Starting_Dataset/8-Vetted_Seqs.fa
 
 einsi 3_All_Vetted_SMT_Data.fasta > 3_All_Vetted_SMT_Data.MAFFT.fasta
 
-##################################
-# Align sequences and build tree
-##################################
+####################################
+# 4. Align sequences and build tree
+####################################
 # Requires trimal (v1.4.rev15)
 # Requires IQTree2 (v2.0.7)
 
 trimal -automated1 -in 3_All_Vetted_SMT_Data.MAFFT.fasta -out 4_All_Vetted_SMT_Data.Trimal.fasta
 
-# Run IQTree with 100 bootstraps
+####################################
+# 5. Run IQTree with 100 bootstraps
+####################################
+
 iqtree3 -s 4_All_Vetted_SMT_Data.Trimal.fasta -m LG -b 100 --prefix 5-IQTREE
 mv 5-IQTREE.contree 5-IQTREE.contree.tree
 

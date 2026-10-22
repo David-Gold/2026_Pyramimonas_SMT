@@ -213,3 +213,96 @@ print_seq {
     print
 }
 ' 5-Species_to_Keep.txt 4-MMETSP-SMT_Proteins.fasta > 5-MMETSP-SMT_Proteins-Filtered.fasta
+
+# Add second pipe (|) character after taxon names for standardization
+
+#############################################
+# Collect taxonomic information using Python
+#############################################
+# Requires python (v3.11.6)
+# Requires Biopython 
+
+# Create species list
+sed -n 's/^>\([^|]*\)|.*/\1/p' 5-MMETSP-SMT_Proteins-Filtered.fasta > species_names.txt
+# Remove species / strain info (doesn't work with NCBI)
+sed -i '' 's/ .*//' species_names.txt
+# Remove duplicates
+sort -u species_names.txt > tmp && mv tmp species_names.txt
+
+Python3
+
+from Bio import Entrez
+
+# Provide your email address to NCBI
+Entrez.email = "your.email@example.com"
+
+def get_taxonomic_info(species_name):
+    handle = Entrez.esearch(db="taxonomy", term=species_name)
+    record = Entrez.read(handle)
+    if record["Count"] == "0":
+        return f"No results found for {species_name}"
+    id_list = record["IdList"]
+    taxonomy_id = id_list[0]
+    handle = Entrez.efetch(db="taxonomy", id=taxonomy_id, retmode="xml")
+    records = Entrez.read(handle)
+    tax_info = records[0]['LineageEx']
+    extracted_info = []
+    for item in tax_info:
+        if item['Rank'] in ['kingdom', 'phylum', 'class', 'order', 'family']:
+            extracted_info.append(f"{item['Rank']}-{item['ScientificName']}")
+    return "--".join(extracted_info)
+
+# Read species names from a text file
+with open("species_names.txt", "r") as file:
+    species_list = [line.strip() for line in file]
+
+# Write taxonomic information to a file
+with open("taxonomic_info.txt", "w") as output_file:
+    for species in species_list:
+        info = get_taxonomic_info(species)
+        output_file.write(f"{species}\t{info}\n")
+
+quit()
+
+##################################################
+# Append taxonomic information to fasta sequences
+##################################################
+# Requires python (v3.11.6)
+
+# Format "taxonomic_info.txt" to match fasta file
+# Replace spaces with underscores
+sed -i '' 's/ /_/' taxonomic_info.txt
+# Add carat
+sed -i '' 's/^/>/' taxonomic_info.txt
+
+python3
+
+# Read File 1
+with open("5-MMETSP-SMT_Proteins-Filtered.fasta", "r") as file1:
+    lines_file1 = file1.readlines()
+
+# Read File 2 and create a dictionary to store mappings
+mapping_dict = {}
+with open("taxonomic_info.txt", "r") as file2:
+    for line in file2:
+        line = line.strip().split("\t")
+        mapping_dict[line[0]] = line[1]
+
+# Process File 1 and append information from File 2
+output_lines = []
+for line in lines_file1:
+    if line.startswith(">"):
+        key = line.split("_")[0]
+        if key in mapping_dict:
+            line = line.strip() + "|" + mapping_dict[key] + "\n"
+    output_lines.append(line)
+
+# Write the output to a new file
+with open("6-MMETSP-SMT_Proteins-Filtered.annotated.fasta", "w") as outfile:
+    outfile.writelines(output_lines)
+
+quit()
+
+# cleanup
+rm species_names.txt
+rm taxonomic_info.txt

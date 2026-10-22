@@ -17,9 +17,9 @@
 ##############################################################
 ##############################################################
 
-#################################
-# Download and query the genomes
-#################################
+####################################
+# 1. Download and query the genomes
+####################################
 # Requires miniprot v0.18-r281
 
 # Pyramimonas parkeae
@@ -76,9 +76,10 @@ miniprot GCF_000001735.4_TAIR10.1_genomic.fna \
 Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --trans > 1-Athaliana-hits.trans
 
 
-######################################
-# Convert transcript output to fasta
-######################################
+####################################################################
+# 2. Convert transcript output to fasta and dereplicate with CD-HIT
+####################################################################
+# Requires CD-HIT v4.8.1
 
 for file in *-hits.trans; do
   awk '
@@ -100,18 +101,15 @@ sed '/^>/ s/^>.*|/>Pyramimonas_sp|/' 1-Psp-hits.tmp > 2-Psp-hits.fasta
 
 rm *tmp
 
-#################################
-# Dereplicate with cd-hit v4.8.1
-#################################
-# Requires CD-HIT v4.8.1
+## Dereplicate with cd-hit v4.8.1 ##
 
 for file in *-hits.fasta; do
  cd-hit -i $file -o "${file%.fasta}.cd-hit.fasta"
 done
 
-###########################
-# Corroborate with tblastn 
-###########################
+###############################
+# 3. Corroborate with tblastn 
+###############################
 # Requires blast v2.16.0
 
 makeblastdb -in GCA_018697155.1_Pparkeae1.0_genomic.fna -dbtype nucl -out GCA_018697155.1
@@ -130,11 +128,15 @@ makeblastdb -in GCF_000001735.4_TAIR10.1_genomic.fna -dbtype nucl -out GCF_00000
 tblastn -query Query.fasta -db GCF_000001735.4 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
  > 3-Athaliana.hits.tblastn.tsv
 
-####################
-# Collect sequences
-####################
+######################
+# 4. Collect sequences
+######################
 
 cat *cd-hit.fasta > 4-SMT_Sequences.fasta
+
+###########################
+# 5. Vet with InterProScan
+###########################
 
 # Sequences from 4-SMT_Sequences.fasta sent to InterProScan for protein domain identification 
 	# https://www.ebi.ac.uk/interpro/search/sequence/
@@ -146,9 +148,9 @@ cat *cd-hit.fasta > 4-SMT_Sequences.fasta
 #####################################
 #####################################
 
-##########################
-# Extract genomic contigs
-##########################
+#############################
+# 6. Extract genomic contigs
+#############################
 # Requires seqtk v1.5-r133
 
 # Identify contigs containing candidate SMT alignments.
@@ -164,7 +166,10 @@ awk -F '\t' '$0 !~ /^#/ && $3 == "mRNA" {print $1}' \
     1-Psp-hits.gff \
     | sort -u > 6-Psp-SMT-contigs.txt
 
-# Extract complete contigs using seqtk.
+##########################################
+# 7. Extract complete contigs using seqtk
+##########################################
+
 seqtk subseq \
     GCA_018697155.1_Pparkeae1.0_genomic.fna \
     6-Pparkeae-SMT-contigs.txt \
@@ -180,11 +185,12 @@ seqtk subseq \
     6-Psp-SMT-contigs.txt \
     > 7-Psp-SMT-contigs.fna
 
-##################################################
-# Map Pyramimonas and Cymbomonas genes to genomes
-##################################################
+#####################################################
+# 8. Map Pyramimonas and Cymbomonas genes to genomes
+#####################################################
 # Requires EDirect v22.4
 
+######### Not Used #########
 # # Download TSA transcripts from all Pyramimonas species.
 # (
 # export PATH="/usr/bin:$PATH"
@@ -206,6 +212,7 @@ seqtk subseq \
 # )
 # 
 # No transcripts for Cymbomonas in the TSA! Switch to proteins
+######### Not Used #########
 
 (
 export PATH="/usr/bin:$PATH"
@@ -236,22 +243,7 @@ awk '/^>/ {n++} END {print n+0, "Cymbomonas proteins"}' \
 # 57774 Cymbomonas proteins
 
 
-# ###########################################################
-# # Align the transcripts to the whole genome with minimap2
-# ###########################################################
-# # Requires minimap2 v2.30-r1287
-# # Requires samtools v1.23.1
-# 
-# minimap2 -t 8 -ax splice:hq \
-#     GCA_018697155.1_Pparkeae1.0_genomic.fna \
-#     Pparkeae-TSA.fasta \
-#     | samtools sort -@ 4 -o Pparkeae-TSA.sorted.bam
-# 
-# samtools index Pparkeae-TSA.sorted.bam
-
-############################################
-# Align the proteins to the genome miniprot
-############################################
+## Align the proteins to the genome miniprot ##
 
 # More stringent cutoffs for this mapping run compared to the earlier exploratory analysis
 
@@ -330,9 +322,9 @@ $0 !~ /^#/ && ($1 in contigs) {print}
 
 
 
-##########################################
-# Remove redundant proteins with gffread
-##########################################
+############################################
+# 9. Remove redundant proteins with gffread
+############################################
 
 # remove miniprot’s ##PAF alignments
 

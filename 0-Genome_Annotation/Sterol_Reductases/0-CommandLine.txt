@@ -1,6 +1,20 @@
-#################################
-# Download and query the genomes
-#################################
+# Goal of code: Identify sterol reductases in Pyramimonas and Cymbomonas
+# Code designed by David Gold with assistance from GPT-6.1 Sol
+
+# Requires miniprot v0.18-r281
+
+# Requires blast v2.16.0
+# Requires CD-HIT v4.8.1
+# Requires EDirect v22.4
+# Requires minimap2 v2.30-r1287
+# Requires miniprot v0.18-r281
+# Requires samtools v1.23.1
+# Requires seqtk v1.5-r133
+
+####################################
+# 1. Download and query the genomes
+####################################
+# Requires miniprot v0.18-r281
 
 # Pyramimonas parkeae
 wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/697/155/GCA_018697155.1_Pparkeae1.0/GCA_018697155.1_Pparkeae1.0_genomic.fna.gz
@@ -84,10 +98,14 @@ miniprot GCA_979252865.1_ucPyrSpea1.1_genomic.fna Query.fasta -I --outs 0.3 --ou
 miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --gff > 1-Athaliana-hits.gff
 miniprot GCF_000001735.4_TAIR10.1_genomic.fna Query.fasta -I --outs 0.3 --outn 100 --outc 0.05 --trans > 1-Athaliana-hits.trans
 
+# Cleanup 
+rm GC*
+rm CA*
 
-######################################
-# Convert transcript output to fasta
-######################################
+#####################################################################
+# 2. Convert transcript output to fasta and dereplicate with CD-HIT
+#####################################################################
+# Requires CD-HIT v4.8.1
 
 for file in *-hits.trans; do
   awk '
@@ -109,47 +127,69 @@ sed '/^>/ s/^>.*|/>Pyramimonas_sp|/' 1-Psp-hits.tmp > 2-Psp-hits.fasta
 
 rm *tmp
 
-#################################
-# Dereplicate with cd-hit v4.8.1
-#################################
+## Dereplicate with cd-hit v4.8.1 ##
 
 for file in *-hits.fasta; do
  cd-hit -i $file -o "${file%.fasta}.cd-hit.fasta"
 done
 
-###########################
-# Corroborate with tblastn 
-###########################
+############################
+#3. Vet proteins with HMMER
+############################
+# Requires HMMER v3.4
+# Requires seqtk v1.4-r122
 
-makeblastdb -in GCA_018697155.1_Pparkeae1.0_genomic.fna -dbtype nucl -out GCA_018697155.1
-tblastn -query Query.fasta -db GCA_018697155.1 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
- > 3-Pparkeae.hits.tblastn.tsv
+cat *cd-hit.fasta > 3-ERG4_ERG24_genes.fasta
 
-makeblastdb -in GCA_001247695.2_ASM124769v2_genomic.fna -dbtype nucl -out CA_001247695.2
-tblastn -query Query.fasta -db CA_001247695.2 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
- > 3-Ctetramitiformis.hits.tblastn.tsv
+# Download Pfam database
+wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz
+gunzip Pfam-A.hmm.gz
 
-makeblastdb -in GCA_979252865.1_ucPyrSpea1.1_genomic.fna -dbtype nucl -out GCA_979252865.1
-tblastn -query Query.fasta -db GCA_979252865.1 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
- > 3-Psp.hits.tblastn.tsv
+# Prepare database
+hmmpress Pfam-A.hmm
 
-makeblastdb -in GCF_000001735.4_TAIR10.1_genomic.fna -dbtype nucl -out GCF_000001735.4
-tblastn -query Query.fasta -db GCF_000001735.4 -evalue 1e-5 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore sseq" \
- > 3-Athaliana.hits.tblastn.tsv
+# Run hmmscan
+hmmscan \
+  --cpu 8 \
+  -E 1e-5 \
+  --domE 1e-5 \
+  --domtblout 3-ERG4_ERG24-hmmscan.tbl \
+  Pfam-A.hmm \
+  3-ERG4_ERG24_genes.fasta > 3-ERG4_ERG24-hmmscan.log	
 
-####################
-# Collect sequences
-####################
+# Parse the results
+grep -v "^#" 3-ERG4_ERG24-hmmscan.tbl | \
+awk '{print $1"\t"$4"\t"$13"\t"$18"\t"$19}' \
+> 3-ERG4_ERG24-hmmscan.summary.tsv
 
-cat *cd-hit.fasta > 4-SMT_Sequences.fasta
+# Identify sequences with the reductase-specific "ERG4_ERG24" domain
+awk '$1=="ERG4_ERG24" {print $2}' 3-ERG4_ERG24-hmmscan.summary.tsv | sort -u > 3-ERG4_ERG24-sterol_reductase_genes.txt
 
-# Sequences from 4-SMT_Sequences.fasta sent to InterProScan for protein domain identification 
-	# https://www.ebi.ac.uk/interpro/search/sequence/
-	# Results saved as file "5-InterProScan_Results.tsv"
+# Extract sequences from FASTA file
+seqtk subseq 3-ERG4_ERG24_genes.fasta 3-ERG4_ERG24-sterol_reductase_genes.txt > 3-ERG4_ERG24_genes.vetted.fasta
 
-############
 # Cleanup 
-############
+rm Pfam-A*
+rm 3-ERG4_ERG24-hmmscan.log
+rm 3-ERG4_ERG24-hmmscan.tbl
 
-rm GC*
-rm CA*
+###########################
+# 4. Align and trim sequences
+###########################
+# Requires MAFFT v7.490
+# Requires trimAl v1.4.rev15
+
+# Combine results with query
+cat 3-ERG4_ERG24_genes.vetted.fasta Query.fasta > 4-Combined_ERG4_ERG24_genes.fasta
+
+mafft --auto 4-Combined_ERG4_ERG24_genes.fasta > 4-ERG4_ERG24_genes.mafft.fasta
+
+trimal -gappyout -in 4-ERG4_ERG24_genes.mafft.fasta -out 4-ERG4_ERG24_genes.trimal.fasta
+
+############################
+# Tree building with IQTree
+############################
+
+iqtree3 -s 4-ERG4_ERG24_genes.trimal.fasta -m LG -b 100 --prefix 5-IQTREE
+
+mv 5-IQTREE.contree 5-IQTREE.contree.tree
