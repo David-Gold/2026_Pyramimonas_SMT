@@ -1,0 +1,71 @@
+#################################
+# Collect Sequences from UniProt
+#################################
+
+# start with enzyme commission number search: 2.1.1.41
+# Downloaded 298 sequences, as well as their taxonomy
+
+# Query sp|P25087|ERG6_YEAST with an E-Threshold 0.00001
+	# Target database: UniProtKB reference proteomes + Swiss-ProtSelected taxonomy: \
+	# Chlorophyta [3041], Prasinodermophyta [2806169], Sar [2698737], Rhodophyta [2763], \
+	# Ichthyosporea [127916], Filasterea [2687318], Choanoflagellata [28009], Malawimonadida \
+	# [2795258], Haptista [2608109], Glaucocystophyceae [38254], Discoba [2611352], \
+	# Cryptophyceae [3027], Apusozoa [554296], Amoebozoa [554915]
+
+#############################
+# Identify conserved domains
+#############################
+# Requires HMMER v3.4
+# Requires seqkit v2.13.0
+
+# Download Pfam database
+wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz
+gunzip Pfam-A.hmm.gz
+
+# Prepare database
+hmmpress Pfam-A.hmm
+
+# Run hmmscan
+hmmscan \
+  --cpu 8 \
+  -E 1e-5 \
+  --domE 1e-5 \
+  --domtblout 2-pfam_domains.tbl \
+  Pfam-A.hmm \
+  1-Annotated_Proteins.fasta > 2-pfam_scan.log	
+
+# Parse the results
+grep -v "^#" 2-pfam_domains.tbl | \
+awk '{print $1"\t"$4"\t"$13"\t"$18"\t"$19}' \
+> 2-domains_summary.tsv
+
+#Cleanup 
+rm Pfam-A*
+rm 2-pfam_scan.log
+rm 2-pfam_domains.tbl
+
+# Identify sequences with the SMT-specific "Sterol_MT_C" domain
+awk '$1=="Sterol_MT_C" {print $2}' 2-domains_summary.tsv | sort -u > 2-sterol_mt_c_genes.txt
+
+# Extract sequences from FASTA file
+seqkit grep -f 2-sterol_mt_c_genes.txt 1-Annotated_Proteins.fasta > 2-sterol_mt_c_proteins.fasta
+
+###########################
+# Align and trim sequences
+###########################
+# Requires MAFFT v7.490
+# Requires trimAl v1.4.rev15
+
+mafft --auto 2-sterol_mt_c_proteins.fasta > 3-sterol_mt_c_proteins.mafft.fasta
+
+trimal -gappyout -in 3-sterol_mt_c_proteins.mafft.fasta -out 4-sterol_mt_c_proteins.trimal.fasta
+
+
+######################
+# Create initial tree
+######################
+# Requires IQ-TREE v3.1.2-h6cc7423_0 
+
+iqtree3 -s 4-sterol_mt_c_proteins.trimal.fasta -m LG --alrt 1000 -B 1000 --prefix 5-IQTREE
+
+mv 5-IQTREE.contree 6-IQTREE.contree.tree 

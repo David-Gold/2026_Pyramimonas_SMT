@@ -382,6 +382,15 @@ gffread \
     9-Ctetramitiformis-collapsed.gff \
     -g 7-Ctetramitiformis-SMT-contigs.fna \
     -y 9-Ctetramitiformis-collapsed.proteins.fasta
+
+##############################
+# Visualize results with IGV 
+##############################
+# Requires IGV: https://igv.org/
+
+# Genome files = 7-*-SMT-contigs.fna
+# SMT model file = 1-*-hits.gff
+# All gene models file = 8-*-neighbor-models.selected-contigs.gff
     
 ############
 # Cleanup 
