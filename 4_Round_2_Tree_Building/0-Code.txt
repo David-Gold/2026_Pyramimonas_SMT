@@ -7,7 +7,7 @@
 # Combine data
 cat 0-MMETEP-Database/6-MMETSP-SMT_Proteins-Filtered.annotated.fasta \
 0-NCBI-Database/3-sterol_mt_c_proteins.annotated.fasta \
-../2-Round_1_Tree_Building/2_Additional_SMTs.annotated.fasta \
+../2-Round_1_Tree_Building/3_All_Vetted_SMT_Data.fasta \
 > 1-Round2_SMT_Seqeunces.fasta
 
 # Delete microbe sequences

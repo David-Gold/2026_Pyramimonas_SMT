@@ -1,0 +1,213 @@
+
+# Get tree data
+
+
+
+###############################################################
+# Get species tree with Open Tree of Life (performed in Python3)
+###############################################################
+# Early versions of code: OTL could not identify "Galdieria yellowstonensis", "Chrysochromulina tobinii"
+# Species names replaced with genus names in taxa block
+
+
+Python3
+
+import re
+import requests
+import warnings
+
+taxa = [
+    "Acanthamoeba castellanii",
+    "Achlya hypogyna",
+    "Adineta steineri",
+    "Amphimedon queenslandica",
+    "Angomonas deanei",
+    "Aphanomyces invadans",
+    "Arabidopsis thaliana",
+    "Aureococcus anophagefferens",
+    "Aureoumbra lagunensis",
+    "Candida boidinii",
+    "Cavenderia fasciculata",
+    "Chrysochromulina",
+    "Chrysophaeum taylorii",
+    "Chrysoreinhardia",
+    "Cyanidium caldarium",
+    "Cymbomonas tetramitiformis",
+    "Dictyostelium purpureum",
+    "Emiliania huxleyi",
+    "Galdieria",
+    "Geodia barretti",
+    "Leishmania tarentolae",
+    "Leptomonas pyrrhocoris",
+    "Micromonas commoda",
+    "Mycoemilia scoparia",
+    "Ostreococcus tauri",
+    "Paralvinella palmiformis",
+    "Pelagococcus subviridis",
+    "Pelagomonas calceolata",
+    "Perkinsus marinus",
+    "Polarella glacialis",
+    "Porites lobata",
+    "Prorocentrum cordatum",
+    "Prototheca wickerhamii",
+    "Prymnesium parvum",
+    "Pycnococcus provasolii",
+    "Pyramimonas parkeae",
+    "Pyramimonas sp",
+    "Rhodosorus marinus",
+    "Ridgeia piscesae",
+    "Rotaria socialis",
+    "Saccharomyces cerevisiae",
+    "Seminavis robusta",
+    "Symbiodinium microadriaticum",
+    "Tetradesmus obliquus",
+    "Thalassiosira pseudonana",
+    "Tilletia horrida",
+    "Trypanosoma theileri",
+    "Vanrija albida",
+]
+
+BASE_URL = "https://api.opentreeoflife.org/v3"
+OUTPUT_FILE = "6_Species_Tree.nwk"
+
+
+def clean_taxon_name(name: str) -> str:
+    name = name.strip()
+    name = re.sub(r"\s+metagenome\b", "", name, flags=re.I)
+
+    if re.fullmatch(r".+\s+sp\.?", name, flags=re.I):
+        name = re.sub(r"\s+sp\.?$", "", name, flags=re.I)
+
+    return re.sub(r"\s+", " ", name).strip()
+
+
+def post(endpoint, payload):
+    r = requests.post(f"{BASE_URL}/{endpoint}", json=payload, timeout=60)
+    if not r.ok:
+        print(f"\n{endpoint} failed with {r.status_code}")
+        print("Payload:", payload)
+        print("Body:", r.text)
+    r.raise_for_status()
+    return r.json()
+
+
+cleaned = [clean_taxon_name(x) for x in taxa]
+
+tnrs = post(
+    "tnrs/match_names",
+    {
+        "names": cleaned,
+        "do_approximate_matching": True,
+    },
+)
+
+ott_ids = []
+matched_rows = []
+unresolved = []
+approximate_matches = []
+substitutions = []
+
+for item in tnrs["results"]:
+    query_name = item.get("name", "")
+    matches = item.get("matches", [])
+
+    if not matches:
+        unresolved.append(query_name)
+        warnings.warn(f"No OpenTree match found for: {query_name}")
+        continue
+
+    best = matches[0]
+    taxon = best["taxon"]
+    ott_id = taxon.get("ott_id")
+    tax_name = taxon.get("name")
+    is_approx = bool(best.get("is_approximate_match"))
+
+    matched_rows.append((query_name, tax_name, ott_id, is_approx))
+
+    if is_approx:
+        approximate_matches.append((query_name, tax_name))
+        warnings.warn(f"Approximate match used for {query_name} -> {tax_name}")
+
+    if query_name != tax_name:
+        substitutions.append((query_name, tax_name))
+
+    if ott_id is not None:
+        ott_ids.append(int(ott_id))
+
+ott_ids = list(dict.fromkeys(ott_ids))
+
+print("\nMatched taxa:")
+for row in matched_rows:
+    print(row)
+
+print("\nUnresolved taxa:")
+for x in unresolved:
+    print(x)
+
+print("\nApproximate matches used:")
+for x in approximate_matches:
+    print(x)
+
+print("\nSubstitutions made:")
+for x in substitutions:
+    print(x)
+
+print("\nOTT IDs:")
+print(ott_ids)
+
+if len(ott_ids) < 2:
+    raise RuntimeError("Need at least two resolved taxa to build a tree.")
+
+mrca = post(
+    "taxonomy/mrca",
+    {
+        "ott_ids": ott_ids,
+    },
+)
+
+print("\nMRCA taxon name:", mrca.get("tax_name"))
+print("MRCA OTT ID:", mrca.get("ott_id"))
+
+tree_data = post(
+    "tree_of_life/induced_subtree",
+    {
+        "ott_ids": ott_ids,
+        "label_format": "name",
+    },
+)
+
+newick = tree_data["newick"]
+
+with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    f.write(newick.rstrip(";") + ";\n")
+
+print(f"\nTree saved to {OUTPUT_FILE}")
+print(newick)
+
+# Substitutions made:
+# ('Candida boidinii', '[Candida] boidinii')
+# ('Tilletia horrida', 'Tilletia barclayana')
+# ('Vanrija albida', 'Cryptococcus ramirezgomezianus')
+
+
+################################
+# Test for HGT with RANGER-DTL
+################################
+
+# Combine species tree and gene tree as input file 
+# Fix names in species tree; manually break polytomies using 6-IQTREE.contree.annotations.pdf as a guide
+
+Requires RANGER-DTL 2.0: https://compbio.engr.uconn.edu/software/RANGER-DTL/
+
+# Make directory for Ranger-DTL output files
+mkdir -p 8_Ranger-DTL
+
+# RUN RANGER_DTL
+
+for i in {1..100}; do
+/Users/dgold/Documents/Bioinformatics/Ranger_DTL_2/CorePrograms/Ranger-DTL.mac --seed $i -T 10 -i 7_Ranger_DTL-Input.nwk -o 8_Ranger-DTL/rangerOutput$i
+done
+
+# Create a single reconciliation output aggregating the 100 individual reconciliations
+/Users/dgold/Documents/Bioinformatics/Ranger_DTL_2/CorePrograms/AggregateRanger.mac 8_Ranger-DTL/rangerOutput >> 9_SMT_AggregateOutput.txt
+

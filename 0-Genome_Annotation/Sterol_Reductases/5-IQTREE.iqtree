@@ -1,0 +1,231 @@
+IQ-TREE 3.1.2 built May 17 2026
+
+Input file name: 4-ERG4_ERG24_genes.trimal.fasta
+Type of analysis: tree reconstruction + non-parametric bootstrap (100 replicates)
+Random seed number: 234752
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 34 sequences with 346 amino-acid sites
+Number of constant sites: 17 (= 4.91329% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 17 (= 4.91329% of all sites)
+Number of parsimony informative sites: 310
+Number of distinct site patterns: 344
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16549.9591 (s.e. 405.5690)
+Unconstrained log-likelihood (without tree): -2020.0952
+Number of free parameters (#branches + #model parameters): 65
+Akaike information criterion (AIC) score: 33229.9183
+Corrected Akaike information criterion (AICc) score: 33260.5612
+Bayesian information criterion (BIC) score: 33479.9368
+
+Total tree length (sum of branch lengths): 14.7385
+Sum of internal branch lengths: 4.8375 (32.8221% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arabidopsis_thaliana|NC_003070.9' is drawn at root
+Numbers in parentheses are  standard bootstrap support (%)
+
++----Arabidopsis_thaliana|NC_003070.9
+|
+|                                        +--------Cymbomonas_tetramitiformis|LGRX02034113.1
+|                                     +--| (75)
+|                                     |  |  +--------Pyramimonas_parkeae|NHOP01016581.1
+|                                     |  +--| (58)
+|                                     |     |  +--Pyramimonas_parkeae|NHOP01024075.1
+|                                     |     +--| (62)
+|                                     |        +--Pyramimonas_sp|OZ409771.1
+|                                  +--| (65)
+|                                  |  |   +------C14SR|XP_022838564.1|Ostreococcus_tauri
+|                                  |  +---| (95)
+|                                  |      +-----C14SR|XP_003055289.1|Micromonas_pusilla_CCMP1545
+|                               +--| (50)
+|                               |  +---------C14SR|XP_009038891.1|Aureococcus_anophagefferens
+|                            +--| (36)
+|                            |  |  +--------------C14SR|P32462.1|ERG24_YEAST
+|                            |  +--| (30)
+|                            |     +---------C14SR|A0AAD5SYL7|Physocladia_obscura
+|                         +--| (21)
+|                         |  |               +--C14SR|O76062|ERG24_HUMAN
+|                         |  |       +-------| (100)
+|                         |  |       |       +--C14SR|Q71KT5|ERG24_MOUSE
+|                         |  |  +----| (100)
+|                         |  |  |    |     +--C14SR|Q14739|LBR_HUMAN
+|                         |  |  |    |  +--| (95)
+|                         |  |  |    |  |  +--C14SR|Q3U9G9|LBR_MOUSE
+|                         |  |  |    +--| (100)
+|                         |  |  |       +----C14SR|P23913.1|CHICK
+|                         |  +--| (48)
+|                         |     |  +---------C14SR|XP_065183875.1|Sycon_ciliatum
+|                         |     +--| (49)
+|                         |        +------C14SR|XP_019862998.1|Amphimedon_queenslandica
+|                     +---| (58)
+|                     |   +-------C14SR|XP_001749711.1|Monosiga_brevicollis
+|              +------| (100)
+|              |      |                       +-------------C24SR|P25340.2|ERG4_YEAST
+|              |      |                    +--| (25)
+|              |      |                    |  +------------C24SR|XP_009040673.1|Aureococcus_anophagefferens
+|              |      |                 +--| (39)
+|              |      |                 |  +-----------C24SR|XP_001746631.1|Monosiga_brevicollis
+|              |      |              +--| (38)
+|              |      |              |  +------------C24SR|XP_004366056.1|Capsaspora_owczarzaki
+|              |      +--------------| (100)
+|              |                     |  +----------C24SR|XP_065190018.1|Sycon_ciliatum
+|              |                     +--| (83)
+|              |                        |        +-------C24SR|XP_028884590.1|Trypanosoma_theileri
+|              |                        +--------| (100)
+|              |                                 +--C24SR|XP_010702166.1|Leishmania_panamensis
+|     +--------| (100)
+|     |        |           +--DHCR7|NP_001186419.2|Gallus_gallus
+|     |        |     +-----| (100)
+|     |        |     |     |  +--DHCR7|XP_006508539.2|Mus_musculus
+|     |        |     |     +--| (99)
+|     |        |     |        +--DHCR7|NP_001157289.1|Homo_sapiens
+|     |        +-----| (100)
+|     |              +----------DHCR7|A0AAD5TF53|Physocladia_obscura
+|  +--| (78)
+|  |  +--------------------DHCR7|XP_009033453.1|Aureococcus_anophagefferens
++--| (97)
+|  +--------DHCR7|XP_003385786.1|Amphimedon_queenslandica
+|
+|  +----Cymbomonas_tetramitiformis|LGRX02035313.1
++--| (95)
+   |  +----Pyramimonas_parkeae|NHOP01030645.1
+   +--| (91)
+      +---Pyramimonas_sp|OZ409772.1
+
+Tree in newick format:
+
+(Arabidopsis_thaliana|NC_003070.9:0.2120937414,((((((((((Cymbomonas_tetramitiformis|LGRX02034113.1:0.3463666777,(Pyramimonas_parkeae|NHOP01016581.1:0.3521891665,(Pyramimonas_parkeae|NHOP01024075.1:0.1109800273,Pyramimonas_sp|OZ409771.1:0.1106877623)62:0.0757784755)58:0.0690174986)75:0.1178410996,(C14SR|XP_022838564.1|Ostreococcus_tauri:0.2683903981,C14SR|XP_003055289.1|Micromonas_pusilla_CCMP1545:0.2453169751)95:0.1558870767)65:0.0812968522,C14SR|XP_009038891.1|Aureococcus_anophagefferens:0.4074919434)50:0.1080969062,(C14SR|P32462.1|ERG24_YEAST:0.5862094851,C14SR|A0AAD5SYL7|Physocladia_obscura:0.3964018778)30:0.1201455465)36:0.0517802255,(((C14SR|O76062|ERG24_HUMAN:0.0725819069,C14SR|Q71KT5|ERG24_MOUSE:0.0798670148)100:0.3096407572,((C14SR|Q14739|LBR_HUMAN:0.0668657080,C14SR|Q3U9G9|LBR_MOUSE:0.1017663930)95:0.0854702615,C14SR|P23913.1|CHICK:0.1972982721)100:0.1022279573)100:0.1968482426,(C14SR|XP_065183875.1|Sycon_ciliatum:0.4074444888,C14SR|XP_019862998.1|Amphimedon_queenslandica:0.2905416930)49:0.0813983907)48:0.0709683144)21:0.0643074549,C14SR|XP_001749711.1|Monosiga_brevicollis:0.3193141567)58:0.1628201350,((((C24SR|P25340.2|ERG4_YEAST:0.5526695667,C24SR|XP_009040673.1|Aureococcus_anophagefferens:0.5192517215)25:0.0817355702,C24SR|XP_001746631.1|Monosiga_brevicollis:0.4788695880)39:0.1005422380,C24SR|XP_004366056.1|Capsaspora_owczarzaki:0.4932009127)38:0.0860679219,(C24SR|XP_065190018.1|Sycon_ciliatum:0.4313157044,(C24SR|XP_028884590.1|Trypanosoma_theileri:0.3340537830,C24SR|XP_010702166.1|Leishmania_panamensis:0.1222351145)100:0.3765165268)83:0.1266399398)100:0.5727552665)100:0.2709094778,((DHCR7|NP_001186419.2|Gallus_gallus:0.0769878316,(DHCR7|XP_006508539.2|Mus_musculus:0.0202299682,DHCR7|NP_001157289.1|Homo_sapiens:0.0829405890)99:0.0676760526)100:0.2426118183,DHCR7|A0AAD5TF53|Physocladia_obscura:0.4266160946)100:0.2343624627)100:0.3660923858,DHCR7|XP_009033453.1|Aureococcus_anophagefferens:0.8111015603)78:0.0968365033,DHCR7|XP_003385786.1|Amphimedon_queenslandica:0.3735476861)97:0.1183605399,(Cymbomonas_tetramitiformis|LGRX02035313.1:0.2098986382,(Pyramimonas_parkeae|NHOP01030645.1:0.2129374438,Pyramimonas_sp|OZ409772.1:0.1833846133)91:0.1174225874)95:0.1254457619);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 100 bootstrap trees
+Log-likelihood of consensus tree: -16550.698540
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----Arabidopsis_thaliana|NC_003070.9
+|
+|                                       +-------Cymbomonas_tetramitiformis|LGRX02034113.1
+|                                    +--| (75)
+|                                    |  |  +-------Pyramimonas_parkeae|NHOP01016581.1
+|                                    |  +--| (58)
+|                                    |     |  +--Pyramimonas_parkeae|NHOP01024075.1
+|                                    |     +--| (62)
+|                                    |        +--Pyramimonas_sp|OZ409771.1
+|                                 +--| (65)
+|                                 |  |   +-----C14SR|XP_022838564.1|Ostreococcus_tauri
+|                                 |  +---| (95)
+|                                 |      +-----C14SR|XP_003055289.1|Micromonas_pusilla_CCMP1545
+|                              +--| (50)
+|                              |  +---------C14SR|XP_009038891.1|Aureococcus_anophagefferens
+|                           +--| (36)
+|                           |  |  +--------------C14SR|P32462.1|ERG24_YEAST
+|                           |  +--| (30)
+|                           |     +---------C14SR|A0AAD5SYL7|Physocladia_obscura
+|                        +--| (21)
+|                        |  |              +--C14SR|O76062|ERG24_HUMAN
+|                        |  |       +------| (100)
+|                        |  |       |      +--C14SR|Q71KT5|ERG24_MOUSE
+|                        |  |  +----| (100)
+|                        |  |  |    |     +--C14SR|Q14739|LBR_HUMAN
+|                        |  |  |    |  +--| (95)
+|                        |  |  |    |  |  +--C14SR|Q3U9G9|LBR_MOUSE
+|                        |  |  |    +--| (100)
+|                        |  |  |       +----C14SR|P23913.1|CHICK
+|                        |  +--| (48)
+|                        |     |  +---------C14SR|XP_065183875.1|Sycon_ciliatum
+|                        |     +--| (49)
+|                        |        +------C14SR|XP_019862998.1|Amphimedon_queenslandica
+|                    +---| (58)
+|                    |   +-------C14SR|XP_001749711.1|Monosiga_brevicollis
+|              +-----| (100)
+|              |     |            +------------C24SR|P25340.2|ERG4_YEAST
+|              |     +------------| (100)
+|              |                  |        +----------C24SR|XP_001746631.1|Monosiga_brevicollis
+|              |                  |     +--| (21)
+|              |                  |     |  +-------------C24SR|XP_009040673.1|Aureococcus_anophagefferens
+|              |                  |  +--| (35)
+|              |                  |  |  +------------C24SR|XP_004366056.1|Capsaspora_owczarzaki
+|              |                  +--| (40)
+|              |                     |   +---------C24SR|XP_065190018.1|Sycon_ciliatum
+|              |                     +---| (83)
+|              |                         |        +-------C24SR|XP_028884590.1|Trypanosoma_theileri
+|              |                         +--------| (100)
+|              |                                  +--C24SR|XP_010702166.1|Leishmania_panamensis
+|     +--------| (100)
+|     |        |           +--DHCR7|NP_001186419.2|Gallus_gallus
+|     |        |     +-----| (100)
+|     |        |     |     |  +--DHCR7|XP_006508539.2|Mus_musculus
+|     |        |     |     +--| (99)
+|     |        |     |        +--DHCR7|NP_001157289.1|Homo_sapiens
+|     |        +-----| (100)
+|     |              +---------DHCR7|A0AAD5TF53|Physocladia_obscura
+|  +--| (78)
+|  |  +-------------------DHCR7|XP_009033453.1|Aureococcus_anophagefferens
++--| (97)
+|  +--------DHCR7|XP_003385786.1|Amphimedon_queenslandica
+|
+|  +----Cymbomonas_tetramitiformis|LGRX02035313.1
++--| (95)
+   |  +----Pyramimonas_parkeae|NHOP01030645.1
+   +--| (91)
+      +---Pyramimonas_sp|OZ409772.1
+
+
+Consensus tree in newick format: 
+
+(Arabidopsis_thaliana|NC_003070.9:0.2139813451,((((((((((Cymbomonas_tetramitiformis|LGRX02034113.1:0.3456993337,(Pyramimonas_parkeae|NHOP01016581.1:0.3487878518,(Pyramimonas_parkeae|NHOP01024075.1:0.1113880724,Pyramimonas_sp|OZ409771.1:0.1092810197)62:0.0795600631)58:0.0656701210)75:0.1168547402,(C14SR|XP_022838564.1|Ostreococcus_tauri:0.2683847465,C14SR|XP_003055289.1|Micromonas_pusilla_CCMP1545:0.2455110526)95:0.1573402638)65:0.0833363902,C14SR|XP_009038891.1|Aureococcus_anophagefferens:0.4043668173)50:0.1081716523,(C14SR|P32462.1|ERG24_YEAST:0.5863277258,C14SR|A0AAD5SYL7|Physocladia_obscura:0.3972075845)30:0.1193738916)36:0.0508736424,(((C14SR|O76062|ERG24_HUMAN:0.0707416063,C14SR|Q71KT5|ERG24_MOUSE:0.0816862427)100:0.3101754610,((C14SR|Q14739|LBR_HUMAN:0.0666989282,C14SR|Q3U9G9|LBR_MOUSE:0.1019413941)95:0.0841626753,C14SR|P23913.1|CHICK:0.1989463171)100:0.1026089746)100:0.1974489047,(C14SR|XP_065183875.1|Sycon_ciliatum:0.4096777110,C14SR|XP_019862998.1|Amphimedon_queenslandica:0.2880734693)49:0.0804861902)48:0.0706976840)21:0.0637278455,C14SR|XP_001749711.1|Monosiga_brevicollis:0.3225384334)58:0.1732813957,(C24SR|P25340.2|ERG4_YEAST:0.5318239507,(((C24SR|XP_001746631.1|Monosiga_brevicollis:0.4607482327,C24SR|XP_009040673.1|Aureococcus_anophagefferens:0.5520740217)21:0.0721567655,C24SR|XP_004366056.1|Capsaspora_owczarzaki:0.5158339830)35:0.0823472316,(C24SR|XP_065190018.1|Sycon_ciliatum:0.4234110762,(C24SR|XP_028884590.1|Trypanosoma_theileri:0.3311781251,C24SR|XP_010702166.1|Leishmania_panamensis:0.1254659712)100:0.3843262275)83:0.1745544878)40:0.0893835735)100:0.5272422546)100:0.2557458947,((DHCR7|NP_001186419.2|Gallus_gallus:0.0760441038,(DHCR7|XP_006508539.2|Mus_musculus:0.0202154761,DHCR7|NP_001157289.1|Homo_sapiens:0.0829613612)99:0.0689951832)100:0.2460054608,DHCR7|A0AAD5TF53|Physocladia_obscura:0.4231567977)100:0.2344564773)100:0.3641714421,DHCR7|XP_009033453.1|Aureococcus_anophagefferens:0.8147403083)78:0.0959569854,DHCR7|XP_003385786.1|Amphimedon_queenslandica:0.3699037578)97:0.1201309180,(Cymbomonas_tetramitiformis|LGRX02035313.1:0.2092631447,(Pyramimonas_parkeae|NHOP01030645.1:0.2132592569,Pyramimonas_sp|OZ409772.1:0.1833367415)91:0.1179245462)95:0.1242638034);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 5-IQTREE.treefile -m "LG" --length 346
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 4-ERG4_ERG24_genes.trimal.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 4-ERG4_ERG24_genes.trimal.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Oct 22 16:47:23 2026
+Total CPU time used: 613.864477 seconds (0h:10m:13s)
+Total wall-clock time used: 617.6165061 seconds (0h:10m:17s)
+
