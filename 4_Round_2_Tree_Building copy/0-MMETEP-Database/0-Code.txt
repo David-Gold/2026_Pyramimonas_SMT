@@ -1,0 +1,308 @@
+# Code written by David Gold with assistance from GPT-6.1 Sol
+# Run on a Mac system 
+
+###############################################################################
+# 0. Download data from MMETSP re-assemblies (https://zenodo.org/records/1212585; BioProject PRJNA231566)
+###############################################################################
+
+mkdir -p 1-MMETSP_downloads
+
+while read -r ID REST; do
+    [[ "$ID" == MMETSP* ]] || continue
+    FILE="${ID}.trinity_out_2.2.0.Trinity.fasta.renamed.fasta"
+    curl -fL -C - -o "1-MMETSP_downloads/$FILE" "https://zenodo.org/records/1212585/files/$FILE?download=1"
+done < 1-MMETSP-Data.txt
+
+# Append species names to datasets
+tail -n +2 1-MMETSP-Data.txt | while read -r ID SPECIES REST; do
+    for FILE in 1-MMETSP_downloads/"$ID".*; do
+        [[ -f "$FILE" ]] || continue
+        mv "$FILE" "1-MMETSP_downloads/${SPECIES}|$(basename "$FILE")"
+    done
+done
+
+# Append species names to fasta headers
+for FILE in 1-MMETSP_downloads/*; do
+    SPECIES=$(basename "$FILE" | sed 's/_MMETSP.*//')
+    sed -i '' "/^>/s/^>/>${SPECIES}|/" "$FILE"
+done
+
+##################################
+# 1. Search for SMTs using tblastn
+##################################
+# Requires BLAST v2.16.0+
+# Requires seqtk v1.4-r122
+
+# Combine datasets
+cat 1-MMETSP_downloads/* > 1-MMETSP.fasta
+
+# Create database
+makeblastdb -in 1-MMETSP.fasta -dbtype nucl -out MMETSP
+
+# Create query
+echo ">tr|A0ABR1G6H9
+MEDPTVVAACVAGGVVAATGCYMAYQKSAGVTRDASGGTGAAFEGQLAAGVNMLSNGDSV
+LAREKVENSMDEYAALFEGQTGKHSANGLTDEKGAVTSAESIKKRQEGYRTMVNNFYDLV
+TDFYEYGWCQSFHFAPRWQGETFLESIKRAEYHLCSRLGMKPGVKALDVGCGVGGPMRNM
+AIFSGASIEGITINEYQVKVGNKYHAQQGVADIAHTTRGDFQNLPGFADGELWEGIDYGD
+MDWTGKFDVAYEIEATCHSPDKTRCFSEVARCLKPGGLFAGYEWVVLPDRGYDGANPTHV
+AIKEGIEIGNGLPTLATPEKVVAALEAAGFEVLEHYDANRNVHSPVEIPWYDTLNGKFTL
+SGFRMTNLGRNCTHAMVTALETLRIAPKGTTHVSAMLNATALDLVEGGKQELFTPSYFFV
+ARKK
+>tr|F0Y131
+MSSEDILARYDRYYAGATDWGGAQPAHDDNNNAAATERYFTLITDFFEYGWGDAFHMAPL
+RPDWSFKRSMAYWEQNFVLTMGLKRDMRVADLGMGIGGPMRRVVEFTGANMTGVTICEHQ
+IKRAHAITAKLPQYIQDRTEYLRGDYNDLPAQMLPSTYDAAYFMESLSHSEDRASPLAQA
+AKIVKPGGIVAGWQWMLRPEFDYDNERHMDLKRGMEYGGGLRNLNKPDARIKEYERAGLE
+VLDSYDMGTDAIERGHLGWWVALTTGIDLPSRLTSSHWGRKLTMATTKLLEIIGVAEPGT
+LRTALMLEHCGFSAATAGELGIFTPAWVTISRVPLDKNDKAHAKRIADLQSNIALTLKEG
+SK
+>tr|F0YC91
+MVAPICANGLKLTVRFLSSLSTSKKHGRIDGYNKLQEGDDAGERNTEYAALVDSYYDLAT
+EFYEWGWGACFHFADRRGGETFAQSLLRHEYYLASRLAVSAGAKVLDCGCGIGGPMRNIA
+RFTRAQVTGITINQFQVDRGNALCASEGVAHLAKSVQGDFMALPFPEASFDGVYAIEATC
+HAPDRAKCYGEIYRVLKPGATFACYEWCLTDAYDGSERHKKLKKDIEVGDGLPDLCHTSV
+CTAALEAAGFDVVEARDCAADGMLDGGDPWHMPLVPSWHPLKWPRFQFNPVMYFLMPKIL
+SFFELIRLVPAGTSKTQVMLQAGGVGCAEGGITGAFTPMWLMVAKKPLK" > 1-Query.fasta
+
+# Perform tblastn
+tblastn \
+ -query 1-Query.fasta \
+ -db MMETSP \
+ -evalue 1e-5 \
+ -outfmt "6 qseqid sseqid pident length evalue bitscore sstart send sframe" \
+ -out 2-MMETSP.blast_results.txt
+
+# Extract tblastn hit IDs
+cut -f2 2-MMETSP.blast_results.txt | sort -u > 2-MMETSP-IDs.txt
+
+# Extract sequences based on ID names
+seqtk subseq 1-MMETSP.fasta 2-MMETSP-IDs.txt > 2-MMETSP.blast_results.fasta
+
+#Cleanup
+rm MMETSP*
+rm 1-Query.fasta
+rm 1-MMETSP.fasta
+rm -r 1-MMETSP_downloads
+
+##########################
+# 2. Translate sequences
+##########################
+# Requires transdecoder v6.0.0
+
+# Translate sequences
+TransDecoder -t 2-MMETSP.blast_results.fasta -m 50
+
+# Keep longest_orfs.pep file since this is a small dataset (Transdecoder usually works with transcriptomes)
+cp 2-MMETSP.blast_results.fasta.transdecoder_dir/longest_orfs.pep 2-MMETSP.blast_results.longest_orfs.fasta
+ 
+ # Cleanup
+ rm -r 2-MMETSP.blast_results.fasta.transdecoder*
+
+############################
+#3. Vet proteins with HMMER
+############################
+# Requires HMMER v3.4
+# Requires seqtk v1.4-r122
+
+# Download Pfam database
+wget https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz
+gunzip Pfam-A.hmm.gz
+
+# Prepare database
+hmmpress Pfam-A.hmm
+
+# Run hmmscan
+hmmscan \
+  --cpu 8 \
+  -E 1e-5 \
+  --domE 1e-5 \
+  --domtblout 3-MMETSP-hmmscan.tbl \
+  Pfam-A.hmm \
+  2-MMETSP.blast_results.longest_orfs.fasta > 3-MMETSP-hmmscan.log	
+
+# Parse the results
+grep -v "^#" 3-MMETSP-hmmscan.tbl | \
+awk '{print $1"\t"$4"\t"$13"\t"$18"\t"$19}' \
+> 3-MMETSP-hmmscan.summary.tsv
+
+# Identify sequences with the SMT-specific "Sterol_MT_C" domain
+awk '$1=="Sterol_MT_C" {print $2}' 3-MMETSP-hmmscan.summary.tsv | sort -u > 3-MMETSP-sterol_mt_c_genes.txt
+
+# Extract sequences from FASTA file
+seqtk subseq 2-MMETSP.blast_results.longest_orfs.fasta 3-MMETSP-sterol_mt_c_genes.txt > 3-MMETSP-sterol_mt_c_genes.fasta
+
+# Cleanup 
+rm Pfam-A*
+rm 3-MMETSP-hmmscan.log
+rm 3-MMETSP-hmmscan.tbl
+
+###################################
+#4. Remove duplicates with CD-HIT
+##################################
+# Requires CD-HIT v4.8.1
+
+mkdir -p Split_FASTA
+
+# Split the fasta file by species
+awk '
+/^>/ {
+    split(substr($0, 2), a, "|")
+    species = a[1]
+    file = "Split_FASTA/" species ".fasta"
+}
+{
+    print >> file
+}
+' 3-MMETSP-sterol_mt_c_genes.fasta
+
+# Run CD-HIT in a for loop
+for FILE in Split_FASTA/*.fasta; do
+    BASENAME=$(basename "$FILE" .fasta)
+    cd-hit -i "$FILE" -o "${BASENAME}.cd-hit.fasta"
+done
+
+# cleanup
+rm -r Split_FASTA
+rm *.fasta.clstr
+cat *.cd-hit.fasta > 4-MMETSP-SMT_Proteins.fasta
+rm *.cd-hit.fasta
+
+# Sequence names in 4-MMETSP-SMT_Proteins.fasta cleaned manually
+
+#############################
+#5. Reduce redundant species
+#############################
+# Diatoms have certain genera over-represented (e.g. 11 species of Thalassiosira)
+# If two or more members of the same genus have the same number of SMTs, then reduce it to one.
+
+# Generate a list of species to keep
+
+# Count number of genes for each species
+awk '
+/^>/ {
+    split(substr($0, 2), a, "|")
+    count[a[1]]++
+}
+END {
+    for (species in count)
+        print species "\t" count[species]
+}
+' 4-MMETSP-SMT_Proteins.fasta | sort -k1,1 > 5-MMETSP-SMT_Proteins-Species_Counts.txt
+
+# Generate a list of species to keep
+awk '{
+    split($1, a, "_")
+    genus = a[1]
+    key = genus "_" $2
+
+    if (!seen[key]++) print $1
+}' 5-MMETSP-SMT_Proteins-Species_Counts.txt > 5-Species_to_Keep.txt
+
+# Extract the corresponding FASTA sequences
+awk '
+NR==FNR {
+    keep[$1] = 1
+    next
+}
+/^>/ {
+    split(substr($0, 2), a, "|")
+    print_seq = (a[1] in keep)
+}
+print_seq {
+    print
+}
+' 5-Species_to_Keep.txt 4-MMETSP-SMT_Proteins.fasta > 5-MMETSP-SMT_Proteins-Filtered.fasta
+
+# Add second pipe (|) character after taxon names for standardization
+
+#############################################
+# Collect taxonomic information using Python
+#############################################
+# Requires python (v3.11.6)
+# Requires Biopython 
+
+# Create species list
+sed -n 's/^>\([^|]*\)|.*/\1/p' 5-MMETSP-SMT_Proteins-Filtered.fasta > species_names.txt
+# Remove species / strain info (doesn't work with NCBI)
+sed -i '' 's/ .*//' species_names.txt
+# Remove duplicates
+sort -u species_names.txt > tmp && mv tmp species_names.txt
+
+Python3
+
+from Bio import Entrez
+
+# Provide your email address to NCBI
+Entrez.email = "your.email@example.com"
+
+def get_taxonomic_info(species_name):
+    handle = Entrez.esearch(db="taxonomy", term=species_name)
+    record = Entrez.read(handle)
+    if record["Count"] == "0":
+        return f"No results found for {species_name}"
+    id_list = record["IdList"]
+    taxonomy_id = id_list[0]
+    handle = Entrez.efetch(db="taxonomy", id=taxonomy_id, retmode="xml")
+    records = Entrez.read(handle)
+    tax_info = records[0]['LineageEx']
+    extracted_info = []
+    for item in tax_info:
+        if item['Rank'] in ['kingdom', 'phylum', 'class', 'order', 'family']:
+            extracted_info.append(f"{item['Rank']}-{item['ScientificName']}")
+    return "--".join(extracted_info)
+
+# Read species names from a text file
+with open("species_names.txt", "r") as file:
+    species_list = [line.strip() for line in file]
+
+# Write taxonomic information to a file
+with open("taxonomic_info.txt", "w") as output_file:
+    for species in species_list:
+        info = get_taxonomic_info(species)
+        output_file.write(f"{species}\t{info}\n")
+
+quit()
+
+##################################################
+# Append taxonomic information to fasta sequences
+##################################################
+# Requires python (v3.11.6)
+
+# Format "taxonomic_info.txt" to match fasta file
+# Replace spaces with underscores
+sed -i '' 's/ /_/' taxonomic_info.txt
+# Add carat
+sed -i '' 's/^/>/' taxonomic_info.txt
+
+python3
+
+# Read File 1
+with open("5-MMETSP-SMT_Proteins-Filtered.fasta", "r") as file1:
+    lines_file1 = file1.readlines()
+
+# Read File 2 and create a dictionary to store mappings
+mapping_dict = {}
+with open("taxonomic_info.txt", "r") as file2:
+    for line in file2:
+        line = line.strip().split("\t")
+        mapping_dict[line[0]] = line[1]
+
+# Process File 1 and append information from File 2
+output_lines = []
+for line in lines_file1:
+    if line.startswith(">"):
+        key = line.split("_")[0]
+        if key in mapping_dict:
+            line = line.strip() + "|" + mapping_dict[key] + "\n"
+    output_lines.append(line)
+
+# Write the output to a new file
+with open("6-MMETSP-SMT_Proteins-Filtered.annotated.fasta", "w") as outfile:
+    outfile.writelines(output_lines)
+
+quit()
+
+# cleanup
+rm species_names.txt
+rm taxonomic_info.txt
