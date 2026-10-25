@@ -1,0 +1,297 @@
+
+
+ ------------ Reconciliation for Gene Tree 1 (rooted) -------------
+Species Tree: 
+((TrypanosomaXXtheileri,(LeishmaniaXXtarentolae,(LeptomonasXXpyrrhocoris,AngomonasXXdeanei)n4)n3)n2,((((ArabidopsisXXthaliana,((TetradesmusXXobliquus,ProtothecaXXwickerhamii)n10,(((MicromonasXXcommoda,OstreococcusXXtauri)n13,((PyramimonasXXparkeae,PyramimonasXXsp)n15,CymbomonasXXtetramitiformis)n14)n12,PycnococcusXXprovasolii)n11)n9)n8,(RhodosorusXXmarinus,(GaldieriaXXyellowstonensis,CyanidiumXXcaldarium)n17)n16)n7,((((((((SkeletonemaXXcostatum,(((CoscinodiscusXXwailesii,(ProbosciaXXalata,LeptocylindrusXXaporus)n29)n28,((((ChaetocerosXXaffinis,(EucampiaXXantarctica,ChaetocerosXXdichaeta)n34)n33,(AstrosyneXXradiata,((((GrammatophoraXXoceanica,(Synedropsis,LicmophoraXXparadoxa)n40)n39,((StauroneisXXconstricta,((Amphiprora,Entomoneis)n44,AmphoraXXcoffeaeformis)n43)n42,TryblionellaXXcompressa)n41)n38,AsterionellopsisXXglacialis)n37,ThalassionemaXXfrauenfeldii)n36)n35)n32,(((DitylumXXbrightwellii,(DetonulaXXconfervacea,(CyclotellaXXmeneghiniana,ThalassiosiraXXpseudonana)n49)n48)n47,(MinutocellusXXpolymorphus,ExtubocellulusXXspinifer)n50)n46,AttheyaXXseptentrionalis)n45)n31,ThalassiosiraXXantarctica)n30)n27,HelicothecaXXtamesis)n26)n25,SeminavisXXrobusta)n24,((PseudonitzschiaXXdelicatissima,PseudonitzschiaXXfraudulenta)n52,CraspedostaurosXXaustralis)n51)n23,((((Chrysoreinhardia,(Sarcinochrysis,ChrysocystisXXfragilis)n57)n56,AureoumbraXXlagunensis)n55,(AureococcusXXanophagefferens,((PelagomonasXXcalceolata,PelagococcusXXsubviridis)n60,ChrysophaeumXXtaylorii)n59)n58)n54,(((PseudopedinellaXXelastica,PteridomonasXXdanica)n63,RhizochromulinaXXmarina)n62,(DictyochaXXspeculum,FlorenciellaXXparvula)n64)n61)n53)n22,(AchlyaXXhypogyna,AphanomycesXXinvadans)n65)n21,StephanopyxisXXturris)n20,((CardiosporidiumXXcionae,(ChromeraXXvelia,VitrellaXXbrassicaformis)n68)n67,((DurusdiniumXXtrenchii,((SymbiodiniumXXpilosum,(SymbiodiniumXXmicroadriaticum,SymbiodiniumXXnecroappetens)n73)n72,EffreniumXXvoratum)n71)n70,(PerkinsusXXchesapeaki,(PerkinsusXXmarinus,PerkinsusXXolseni)n75)n74)n69)n66)n19,((EmilianiaXXhuxleyi,PrymnesiumXXparvum)n77,ChrysochromulinaXXtobinii)n76)n18)n6,(((DictyosteliumXXpurpureum,CavenderiaXXfasciculata)n80,AcanthamoebaXXcastellanii)n79,(((((AdinetaXXsteineri,RotariaXXsocialis)n85,(ParalvinellaXXpalmiformis,RidgeiaXXpiscesae)n86)n84,PoritesXXlobata)n83,(GeodiaXXbarretti,AmphimedonXXqueenslandica)n87)n82,(((CryptococcusXXramirezgomezianus,TilletiaXXhorrida)n90,(CandidaXXboidinii,SaccharomycesXXcerevisiae)n91)n89,MycoemiliaXXscoparia)n88)n81)n78)n5)n1;
+
+Gene Tree: 
+(((((((AcanthamoebaXXcastellanii__L8GNG7,(CavenderiaXXfasciculata__F4Q8V0,DictyosteliumXXpurpureum__F0ZU96)m9100)m7,((AchlyaXXhypogyna__A0A1V9ZB68,AphanomycesXXinvadans__A0A418AQ21)m13100,(((((((Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1,Entomoneis__MMETSP1443_TRINITYXXDN5805XXc0XXg1XXi1)m22100,AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN11131XXc0XXg1XXi1)m2142,(SeminavisXXrobusta__A0A9N8DP10,SeminavisXXrobusta__A0A9N8HZJ2)m26100)m2080,AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN589XXc0XXg2XXi1)m1980,((((AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1,ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN6463XXc8XXg1XXi1)m3316,(EucampiaXXantarctica__MMETSP1437_TRINITYXXDN3910XXc0XXg2XXi1,(LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN3778XXc0XXg1XXi1,StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1)m3848)m3630)m3214,(ChaetocerosXXdichaeta__MMETSP1447_TRINITYXXDN1755XXc0XXg1XXi1,(((DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1,ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN13392XXc1XXg1XXi1)m4581,ThalassiosiraXXpseudonana__B8BTY9)m4499,SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1)m4389)m4113)m3116,(DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN15607XXc0XXg1XXi1,HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1)m5098)m3026)m1886,SymbiodiniumXXmicroadriaticum__CAE7659762DOT1)m1745,((AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1,(((AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1,Chrysoreinhardia__MMETSP1164_TRINITYXXDN8811XXc8XXg1XXi1)m5954,ChrysophaeumXXtaylorii__A0AAD7XPJ2)m5841,(ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN9930XXc1XXg2XXi1,Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1)m6376)m5791)m5551,(PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN11022XXc0XXg1XXi1,PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1)m6661)m54100)m1696)m12100)m699,((((AdinetaXXsteineri__A0A814HII8,RotariaXXsocialis__A0A820MLT7)m7263,(AdinetaXXsteineri__A0A815EFA4,RotariaXXsocialis__A0A820IM84)m7599)m71100,AdinetaXXsteineri__A0A815Y4Z0)m70100,(((((AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1,(PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN13965XXc0XXg1XXi1,PelagomonasXXcalceolata__A0A8J2WQ70)m8569)m8368,PseudopedinellaXXelastica__MMETSP1068_TRINITYXXDN19938XXc1XXg2XXi1)m82100,(CymbomonasXXtetramitiformis__KAK3266281DOT1,PyramimonasXXparkeae__CAE8056733DOT1)m8956)m8155,((AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1,Chrysoreinhardia__MMETSP1164_TRINITYXXDN8695XXc33XXg1XXi1)m9364,((ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1,Sarcinochrysis__MMETSP1170_TRINITYXXDN6537XXc0XXg2XXi1)m9751,ChrysophaeumXXtaylorii__A0AAD7XHX6)m9644)m9299)m80100,((DurusdiniumXXtrenchii__CAK9006285DOT1,(EffreniumXXvoratum__CAJ1428667DOT1,((SymbiodiniumXXmicroadriaticum__OLP85101DOT1,SymbiodiniumXXnecroappetens__CAE7376308DOT1)m10791,SymbiodiniumXXpilosum__CAE7638357DOT1)m10695)m10438)m102100,((PerkinsusXXchesapeaki__CAO6007542DOT1,(PerkinsusXXmarinus__C5L3Q8,PerkinsusXXolseni__CAO6000954DOT1)m11499)m11299,PerkinsusXXchesapeaki__KAF4677673DOT1)m111100)m10191)m7987)m6918)m522,((((AmphimedonXXqueenslandica__A0AAN0JA60,(GeodiaXXbarretti__A0AA35X753,PoritesXXlobata__A0ABN8NNV1)m12375)m121100,(ParalvinellaXXpalmiformis__A0AAD9MVP9,RidgeiaXXpiscesae__A0AAD9KQL4)m126100)m12050,((((ArabidopsisXXthaliana__Q39227,ArabidopsisXXthaliana__Q94JS4)m132100,PycnococcusXXprovasolii__A0A830H528)m13163,(ProtothecaXXwickerhamii__A0AAD9IH62,TetradesmusXXobliquus__A0ABY8U5K7)m13699)m13095,((CymbomonasXXtetramitiformis__KAK3263259DOT1,PyramimonasXXparkeae__NHOP01001249)m140100,(MicromonasXXcommoda__C1E3X7,OstreococcusXXtauri__A0A090M8L4)m143100)m139100)m129100)m11947,((((((((((((((((Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1,Entomoneis__MMETSP1443_TRINITYXXDN10655XXc0XXg1XXi1)m161100,AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN190XXc0XXg1XXi1)m16065,((CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1,StauroneisXXconstricta__MMETSP1352_TRINITYXXDN8644XXc0XXg2XXi1)m16654,TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1)m165100)m15981,SeminavisXXrobusta__A0A9N8HNF1)m15881,LicmophoraXXparadoxa__MMETSP1360_TRINITYXXDN5164XXc0XXg1XXi1)m15745,AstrosyneXXradiata__MMETSP0418_TRINITYXXDN16231XXc0XXg1XXi1)m15628,(((((AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1,(DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN14232XXc0XXg1XXi1,HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1)m17999)m17730,(ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN4459XXc0XXg1XXi1,(PseudonitzschiaXXdelicatissima__MMETSP0327_TRINITYXXDN7752XXc0XXg1XXi1,ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1)m18486)m18256)m17624,StephanopyxisXXturris__MMETSP0794_TRINITYXXDN29558XXc0XXg1XXi1)m17519,(CoscinodiscusXXwailesii__MMETSP1066_TRINITYXXDN23563XXc1XXg1XXi1,((CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1,((DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2,ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN18799XXc0XXg1XXi1)m19465,ThalassiosiraXXpseudonana__B8C8Q5)m19389)m19197,ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1)m19055)m18841)m17433,(ExtubocellulusXXspinifer__MMETSP0699_TRINITYXXDN9332XXc3XXg2XXi1,MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2)m199100)m17332)m1559,Synedropsis__MMETSP1176_TRINITYXXDN8692XXc1XXg2XXi1)m15416,(AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN1632XXc0XXg1XXi1,AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1)m20396)m15320,EucampiaXXantarctica__MMETSP1437_TRINITYXXDN15503XXc11XXg2XXi1)m15225,GrammatophoraXXoceanica__MMETSP0009_TRINITYXXDN7343XXc0XXg1XXi1)m15146,LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN1382XXc0XXg1XXi1)m15046,((((((AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1,PelagococcusXXsubviridis__MMETSP0883_TRINITYXXDN10938XXc0XXg1XXi1)m21475,PelagomonasXXcalceolata__MMETSP0889_TRINITYXXDN14302XXc0XXg1XXi1)m213100,(((AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1,Chrysoreinhardia__MMETSP1164_TRINITYXXDN7427XXc0XXg1XXi1)m22096,ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN7031XXc0XXg1XXi1)m21946,ChrysophaeumXXtaylorii__A0AAD7UQ02)m21864)m21298,(PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN12934XXc0XXg1XXi1,PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1)m225100)m21172,((DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1,RhizochromulinaXXmarina__MMETSP1173_TRINITYXXDN9494XXc0XXg1XXi1)m22977,(FlorenciellaXXparvula__MMETSP1344_TRINITYXXDN17434XXc0XXg1XXi4,PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1)m23250)m22895)m21093,CymbomonasXXtetramitiformis__KAK3289553DOT1)m209100)m14930,StephanopyxisXXturris__MMETSP0794_TRINITYXXDN6842XXc0XXg1XXi1)m14839,((ChrysochromulinaXXtobinii__A0A0M0JKD8,EmilianiaXXhuxleyi__A0A0D3IUP7)m23848,PrymnesiumXXparvum__A0AB34JLY3)m237100)m147100,((((ArabidopsisXXthaliana__Q9LM02,TetradesmusXXobliquus__A0A383VBY7)m24529,(PycnococcusXXprovasolii__A0A830H9X2,(PyramimonasXXparkeae__NHOP01000835,PyramimonasXXsp__OZ409771)m250100)m24865)m24440,(MicromonasXXcommoda__C1DZG2,OstreococcusXXtauri__A0A090LZ63)m253100)m243100,(((CandidaXXboidinii__A0A9W6T3P4,SaccharomycesXXcerevisiae__P25087)m25896,(TilletiaXXhorrida__A0AAN6GW86,CryptococcusXXramirezgomezianus__A0ABR3Q4M5)m261100)m25779,MycoemiliaXXscoparia__A0A9W8DQY6)m256100)m24244)m1469)m1187)m46,((CyanidiumXXcaldarium__A0AAV9IVD9,(GaldieriaXXyellowstonensis__A0AAV9IIT1,GaldieriaXXyellowstonensis__A0AAV9IP41)m26899)m26652,RhodosorusXXmarinus__A0AAV8UMG4)m26574)m311,(CardiosporidiumXXcionae__KAF8822931DOT1,(ChromeraXXvelia__CEM40917DOT1,VitrellaXXbrassicaformis__CEL97673DOT1)m27455)m27295)m240,((AngomonasXXdeanei__A0A7G2C4A8,(LeishmaniaXXtarentolae__A0A640KUQ1,LeptomonasXXpyrrhocoris__A0A0M9G112)m28094)m27892,TrypanosomaXXtheileri__A0A1X0NFC9)m277100)m1;
+
+Reconciliation:
+AcanthamoebaXXcastellanii__L8GNG7: Leaf Node
+CavenderiaXXfasciculata__F4Q8V0: Leaf Node
+DictyosteliumXXpurpureum__F0ZU96: Leaf Node
+m9 = LCA[CavenderiaXXfasciculata__F4Q8V0, DictyosteliumXXpurpureum__F0ZU96]: Speciation, Mapping --> n80
+m7 = LCA[AcanthamoebaXXcastellanii__L8GNG7, DictyosteliumXXpurpureum__F0ZU96]: Speciation, Mapping --> n79
+AchlyaXXhypogyna__A0A1V9ZB68: Leaf Node
+AphanomycesXXinvadans__A0A418AQ21: Leaf Node
+m13 = LCA[AchlyaXXhypogyna__A0A1V9ZB68, AphanomycesXXinvadans__A0A418AQ21]: Speciation, Mapping --> n65
+Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1: Leaf Node
+Entomoneis__MMETSP1443_TRINITYXXDN5805XXc0XXg1XXi1: Leaf Node
+m22 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, Entomoneis__MMETSP1443_TRINITYXXDN5805XXc0XXg1XXi1]: Speciation, Mapping --> n44
+AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN11131XXc0XXg1XXi1: Leaf Node
+m21 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN11131XXc0XXg1XXi1]: Speciation, Mapping --> n43
+SeminavisXXrobusta__A0A9N8DP10: Leaf Node
+SeminavisXXrobusta__A0A9N8HZJ2: Leaf Node
+m26 = LCA[SeminavisXXrobusta__A0A9N8DP10, SeminavisXXrobusta__A0A9N8HZJ2]: Duplication, Mapping --> SeminavisXXrobusta
+m20 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, SeminavisXXrobusta__A0A9N8HZJ2]: Transfer, Mapping --> SeminavisXXrobusta, Recipient --> n43
+AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN589XXc0XXg2XXi1: Leaf Node
+m19 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN589XXc0XXg2XXi1]: Transfer, Mapping --> SeminavisXXrobusta, Recipient --> AsterionellopsisXXglacialis
+AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1: Leaf Node
+ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN6463XXc8XXg1XXi1: Leaf Node
+m33 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN6463XXc8XXg1XXi1]: Speciation, Mapping --> n31
+EucampiaXXantarctica__MMETSP1437_TRINITYXXDN3910XXc0XXg2XXi1: Leaf Node
+LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN3778XXc0XXg1XXi1: Leaf Node
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1: Leaf Node
+m38 = LCA[LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN3778XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: Transfer, Mapping --> n29, Recipient --> StephanopyxisXXturris
+m36 = LCA[EucampiaXXantarctica__MMETSP1437_TRINITYXXDN3910XXc0XXg2XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: Speciation, Mapping --> n27
+m32 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: Duplication, Mapping --> n27
+ChaetocerosXXdichaeta__MMETSP1447_TRINITYXXDN1755XXc0XXg1XXi1: Leaf Node
+DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1: Leaf Node
+ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN13392XXc1XXg1XXi1: Leaf Node
+m45 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN13392XXc1XXg1XXi1]: Speciation, Mapping --> n30
+ThalassiosiraXXpseudonana__B8BTY9: Leaf Node
+m44 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, ThalassiosiraXXpseudonana__B8BTY9]: Duplication, Mapping --> n30
+SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1: Leaf Node
+m43 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: Speciation, Mapping --> n25
+m41 = LCA[ChaetocerosXXdichaeta__MMETSP1447_TRINITYXXDN1755XXc0XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: Duplication, Mapping --> n25
+m31 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: Duplication, Mapping --> n25
+DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN15607XXc0XXg1XXi1: Leaf Node
+HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1: Leaf Node
+m50 = LCA[DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN15607XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: Speciation, Mapping --> n26
+m30 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: Duplication, Mapping --> n25
+m18 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: Speciation, Mapping --> n24
+SymbiodiniumXXmicroadriaticum__CAE7659762DOT1: Leaf Node
+m17 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, SymbiodiniumXXmicroadriaticum__CAE7659762DOT1]: Transfer, Mapping --> n24, Recipient --> SymbiodiniumXXmicroadriaticum
+AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1: Leaf Node
+AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN8811XXc8XXg1XXi1: Leaf Node
+m59 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN8811XXc8XXg1XXi1]: Speciation, Mapping --> n55
+ChrysophaeumXXtaylorii__A0AAD7XPJ2: Leaf Node
+m58 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XPJ2]: Speciation, Mapping --> n54
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN9930XXc1XXg2XXi1: Leaf Node
+Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1: Leaf Node
+m63 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN9930XXc1XXg2XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: Speciation, Mapping --> n57
+m57 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: Duplication, Mapping --> n54
+m55 = LCA[AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: Duplication, Mapping --> n54
+PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN11022XXc0XXg1XXi1: Leaf Node
+PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1: Leaf Node
+m66 = LCA[PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN11022XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: Speciation, Mapping --> n60
+m54 = LCA[AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: Duplication, Mapping --> n54
+m16 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: Speciation, Mapping --> n22
+m12 = LCA[AchlyaXXhypogyna__A0A1V9ZB68, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: Speciation, Mapping --> n21
+m6 = LCA[AcanthamoebaXXcastellanii__L8GNG7, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: Speciation, Mapping --> n5
+AdinetaXXsteineri__A0A814HII8: Leaf Node
+RotariaXXsocialis__A0A820MLT7: Leaf Node
+m72 = LCA[AdinetaXXsteineri__A0A814HII8, RotariaXXsocialis__A0A820MLT7]: Speciation, Mapping --> n85
+AdinetaXXsteineri__A0A815EFA4: Leaf Node
+RotariaXXsocialis__A0A820IM84: Leaf Node
+m75 = LCA[AdinetaXXsteineri__A0A815EFA4, RotariaXXsocialis__A0A820IM84]: Speciation, Mapping --> n85
+m71 = LCA[AdinetaXXsteineri__A0A814HII8, RotariaXXsocialis__A0A820IM84]: Duplication, Mapping --> n85
+AdinetaXXsteineri__A0A815Y4Z0: Leaf Node
+m70 = LCA[AdinetaXXsteineri__A0A814HII8, AdinetaXXsteineri__A0A815Y4Z0]: Duplication, Mapping --> n85
+AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1: Leaf Node
+PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN13965XXc0XXg1XXi1: Leaf Node
+PelagomonasXXcalceolata__A0A8J2WQ70: Leaf Node
+m85 = LCA[PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN13965XXc0XXg1XXi1, PelagomonasXXcalceolata__A0A8J2WQ70]: Speciation, Mapping --> n60
+m83 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PelagomonasXXcalceolata__A0A8J2WQ70]: Speciation, Mapping --> n58
+PseudopedinellaXXelastica__MMETSP1068_TRINITYXXDN19938XXc1XXg2XXi1: Leaf Node
+m82 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PseudopedinellaXXelastica__MMETSP1068_TRINITYXXDN19938XXc1XXg2XXi1]: Speciation, Mapping --> n53
+CymbomonasXXtetramitiformis__KAK3266281DOT1: Leaf Node
+PyramimonasXXparkeae__CAE8056733DOT1: Leaf Node
+m89 = LCA[CymbomonasXXtetramitiformis__KAK3266281DOT1, PyramimonasXXparkeae__CAE8056733DOT1]: Speciation, Mapping --> n14
+m81 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PyramimonasXXparkeae__CAE8056733DOT1]: Transfer, Mapping --> n53, Recipient --> n14
+AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN8695XXc33XXg1XXi1: Leaf Node
+m93 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN8695XXc33XXg1XXi1]: Speciation, Mapping --> n55
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1: Leaf Node
+Sarcinochrysis__MMETSP1170_TRINITYXXDN6537XXc0XXg2XXi1: Leaf Node
+m97 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6537XXc0XXg2XXi1]: Speciation, Mapping --> n57
+ChrysophaeumXXtaylorii__A0AAD7XHX6: Leaf Node
+m96 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: Speciation, Mapping --> n54
+m92 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: Duplication, Mapping --> n54
+m80 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: Duplication, Mapping --> n53
+DurusdiniumXXtrenchii__CAK9006285DOT1: Leaf Node
+EffreniumXXvoratum__CAJ1428667DOT1: Leaf Node
+SymbiodiniumXXmicroadriaticum__OLP85101DOT1: Leaf Node
+SymbiodiniumXXnecroappetens__CAE7376308DOT1: Leaf Node
+m107 = LCA[SymbiodiniumXXmicroadriaticum__OLP85101DOT1, SymbiodiniumXXnecroappetens__CAE7376308DOT1]: Speciation, Mapping --> n73
+SymbiodiniumXXpilosum__CAE7638357DOT1: Leaf Node
+m106 = LCA[SymbiodiniumXXmicroadriaticum__OLP85101DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: Speciation, Mapping --> n72
+m104 = LCA[EffreniumXXvoratum__CAJ1428667DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: Speciation, Mapping --> n71
+m102 = LCA[DurusdiniumXXtrenchii__CAK9006285DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: Speciation, Mapping --> n70
+PerkinsusXXchesapeaki__CAO6007542DOT1: Leaf Node
+PerkinsusXXmarinus__C5L3Q8: Leaf Node
+PerkinsusXXolseni__CAO6000954DOT1: Leaf Node
+m114 = LCA[PerkinsusXXmarinus__C5L3Q8, PerkinsusXXolseni__CAO6000954DOT1]: Speciation, Mapping --> n75
+m112 = LCA[PerkinsusXXchesapeaki__CAO6007542DOT1, PerkinsusXXolseni__CAO6000954DOT1]: Speciation, Mapping --> n74
+PerkinsusXXchesapeaki__KAF4677673DOT1: Leaf Node
+m111 = LCA[PerkinsusXXchesapeaki__CAO6007542DOT1, PerkinsusXXchesapeaki__KAF4677673DOT1]: Duplication, Mapping --> n74
+m101 = LCA[DurusdiniumXXtrenchii__CAK9006285DOT1, PerkinsusXXchesapeaki__KAF4677673DOT1]: Speciation, Mapping --> n69
+m79 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PerkinsusXXchesapeaki__KAF4677673DOT1]: Speciation, Mapping --> n19
+m69 = LCA[AdinetaXXsteineri__A0A814HII8, PerkinsusXXchesapeaki__KAF4677673DOT1]: Speciation, Mapping --> n5
+m5 = LCA[AcanthamoebaXXcastellanii__L8GNG7, PerkinsusXXchesapeaki__KAF4677673DOT1]: Duplication, Mapping --> n5
+AmphimedonXXqueenslandica__A0AAN0JA60: Leaf Node
+GeodiaXXbarretti__A0AA35X753: Leaf Node
+PoritesXXlobata__A0ABN8NNV1: Leaf Node
+m123 = LCA[GeodiaXXbarretti__A0AA35X753, PoritesXXlobata__A0ABN8NNV1]: Speciation, Mapping --> n82
+m121 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, PoritesXXlobata__A0ABN8NNV1]: Duplication, Mapping --> n82
+ParalvinellaXXpalmiformis__A0AAD9MVP9: Leaf Node
+RidgeiaXXpiscesae__A0AAD9KQL4: Leaf Node
+m126 = LCA[ParalvinellaXXpalmiformis__A0AAD9MVP9, RidgeiaXXpiscesae__A0AAD9KQL4]: Speciation, Mapping --> n86
+m120 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, RidgeiaXXpiscesae__A0AAD9KQL4]: Duplication, Mapping --> n82
+ArabidopsisXXthaliana__Q39227: Leaf Node
+ArabidopsisXXthaliana__Q94JS4: Leaf Node
+m132 = LCA[ArabidopsisXXthaliana__Q39227, ArabidopsisXXthaliana__Q94JS4]: Duplication, Mapping --> ArabidopsisXXthaliana
+PycnococcusXXprovasolii__A0A830H528: Leaf Node
+m131 = LCA[ArabidopsisXXthaliana__Q39227, PycnococcusXXprovasolii__A0A830H528]: Speciation, Mapping --> n8
+ProtothecaXXwickerhamii__A0AAD9IH62: Leaf Node
+TetradesmusXXobliquus__A0ABY8U5K7: Leaf Node
+m136 = LCA[ProtothecaXXwickerhamii__A0AAD9IH62, TetradesmusXXobliquus__A0ABY8U5K7]: Speciation, Mapping --> n10
+m130 = LCA[ArabidopsisXXthaliana__Q39227, TetradesmusXXobliquus__A0ABY8U5K7]: Duplication, Mapping --> n8
+CymbomonasXXtetramitiformis__KAK3263259DOT1: Leaf Node
+PyramimonasXXparkeae__NHOP01001249: Leaf Node
+m140 = LCA[CymbomonasXXtetramitiformis__KAK3263259DOT1, PyramimonasXXparkeae__NHOP01001249]: Speciation, Mapping --> n14
+MicromonasXXcommoda__C1E3X7: Leaf Node
+OstreococcusXXtauri__A0A090M8L4: Leaf Node
+m143 = LCA[MicromonasXXcommoda__C1E3X7, OstreococcusXXtauri__A0A090M8L4]: Speciation, Mapping --> n13
+m139 = LCA[CymbomonasXXtetramitiformis__KAK3263259DOT1, OstreococcusXXtauri__A0A090M8L4]: Speciation, Mapping --> n12
+m129 = LCA[ArabidopsisXXthaliana__Q39227, OstreococcusXXtauri__A0A090M8L4]: Duplication, Mapping --> n8
+m119 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, OstreococcusXXtauri__A0A090M8L4]: Speciation, Mapping --> n5
+Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1: Leaf Node
+Entomoneis__MMETSP1443_TRINITYXXDN10655XXc0XXg1XXi1: Leaf Node
+m161 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, Entomoneis__MMETSP1443_TRINITYXXDN10655XXc0XXg1XXi1]: Speciation, Mapping --> n44
+AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN190XXc0XXg1XXi1: Leaf Node
+m160 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN190XXc0XXg1XXi1]: Speciation, Mapping --> n43
+CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1: Leaf Node
+StauroneisXXconstricta__MMETSP1352_TRINITYXXDN8644XXc0XXg2XXi1: Leaf Node
+m166 = LCA[CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1, StauroneisXXconstricta__MMETSP1352_TRINITYXXDN8644XXc0XXg2XXi1]: Transfer, Mapping --> n42, Recipient --> CraspedostaurosXXaustralis
+TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1: Leaf Node
+m165 = LCA[CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1, TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1]: Speciation, Mapping --> n41
+m159 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1]: Duplication, Mapping --> n41
+SeminavisXXrobusta__A0A9N8HNF1: Leaf Node
+m158 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, SeminavisXXrobusta__A0A9N8HNF1]: Transfer, Mapping --> n41, Recipient --> SeminavisXXrobusta
+LicmophoraXXparadoxa__MMETSP1360_TRINITYXXDN5164XXc0XXg1XXi1: Leaf Node
+m157 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, LicmophoraXXparadoxa__MMETSP1360_TRINITYXXDN5164XXc0XXg1XXi1]: Speciation, Mapping --> n38
+AstrosyneXXradiata__MMETSP0418_TRINITYXXDN16231XXc0XXg1XXi1: Leaf Node
+m156 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AstrosyneXXradiata__MMETSP0418_TRINITYXXDN16231XXc0XXg1XXi1]: Speciation, Mapping --> n35
+AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1: Leaf Node
+DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN14232XXc0XXg1XXi1: Leaf Node
+HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1: Leaf Node
+m179 = LCA[DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN14232XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1]: Transfer, Mapping --> DitylumXXbrightwellii, Recipient --> HelicothecaXXtamesis
+m177 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1]: Speciation, Mapping --> n45
+ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN4459XXc0XXg1XXi1: Leaf Node
+PseudonitzschiaXXdelicatissima__MMETSP0327_TRINITYXXDN7752XXc0XXg1XXi1: Leaf Node
+ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1: Leaf Node
+m184 = LCA[PseudonitzschiaXXdelicatissima__MMETSP0327_TRINITYXXDN7752XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: Transfer, Mapping --> n35, Recipient --> PseudonitzschiaXXdelicatissima
+m182 = LCA[ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN4459XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: Speciation, Mapping --> n32
+m176 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: Speciation, Mapping --> n31
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN29558XXc0XXg1XXi1: Leaf Node
+m175 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN29558XXc0XXg1XXi1]: Transfer, Mapping --> n31, Recipient --> StephanopyxisXXturris
+CoscinodiscusXXwailesii__MMETSP1066_TRINITYXXDN23563XXc1XXg1XXi1: Leaf Node
+CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1: Leaf Node
+DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2: Leaf Node
+ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN18799XXc0XXg1XXi1: Leaf Node
+m194 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2, ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN18799XXc0XXg1XXi1]: Transfer, Mapping --> DetonulaXXconfervacea, Recipient --> ThalassiosiraXXantarctica
+ThalassiosiraXXpseudonana__B8C8Q5: Leaf Node
+m193 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2, ThalassiosiraXXpseudonana__B8C8Q5]: Speciation, Mapping --> n48
+m191 = LCA[CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1, ThalassiosiraXXpseudonana__B8C8Q5]: Duplication, Mapping --> n48
+ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1: Leaf Node
+m190 = LCA[CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: Transfer, Mapping --> n29, Recipient --> n48
+m188 = LCA[CoscinodiscusXXwailesii__MMETSP1066_TRINITYXXDN23563XXc1XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: Speciation, Mapping --> n28
+m174 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: Transfer, Mapping --> n31, Recipient --> n28
+ExtubocellulusXXspinifer__MMETSP0699_TRINITYXXDN9332XXc3XXg2XXi1: Leaf Node
+MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2: Leaf Node
+m199 = LCA[ExtubocellulusXXspinifer__MMETSP0699_TRINITYXXDN9332XXc3XXg2XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: Speciation, Mapping --> n50
+m173 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: Duplication, Mapping --> n31
+m155 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: Duplication, Mapping --> n31
+Synedropsis__MMETSP1176_TRINITYXXDN8692XXc1XXg2XXi1: Leaf Node
+m154 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, Synedropsis__MMETSP1176_TRINITYXXDN8692XXc1XXg2XXi1]: Duplication, Mapping --> n31
+AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN1632XXc0XXg1XXi1: Leaf Node
+AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1: Leaf Node
+m203 = LCA[AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN1632XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1]: Duplication, Mapping --> AsterionellopsisXXglacialis
+m153 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1]: Duplication, Mapping --> n31
+EucampiaXXantarctica__MMETSP1437_TRINITYXXDN15503XXc11XXg2XXi1: Leaf Node
+m152 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, EucampiaXXantarctica__MMETSP1437_TRINITYXXDN15503XXc11XXg2XXi1]: Duplication, Mapping --> n31
+GrammatophoraXXoceanica__MMETSP0009_TRINITYXXDN7343XXc0XXg1XXi1: Leaf Node
+m151 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, GrammatophoraXXoceanica__MMETSP0009_TRINITYXXDN7343XXc0XXg1XXi1]: Duplication, Mapping --> n31
+LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN1382XXc0XXg1XXi1: Leaf Node
+m150 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN1382XXc0XXg1XXi1]: Speciation, Mapping --> n27
+AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1: Leaf Node
+PelagococcusXXsubviridis__MMETSP0883_TRINITYXXDN10938XXc0XXg1XXi1: Leaf Node
+m214 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PelagococcusXXsubviridis__MMETSP0883_TRINITYXXDN10938XXc0XXg1XXi1]: Speciation, Mapping --> n58
+PelagomonasXXcalceolata__MMETSP0889_TRINITYXXDN14302XXc0XXg1XXi1: Leaf Node
+m213 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0889_TRINITYXXDN14302XXc0XXg1XXi1]: Duplication, Mapping --> n58
+AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN7427XXc0XXg1XXi1: Leaf Node
+m220 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN7427XXc0XXg1XXi1]: Speciation, Mapping --> n55
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN7031XXc0XXg1XXi1: Leaf Node
+m219 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN7031XXc0XXg1XXi1]: Duplication, Mapping --> n55
+ChrysophaeumXXtaylorii__A0AAD7UQ02: Leaf Node
+m218 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7UQ02]: Speciation, Mapping --> n54
+m212 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7UQ02]: Duplication, Mapping --> n54
+PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN12934XXc0XXg1XXi1: Leaf Node
+PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1: Leaf Node
+m225 = LCA[PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN12934XXc0XXg1XXi1, PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1]: Duplication, Mapping --> PseudonitzschiaXXfraudulenta
+m211 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1]: Transfer, Mapping --> n54, Recipient --> PseudonitzschiaXXfraudulenta
+DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1: Leaf Node
+RhizochromulinaXXmarina__MMETSP1173_TRINITYXXDN9494XXc0XXg1XXi1: Leaf Node
+m229 = LCA[DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1, RhizochromulinaXXmarina__MMETSP1173_TRINITYXXDN9494XXc0XXg1XXi1]: Speciation, Mapping --> n61
+FlorenciellaXXparvula__MMETSP1344_TRINITYXXDN17434XXc0XXg1XXi4: Leaf Node
+PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1: Leaf Node
+m232 = LCA[FlorenciellaXXparvula__MMETSP1344_TRINITYXXDN17434XXc0XXg1XXi4, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: Speciation, Mapping --> n61
+m228 = LCA[DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: Duplication, Mapping --> n61
+m210 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: Speciation, Mapping --> n53
+CymbomonasXXtetramitiformis__KAK3289553DOT1: Leaf Node
+m209 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, CymbomonasXXtetramitiformis__KAK3289553DOT1]: Transfer, Mapping --> n53, Recipient --> CymbomonasXXtetramitiformis
+m149 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, CymbomonasXXtetramitiformis__KAK3289553DOT1]: Speciation, Mapping --> n22
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN6842XXc0XXg1XXi1: Leaf Node
+m148 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN6842XXc0XXg1XXi1]: Speciation, Mapping --> n20
+ChrysochromulinaXXtobinii__A0A0M0JKD8: Leaf Node
+EmilianiaXXhuxleyi__A0A0D3IUP7: Leaf Node
+m238 = LCA[ChrysochromulinaXXtobinii__A0A0M0JKD8, EmilianiaXXhuxleyi__A0A0D3IUP7]: Speciation, Mapping --> n76
+PrymnesiumXXparvum__A0AB34JLY3: Leaf Node
+m237 = LCA[ChrysochromulinaXXtobinii__A0A0M0JKD8, PrymnesiumXXparvum__A0AB34JLY3]: Duplication, Mapping --> n76
+m147 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, PrymnesiumXXparvum__A0AB34JLY3]: Speciation, Mapping --> n18
+ArabidopsisXXthaliana__Q9LM02: Leaf Node
+TetradesmusXXobliquus__A0A383VBY7: Leaf Node
+m245 = LCA[ArabidopsisXXthaliana__Q9LM02, TetradesmusXXobliquus__A0A383VBY7]: Speciation, Mapping --> n8
+PycnococcusXXprovasolii__A0A830H9X2: Leaf Node
+PyramimonasXXparkeae__NHOP01000835: Leaf Node
+PyramimonasXXsp__OZ409771: Leaf Node
+m250 = LCA[PyramimonasXXparkeae__NHOP01000835, PyramimonasXXsp__OZ409771]: Speciation, Mapping --> n15
+m248 = LCA[PycnococcusXXprovasolii__A0A830H9X2, PyramimonasXXsp__OZ409771]: Speciation, Mapping --> n11
+m244 = LCA[ArabidopsisXXthaliana__Q9LM02, PyramimonasXXsp__OZ409771]: Duplication, Mapping --> n8
+MicromonasXXcommoda__C1DZG2: Leaf Node
+OstreococcusXXtauri__A0A090LZ63: Leaf Node
+m253 = LCA[MicromonasXXcommoda__C1DZG2, OstreococcusXXtauri__A0A090LZ63]: Speciation, Mapping --> n13
+m243 = LCA[ArabidopsisXXthaliana__Q9LM02, OstreococcusXXtauri__A0A090LZ63]: Duplication, Mapping --> n8
+CandidaXXboidinii__A0A9W6T3P4: Leaf Node
+SaccharomycesXXcerevisiae__P25087: Leaf Node
+m258 = LCA[CandidaXXboidinii__A0A9W6T3P4, SaccharomycesXXcerevisiae__P25087]: Speciation, Mapping --> n91
+TilletiaXXhorrida__A0AAN6GW86: Leaf Node
+CryptococcusXXramirezgomezianus__A0ABR3Q4M5: Leaf Node
+m261 = LCA[TilletiaXXhorrida__A0AAN6GW86, CryptococcusXXramirezgomezianus__A0ABR3Q4M5]: Speciation, Mapping --> n90
+m257 = LCA[CandidaXXboidinii__A0A9W6T3P4, CryptococcusXXramirezgomezianus__A0ABR3Q4M5]: Speciation, Mapping --> n89
+MycoemiliaXXscoparia__A0A9W8DQY6: Leaf Node
+m256 = LCA[CandidaXXboidinii__A0A9W6T3P4, MycoemiliaXXscoparia__A0A9W8DQY6]: Speciation, Mapping --> n88
+m242 = LCA[ArabidopsisXXthaliana__Q9LM02, MycoemiliaXXscoparia__A0A9W8DQY6]: Speciation, Mapping --> n5
+m146 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, MycoemiliaXXscoparia__A0A9W8DQY6]: Duplication, Mapping --> n5
+m118 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, MycoemiliaXXscoparia__A0A9W8DQY6]: Duplication, Mapping --> n5
+m4 = LCA[AcanthamoebaXXcastellanii__L8GNG7, MycoemiliaXXscoparia__A0A9W8DQY6]: Duplication, Mapping --> n5
+CyanidiumXXcaldarium__A0AAV9IVD9: Leaf Node
+GaldieriaXXyellowstonensis__A0AAV9IIT1: Leaf Node
+GaldieriaXXyellowstonensis__A0AAV9IP41: Leaf Node
+m268 = LCA[GaldieriaXXyellowstonensis__A0AAV9IIT1, GaldieriaXXyellowstonensis__A0AAV9IP41]: Duplication, Mapping --> GaldieriaXXyellowstonensis
+m266 = LCA[CyanidiumXXcaldarium__A0AAV9IVD9, GaldieriaXXyellowstonensis__A0AAV9IP41]: Speciation, Mapping --> n17
+RhodosorusXXmarinus__A0AAV8UMG4: Leaf Node
+m265 = LCA[CyanidiumXXcaldarium__A0AAV9IVD9, RhodosorusXXmarinus__A0AAV8UMG4]: Speciation, Mapping --> n16
+m3 = LCA[AcanthamoebaXXcastellanii__L8GNG7, RhodosorusXXmarinus__A0AAV8UMG4]: Duplication, Mapping --> n5
+CardiosporidiumXXcionae__KAF8822931DOT1: Leaf Node
+ChromeraXXvelia__CEM40917DOT1: Leaf Node
+VitrellaXXbrassicaformis__CEL97673DOT1: Leaf Node
+m274 = LCA[ChromeraXXvelia__CEM40917DOT1, VitrellaXXbrassicaformis__CEL97673DOT1]: Speciation, Mapping --> n68
+m272 = LCA[CardiosporidiumXXcionae__KAF8822931DOT1, VitrellaXXbrassicaformis__CEL97673DOT1]: Speciation, Mapping --> n67
+m2 = LCA[AcanthamoebaXXcastellanii__L8GNG7, VitrellaXXbrassicaformis__CEL97673DOT1]: Duplication, Mapping --> n5
+AngomonasXXdeanei__A0A7G2C4A8: Leaf Node
+LeishmaniaXXtarentolae__A0A640KUQ1: Leaf Node
+LeptomonasXXpyrrhocoris__A0A0M9G112: Leaf Node
+m280 = LCA[LeishmaniaXXtarentolae__A0A640KUQ1, LeptomonasXXpyrrhocoris__A0A0M9G112]: Speciation, Mapping --> n3
+m278 = LCA[AngomonasXXdeanei__A0A7G2C4A8, LeptomonasXXpyrrhocoris__A0A0M9G112]: Duplication, Mapping --> n3
+TrypanosomaXXtheileri__A0A1X0NFC9: Leaf Node
+m277 = LCA[AngomonasXXdeanei__A0A7G2C4A8, TrypanosomaXXtheileri__A0A1X0NFC9]: Speciation, Mapping --> n2
+m1 = LCA[AcanthamoebaXXcastellanii__L8GNG7, TrypanosomaXXtheileri__A0A1X0NFC9]: Speciation, Mapping --> n1
+
+The minimum reconciliation cost is: 445 (Duplications: 44, Transfers: 15, Losses: 207)
+Total number of optimal solutions: 216
+Total number of candidates for gene birth: 1

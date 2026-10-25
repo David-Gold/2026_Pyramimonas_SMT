@@ -1,8 +1,8 @@
 # See "0-Code.txt" file in 0-* subfolders for database-specific code
 
-#############################################
-# Combine new data with data from first tree
-#############################################
+###############################################
+# 1. Combine new data with data from first tree
+###############################################
 
 # Combine data
 cat 0-MMETEP-Database/6-MMETSP-SMT_Proteins-Filtered.annotated.fasta \
@@ -14,9 +14,9 @@ cat 0-MMETEP-Database/6-MMETSP-SMT_Proteins-Filtered.annotated.fasta \
 # Remove CCMP* identifiers on MMETEP names
 # Remove taxon MMETSP1064
 
+####################################
+# 2. Remove duplicates with CD-HIT
 ###################################
-# Remove duplicates with CD-HIT
-##################################
 # Requires CD-HIT v4.8.1
 
 mkdir -p Split_FASTA
@@ -45,9 +45,9 @@ rm *.fasta.clstr
 cat *.cd-hit.fasta > 2-Round2_SMT_Seqeunces.dereplicated.fasta
 rm *.cd-hit.fasta
 
-###########################
-# Align and trim sequences
-###########################
+##############################
+# 3. Align and trim sequences
+##############################
 # Requires MAFFT v7.490
 # Requires trimAl v1.4.rev15
 
@@ -55,9 +55,9 @@ mafft --auto 2-Round2_SMT_Seqeunces.dereplicated.fasta > 3-Round2_SMT_Seqeunces.
 
 trimal -gappyout -in 3-Round2_SMT_Seqeunces.mafft.fasta -out 3-Round2_SMT_Seqeunces.trimal.fasta
 
-###################################################
-# Remove sequences with less than 50% of alignment 
-###################################################
+######################################################
+# 4. Remove sequences with less than 50% of alignment 
+######################################################
 
 Python3
 from Bio import AlignIO
@@ -89,10 +89,39 @@ AlignIO.write(filtered, output_file, "fasta")
 
 quit()
 
-############################
-# Tree building with IQTree
-############################
+# Remove taxa that are redundant or unspecified
+	# Symbiodinium_sp._KB8
+	# uncultured_Pelagophyceae
+	# Perkinsus_marinus_ATCC_50983
+	# Chrysoreinhardia_sp.
+
+###############################
+# 5. Tree building with IQTree
+###############################
 
 iqtree3 -s 4-Round2_SMT_Seqeunces.reduced.fasta -m LG -b 100 --prefix 5-IQTREE
 
 mv 5-IQTREE.contree 5-IQTREE.contree.tree
+
+#################################################
+#6. Remove likely contaminants and rebuild tree
+#################################################
+
+# Since there is now a lot of transcirptome data, use transcriptome vetting approach
+	# Transcript sequences only retained if multiple genera from the same clade are sister.
+	# See Figure S5 for visualization
+# Taxa removed
+	# Staurosira
+	# Prorocentrum cordatum
+	# Polarella glacialis
+	# Odontella aurita
+	# Striatella unipunctata
+	# Nitzschia RCC80
+# Saved as 6-Round2_SMT_Seqeunces.Vetted_Transcripts.fasta
+
+# Rerun IQ-TREE
+
+iqtree3 -s 6-Round2_SMT_Seqeunces.Vetted_Transcripts.fasta -m LG -b 100 --prefix 6-IQTREE-Final
+
+mv 6-IQTREE-Final.contree 6-IQTREE-Final.contree.tree
+

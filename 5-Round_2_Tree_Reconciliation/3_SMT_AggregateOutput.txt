@@ -1,0 +1,293 @@
+Processed 100 files
+
+
+Aggregate reconciliation:
+AcanthamoebaXXcastellanii__L8GNG7: Leaf Node
+CavenderiaXXfasciculata__F4Q8V0: Leaf Node
+DictyosteliumXXpurpureum__F0ZU96: Leaf Node
+m9 = LCA[CavenderiaXXfasciculata__F4Q8V0, DictyosteliumXXpurpureum__F0ZU96]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n80, 100 times].
+m7 = LCA[AcanthamoebaXXcastellanii__L8GNG7, DictyosteliumXXpurpureum__F0ZU96]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n79, 100 times].
+AchlyaXXhypogyna__A0A1V9ZB68: Leaf Node
+AphanomycesXXinvadans__A0A418AQ21: Leaf Node
+m13 = LCA[AchlyaXXhypogyna__A0A1V9ZB68, AphanomycesXXinvadans__A0A418AQ21]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n65, 100 times].
+Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1: Leaf Node
+Entomoneis__MMETSP1443_TRINITYXXDN5805XXc0XXg1XXi1: Leaf Node
+m22 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, Entomoneis__MMETSP1443_TRINITYXXDN5805XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n44, 100 times].
+AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN11131XXc0XXg1XXi1: Leaf Node
+m21 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN11131XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n43, 100 times].
+SeminavisXXrobusta__A0A9N8DP10: Leaf Node
+SeminavisXXrobusta__A0A9N8HZJ2: Leaf Node
+m26 = LCA[SeminavisXXrobusta__A0A9N8DP10, SeminavisXXrobusta__A0A9N8HZJ2]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> SeminavisXXrobusta, 100 times].
+m20 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, SeminavisXXrobusta__A0A9N8HZJ2]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> SeminavisXXrobusta, 100 times].
+AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN589XXc0XXg2XXi1: Leaf Node
+m19 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN589XXc0XXg2XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> SeminavisXXrobusta, 100 times].
+AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1: Leaf Node
+ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN6463XXc8XXg1XXi1: Leaf Node
+m33 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN6463XXc8XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+EucampiaXXantarctica__MMETSP1437_TRINITYXXDN3910XXc0XXg2XXi1: Leaf Node
+LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN3778XXc0XXg1XXi1: Leaf Node
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1: Leaf Node
+m38 = LCA[LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN3778XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n28, 40 times].
+m36 = LCA[EucampiaXXantarctica__MMETSP1437_TRINITYXXDN3910XXc0XXg2XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n27, 100 times].
+m32 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN35135XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n27, 100 times].
+ChaetocerosXXdichaeta__MMETSP1447_TRINITYXXDN1755XXc0XXg1XXi1: Leaf Node
+DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1: Leaf Node
+ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN13392XXc1XXg1XXi1: Leaf Node
+m45 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN13392XXc1XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n30, 100 times].
+ThalassiosiraXXpseudonana__B8BTY9: Leaf Node
+m44 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, ThalassiosiraXXpseudonana__B8BTY9]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n30, 100 times].
+SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1: Leaf Node
+m43 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN6560XXc0XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n25, 100 times].
+m41 = LCA[ChaetocerosXXdichaeta__MMETSP1447_TRINITYXXDN1755XXc0XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n25, 100 times].
+m31 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, SkeletonemaXXcostatum__MMETSP0013_TRINITYXXDN7628XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n25, 100 times].
+DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN15607XXc0XXg1XXi1: Leaf Node
+HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1: Leaf Node
+m50 = LCA[DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN15607XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n26, 100 times].
+m30 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN7904XXc1XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n25, 100 times].
+m18 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN7977XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n24, 100 times].
+SymbiodiniumXXmicroadriaticum__CAE7659762DOT1: Leaf Node
+m17 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, SymbiodiniumXXmicroadriaticum__CAE7659762DOT1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n23, 53 times].
+AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1: Leaf Node
+AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN8811XXc8XXg1XXi1: Leaf Node
+m59 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN8811XXc8XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n55, 100 times].
+ChrysophaeumXXtaylorii__A0AAD7XPJ2: Leaf Node
+m58 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XPJ2]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN9930XXc1XXg2XXi1: Leaf Node
+Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1: Leaf Node
+m63 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN9930XXc1XXg2XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n57, 100 times].
+m57 = LCA[AureoumbraXXlagunensis__MMETSP0892_TRINITYXXDN10256XXc0XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+m55 = LCA[AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6646XXc2XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN11022XXc0XXg1XXi1: Leaf Node
+PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1: Leaf Node
+m66 = LCA[PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN11022XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n60, 100 times].
+m54 = LCA[AureococcusXXanophagefferens__MMETSP0914_TRINITYXXDN9800XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+m16 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN2894XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n22, 100 times].
+m12 = LCA[AchlyaXXhypogyna__A0A1V9ZB68, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n21, 100 times].
+m6 = LCA[AcanthamoebaXXcastellanii__L8GNG7, PelagomonasXXcalceolata__MMETSP0886_TRINITYXXDN11304XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+AdinetaXXsteineri__A0A814HII8: Leaf Node
+RotariaXXsocialis__A0A820MLT7: Leaf Node
+m72 = LCA[AdinetaXXsteineri__A0A814HII8, RotariaXXsocialis__A0A820MLT7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n85, 100 times].
+AdinetaXXsteineri__A0A815EFA4: Leaf Node
+RotariaXXsocialis__A0A820IM84: Leaf Node
+m75 = LCA[AdinetaXXsteineri__A0A815EFA4, RotariaXXsocialis__A0A820IM84]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n85, 100 times].
+m71 = LCA[AdinetaXXsteineri__A0A814HII8, RotariaXXsocialis__A0A820IM84]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n85, 100 times].
+AdinetaXXsteineri__A0A815Y4Z0: Leaf Node
+m70 = LCA[AdinetaXXsteineri__A0A814HII8, AdinetaXXsteineri__A0A815Y4Z0]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n85, 100 times].
+AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1: Leaf Node
+PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN13965XXc0XXg1XXi1: Leaf Node
+PelagomonasXXcalceolata__A0A8J2WQ70: Leaf Node
+m85 = LCA[PelagococcusXXsubviridis__MMETSP0882_TRINITYXXDN13965XXc0XXg1XXi1, PelagomonasXXcalceolata__A0A8J2WQ70]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n60, 100 times].
+m83 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PelagomonasXXcalceolata__A0A8J2WQ70]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n58, 100 times].
+PseudopedinellaXXelastica__MMETSP1068_TRINITYXXDN19938XXc1XXg2XXi1: Leaf Node
+m82 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PseudopedinellaXXelastica__MMETSP1068_TRINITYXXDN19938XXc1XXg2XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n53, 100 times].
+CymbomonasXXtetramitiformis__KAK3266281DOT1: Leaf Node
+PyramimonasXXparkeae__CAE8056733DOT1: Leaf Node
+m89 = LCA[CymbomonasXXtetramitiformis__KAK3266281DOT1, PyramimonasXXparkeae__CAE8056733DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n14, 100 times].
+m81 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PyramimonasXXparkeae__CAE8056733DOT1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n53, 100 times].
+AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN8695XXc33XXg1XXi1: Leaf Node
+m93 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN8695XXc33XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n55, 100 times].
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1: Leaf Node
+Sarcinochrysis__MMETSP1170_TRINITYXXDN6537XXc0XXg2XXi1: Leaf Node
+m97 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1, Sarcinochrysis__MMETSP1170_TRINITYXXDN6537XXc0XXg2XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n57, 100 times].
+ChrysophaeumXXtaylorii__A0AAD7XHX6: Leaf Node
+m96 = LCA[ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN10010XXc15XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+m92 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5527XXc4XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+m80 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7XHX6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n53, 100 times].
+DurusdiniumXXtrenchii__CAK9006285DOT1: Leaf Node
+EffreniumXXvoratum__CAJ1428667DOT1: Leaf Node
+SymbiodiniumXXmicroadriaticum__OLP85101DOT1: Leaf Node
+SymbiodiniumXXnecroappetens__CAE7376308DOT1: Leaf Node
+m107 = LCA[SymbiodiniumXXmicroadriaticum__OLP85101DOT1, SymbiodiniumXXnecroappetens__CAE7376308DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n73, 100 times].
+SymbiodiniumXXpilosum__CAE7638357DOT1: Leaf Node
+m106 = LCA[SymbiodiniumXXmicroadriaticum__OLP85101DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n72, 100 times].
+m104 = LCA[EffreniumXXvoratum__CAJ1428667DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n71, 100 times].
+m102 = LCA[DurusdiniumXXtrenchii__CAK9006285DOT1, SymbiodiniumXXpilosum__CAE7638357DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n70, 100 times].
+PerkinsusXXchesapeaki__CAO6007542DOT1: Leaf Node
+PerkinsusXXmarinus__C5L3Q8: Leaf Node
+PerkinsusXXolseni__CAO6000954DOT1: Leaf Node
+m114 = LCA[PerkinsusXXmarinus__C5L3Q8, PerkinsusXXolseni__CAO6000954DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n75, 100 times].
+m112 = LCA[PerkinsusXXchesapeaki__CAO6007542DOT1, PerkinsusXXolseni__CAO6000954DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n74, 100 times].
+PerkinsusXXchesapeaki__KAF4677673DOT1: Leaf Node
+m111 = LCA[PerkinsusXXchesapeaki__CAO6007542DOT1, PerkinsusXXchesapeaki__KAF4677673DOT1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n74, 100 times].
+m101 = LCA[DurusdiniumXXtrenchii__CAK9006285DOT1, PerkinsusXXchesapeaki__KAF4677673DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n69, 100 times].
+m79 = LCA[AureococcusXXanophagefferens__MMETSP0916_TRINITYXXDN10080XXc0XXg1XXi1, PerkinsusXXchesapeaki__KAF4677673DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n19, 100 times].
+m69 = LCA[AdinetaXXsteineri__A0A814HII8, PerkinsusXXchesapeaki__KAF4677673DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m5 = LCA[AcanthamoebaXXcastellanii__L8GNG7, PerkinsusXXchesapeaki__KAF4677673DOT1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+AmphimedonXXqueenslandica__A0AAN0JA60: Leaf Node
+GeodiaXXbarretti__A0AA35X753: Leaf Node
+PoritesXXlobata__A0ABN8NNV1: Leaf Node
+m123 = LCA[GeodiaXXbarretti__A0AA35X753, PoritesXXlobata__A0ABN8NNV1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n82, 100 times].
+m121 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, PoritesXXlobata__A0ABN8NNV1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n82, 100 times].
+ParalvinellaXXpalmiformis__A0AAD9MVP9: Leaf Node
+RidgeiaXXpiscesae__A0AAD9KQL4: Leaf Node
+m126 = LCA[ParalvinellaXXpalmiformis__A0AAD9MVP9, RidgeiaXXpiscesae__A0AAD9KQL4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n86, 100 times].
+m120 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, RidgeiaXXpiscesae__A0AAD9KQL4]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n82, 100 times].
+ArabidopsisXXthaliana__Q39227: Leaf Node
+ArabidopsisXXthaliana__Q94JS4: Leaf Node
+m132 = LCA[ArabidopsisXXthaliana__Q39227, ArabidopsisXXthaliana__Q94JS4]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> ArabidopsisXXthaliana, 100 times].
+PycnococcusXXprovasolii__A0A830H528: Leaf Node
+m131 = LCA[ArabidopsisXXthaliana__Q39227, PycnococcusXXprovasolii__A0A830H528]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+ProtothecaXXwickerhamii__A0AAD9IH62: Leaf Node
+TetradesmusXXobliquus__A0ABY8U5K7: Leaf Node
+m136 = LCA[ProtothecaXXwickerhamii__A0AAD9IH62, TetradesmusXXobliquus__A0ABY8U5K7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n10, 100 times].
+m130 = LCA[ArabidopsisXXthaliana__Q39227, TetradesmusXXobliquus__A0ABY8U5K7]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+CymbomonasXXtetramitiformis__KAK3263259DOT1: Leaf Node
+PyramimonasXXparkeae__NHOP01001249: Leaf Node
+m140 = LCA[CymbomonasXXtetramitiformis__KAK3263259DOT1, PyramimonasXXparkeae__NHOP01001249]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n14, 100 times].
+MicromonasXXcommoda__C1E3X7: Leaf Node
+OstreococcusXXtauri__A0A090M8L4: Leaf Node
+m143 = LCA[MicromonasXXcommoda__C1E3X7, OstreococcusXXtauri__A0A090M8L4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n13, 100 times].
+m139 = LCA[CymbomonasXXtetramitiformis__KAK3263259DOT1, OstreococcusXXtauri__A0A090M8L4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n12, 100 times].
+m129 = LCA[ArabidopsisXXthaliana__Q39227, OstreococcusXXtauri__A0A090M8L4]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+m119 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, OstreococcusXXtauri__A0A090M8L4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1: Leaf Node
+Entomoneis__MMETSP1443_TRINITYXXDN10655XXc0XXg1XXi1: Leaf Node
+m161 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, Entomoneis__MMETSP1443_TRINITYXXDN10655XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n44, 100 times].
+AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN190XXc0XXg1XXi1: Leaf Node
+m160 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AmphoraXXcoffeaeformis__MMETSP0316_TRINITYXXDN190XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n43, 100 times].
+CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1: Leaf Node
+StauroneisXXconstricta__MMETSP1352_TRINITYXXDN8644XXc0XXg2XXi1: Leaf Node
+m166 = LCA[CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1, StauroneisXXconstricta__MMETSP1352_TRINITYXXDN8644XXc0XXg2XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> StauroneisXXconstricta, 54 times].
+TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1: Leaf Node
+m165 = LCA[CraspedostaurosXXaustralis__MMETSP1442_TRINITYXXDN10879XXc0XXg1XXi1, TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+m159 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, TryblionellaXXcompressa__MMETSP0744_TRINITYXXDN159XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n41, 100 times].
+SeminavisXXrobusta__A0A9N8HNF1: Leaf Node
+m158 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, SeminavisXXrobusta__A0A9N8HNF1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n41, 100 times].
+LicmophoraXXparadoxa__MMETSP1360_TRINITYXXDN5164XXc0XXg1XXi1: Leaf Node
+m157 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, LicmophoraXXparadoxa__MMETSP1360_TRINITYXXDN5164XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n38, 100 times].
+AstrosyneXXradiata__MMETSP0418_TRINITYXXDN16231XXc0XXg1XXi1: Leaf Node
+m156 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AstrosyneXXradiata__MMETSP0418_TRINITYXXDN16231XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n35, 100 times].
+AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1: Leaf Node
+DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN14232XXc0XXg1XXi1: Leaf Node
+HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1: Leaf Node
+m179 = LCA[DitylumXXbrightwellii__MMETSP1005_TRINITYXXDN14232XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n46, 39 times].
+m177 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, HelicothecaXXtamesis__MMETSP1171_TRINITYXXDN2711XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n45, 100 times].
+ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN4459XXc0XXg1XXi1: Leaf Node
+PseudonitzschiaXXdelicatissima__MMETSP0327_TRINITYXXDN7752XXc0XXg1XXi1: Leaf Node
+ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1: Leaf Node
+m184 = LCA[PseudonitzschiaXXdelicatissima__MMETSP0327_TRINITYXXDN7752XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n35, 38 times].
+m182 = LCA[ChaetocerosXXaffinis__MMETSP0090_TRINITYXXDN4459XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n32, 100 times].
+m176 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, ThalassionemaXXfrauenfeldii__MMETSP0786_TRINITYXXDN5112XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN29558XXc0XXg1XXi1: Leaf Node
+m175 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN29558XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n31, 100 times].
+CoscinodiscusXXwailesii__MMETSP1066_TRINITYXXDN23563XXc1XXg1XXi1: Leaf Node
+CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1: Leaf Node
+DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2: Leaf Node
+ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN18799XXc0XXg1XXi1: Leaf Node
+m194 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2, ThalassiosiraXXantarctica__MMETSP0903_TRINITYXXDN18799XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> DetonulaXXconfervacea, 100 times].
+ThalassiosiraXXpseudonana__B8C8Q5: Leaf Node
+m193 = LCA[DetonulaXXconfervacea__MMETSP1058_TRINITYXXDN9160XXc0XXg2XXi2, ThalassiosiraXXpseudonana__B8C8Q5]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n48, 100 times].
+m191 = LCA[CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1, ThalassiosiraXXpseudonana__B8C8Q5]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n48, 100 times].
+ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1: Leaf Node
+m190 = LCA[CyclotellaXXmeneghiniana__MMETSP1057_TRINITYXXDN1982XXc0XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> ProbosciaXXalata, 50 times].
+m188 = LCA[CoscinodiscusXXwailesii__MMETSP1066_TRINITYXXDN23563XXc1XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n28, 100 times].
+m174 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, ProbosciaXXalata__MMETSP0174_TRINITYXXDN20692XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n31, 100 times].
+ExtubocellulusXXspinifer__MMETSP0699_TRINITYXXDN9332XXc3XXg2XXi1: Leaf Node
+MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2: Leaf Node
+m199 = LCA[ExtubocellulusXXspinifer__MMETSP0699_TRINITYXXDN9332XXc3XXg2XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n50, 100 times].
+m173 = LCA[AttheyaXXseptentrionalis__MMETSP1449_TRINITYXXDN5397XXc0XXg1XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+m155 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, MinutocellusXXpolymorphus__MMETSP1434_TRINITYXXDN10808XXc0XXg2XXi2]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+Synedropsis__MMETSP1176_TRINITYXXDN8692XXc1XXg2XXi1: Leaf Node
+m154 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, Synedropsis__MMETSP1176_TRINITYXXDN8692XXc1XXg2XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN1632XXc0XXg1XXi1: Leaf Node
+AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1: Leaf Node
+m203 = LCA[AsterionellopsisXXglacialis__MMETSP1394_TRINITYXXDN1632XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> AsterionellopsisXXglacialis, 100 times].
+m153 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, AsterionellopsisXXglacialis__MMETSP0713_TRINITYXXDN1092XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+EucampiaXXantarctica__MMETSP1437_TRINITYXXDN15503XXc11XXg2XXi1: Leaf Node
+m152 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, EucampiaXXantarctica__MMETSP1437_TRINITYXXDN15503XXc11XXg2XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+GrammatophoraXXoceanica__MMETSP0009_TRINITYXXDN7343XXc0XXg1XXi1: Leaf Node
+m151 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, GrammatophoraXXoceanica__MMETSP0009_TRINITYXXDN7343XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n31, 100 times].
+LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN1382XXc0XXg1XXi1: Leaf Node
+m150 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, LeptocylindrusXXaporus__MMETSP0322_TRINITYXXDN1382XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n27, 100 times].
+AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1: Leaf Node
+PelagococcusXXsubviridis__MMETSP0883_TRINITYXXDN10938XXc0XXg1XXi1: Leaf Node
+m214 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PelagococcusXXsubviridis__MMETSP0883_TRINITYXXDN10938XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n58, 100 times].
+PelagomonasXXcalceolata__MMETSP0889_TRINITYXXDN14302XXc0XXg1XXi1: Leaf Node
+m213 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PelagomonasXXcalceolata__MMETSP0889_TRINITYXXDN14302XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n58, 100 times].
+AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1: Leaf Node
+Chrysoreinhardia__MMETSP1164_TRINITYXXDN7427XXc0XXg1XXi1: Leaf Node
+m220 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, Chrysoreinhardia__MMETSP1164_TRINITYXXDN7427XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n55, 100 times].
+ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN7031XXc0XXg1XXi1: Leaf Node
+m219 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, ChrysocystisXXfragilis__MMETSP1165_TRINITYXXDN7031XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n55, 100 times].
+ChrysophaeumXXtaylorii__A0AAD7UQ02: Leaf Node
+m218 = LCA[AureoumbraXXlagunensis__MMETSP0891_TRINITYXXDN5969XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7UQ02]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+m212 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, ChrysophaeumXXtaylorii__A0AAD7UQ02]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n54, 100 times].
+PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN12934XXc0XXg1XXi1: Leaf Node
+PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1: Leaf Node
+m225 = LCA[PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN12934XXc0XXg1XXi1, PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> PseudonitzschiaXXfraudulenta, 100 times].
+m211 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PseudonitzschiaXXfraudulenta__MMETSP0851_TRINITYXXDN59923XXc0XXg1XXi1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n54, 100 times].
+DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1: Leaf Node
+RhizochromulinaXXmarina__MMETSP1173_TRINITYXXDN9494XXc0XXg1XXi1: Leaf Node
+m229 = LCA[DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1, RhizochromulinaXXmarina__MMETSP1173_TRINITYXXDN9494XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n61, 100 times].
+FlorenciellaXXparvula__MMETSP1344_TRINITYXXDN17434XXc0XXg1XXi4: Leaf Node
+PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1: Leaf Node
+m232 = LCA[FlorenciellaXXparvula__MMETSP1344_TRINITYXXDN17434XXc0XXg1XXi4, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n61, 100 times].
+m228 = LCA[DictyochaXXspeculum__MMETSP1174_TRINITYXXDN5134XXc0XXg1XXi1, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n61, 100 times].
+m210 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, PteridomonasXXdanica__MMETSP0101_TRINITYXXDN17144XXc0XXg2XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n53, 100 times].
+CymbomonasXXtetramitiformis__KAK3289553DOT1: Leaf Node
+m209 = LCA[AureococcusXXanophagefferens__MMETSP0917_TRINITYXXDN11620XXc0XXg1XXi1, CymbomonasXXtetramitiformis__KAK3289553DOT1]: [Speciations = 0, Duplications = 0, Transfers = 100], [Most Frequent mapping --> n53, 100 times].
+m149 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, CymbomonasXXtetramitiformis__KAK3289553DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n22, 100 times].
+StephanopyxisXXturris__MMETSP0794_TRINITYXXDN6842XXc0XXg1XXi1: Leaf Node
+m148 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, StephanopyxisXXturris__MMETSP0794_TRINITYXXDN6842XXc0XXg1XXi1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n20, 100 times].
+ChrysochromulinaXXtobinii__A0A0M0JKD8: Leaf Node
+EmilianiaXXhuxleyi__A0A0D3IUP7: Leaf Node
+m238 = LCA[ChrysochromulinaXXtobinii__A0A0M0JKD8, EmilianiaXXhuxleyi__A0A0D3IUP7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n76, 100 times].
+PrymnesiumXXparvum__A0AB34JLY3: Leaf Node
+m237 = LCA[ChrysochromulinaXXtobinii__A0A0M0JKD8, PrymnesiumXXparvum__A0AB34JLY3]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n76, 100 times].
+m147 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, PrymnesiumXXparvum__A0AB34JLY3]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n18, 100 times].
+ArabidopsisXXthaliana__Q9LM02: Leaf Node
+TetradesmusXXobliquus__A0A383VBY7: Leaf Node
+m245 = LCA[ArabidopsisXXthaliana__Q9LM02, TetradesmusXXobliquus__A0A383VBY7]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+PycnococcusXXprovasolii__A0A830H9X2: Leaf Node
+PyramimonasXXparkeae__NHOP01000835: Leaf Node
+PyramimonasXXsp__OZ409771: Leaf Node
+m250 = LCA[PyramimonasXXparkeae__NHOP01000835, PyramimonasXXsp__OZ409771]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n15, 100 times].
+m248 = LCA[PycnococcusXXprovasolii__A0A830H9X2, PyramimonasXXsp__OZ409771]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n11, 100 times].
+m244 = LCA[ArabidopsisXXthaliana__Q9LM02, PyramimonasXXsp__OZ409771]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+MicromonasXXcommoda__C1DZG2: Leaf Node
+OstreococcusXXtauri__A0A090LZ63: Leaf Node
+m253 = LCA[MicromonasXXcommoda__C1DZG2, OstreococcusXXtauri__A0A090LZ63]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n13, 100 times].
+m243 = LCA[ArabidopsisXXthaliana__Q9LM02, OstreococcusXXtauri__A0A090LZ63]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n8, 100 times].
+CandidaXXboidinii__A0A9W6T3P4: Leaf Node
+SaccharomycesXXcerevisiae__P25087: Leaf Node
+m258 = LCA[CandidaXXboidinii__A0A9W6T3P4, SaccharomycesXXcerevisiae__P25087]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n91, 100 times].
+TilletiaXXhorrida__A0AAN6GW86: Leaf Node
+CryptococcusXXramirezgomezianus__A0ABR3Q4M5: Leaf Node
+m261 = LCA[TilletiaXXhorrida__A0AAN6GW86, CryptococcusXXramirezgomezianus__A0ABR3Q4M5]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n90, 100 times].
+m257 = LCA[CandidaXXboidinii__A0A9W6T3P4, CryptococcusXXramirezgomezianus__A0ABR3Q4M5]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n89, 100 times].
+MycoemiliaXXscoparia__A0A9W8DQY6: Leaf Node
+m256 = LCA[CandidaXXboidinii__A0A9W6T3P4, MycoemiliaXXscoparia__A0A9W8DQY6]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n88, 100 times].
+m242 = LCA[ArabidopsisXXthaliana__Q9LM02, MycoemiliaXXscoparia__A0A9W8DQY6]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m146 = LCA[Amphiprora__MMETSP0725_TRINITYXXDN11190XXc0XXg1XXi1, MycoemiliaXXscoparia__A0A9W8DQY6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m118 = LCA[AmphimedonXXqueenslandica__A0AAN0JA60, MycoemiliaXXscoparia__A0A9W8DQY6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+m4 = LCA[AcanthamoebaXXcastellanii__L8GNG7, MycoemiliaXXscoparia__A0A9W8DQY6]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+CyanidiumXXcaldarium__A0AAV9IVD9: Leaf Node
+GaldieriaXXyellowstonensis__A0AAV9IIT1: Leaf Node
+GaldieriaXXyellowstonensis__A0AAV9IP41: Leaf Node
+m268 = LCA[GaldieriaXXyellowstonensis__A0AAV9IIT1, GaldieriaXXyellowstonensis__A0AAV9IP41]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> GaldieriaXXyellowstonensis, 100 times].
+m266 = LCA[CyanidiumXXcaldarium__A0AAV9IVD9, GaldieriaXXyellowstonensis__A0AAV9IP41]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n17, 100 times].
+RhodosorusXXmarinus__A0AAV8UMG4: Leaf Node
+m265 = LCA[CyanidiumXXcaldarium__A0AAV9IVD9, RhodosorusXXmarinus__A0AAV8UMG4]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n16, 100 times].
+m3 = LCA[AcanthamoebaXXcastellanii__L8GNG7, RhodosorusXXmarinus__A0AAV8UMG4]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+CardiosporidiumXXcionae__KAF8822931DOT1: Leaf Node
+ChromeraXXvelia__CEM40917DOT1: Leaf Node
+VitrellaXXbrassicaformis__CEL97673DOT1: Leaf Node
+m274 = LCA[ChromeraXXvelia__CEM40917DOT1, VitrellaXXbrassicaformis__CEL97673DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n68, 100 times].
+m272 = LCA[CardiosporidiumXXcionae__KAF8822931DOT1, VitrellaXXbrassicaformis__CEL97673DOT1]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n67, 100 times].
+m2 = LCA[AcanthamoebaXXcastellanii__L8GNG7, VitrellaXXbrassicaformis__CEL97673DOT1]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n5, 100 times].
+AngomonasXXdeanei__A0A7G2C4A8: Leaf Node
+LeishmaniaXXtarentolae__A0A640KUQ1: Leaf Node
+LeptomonasXXpyrrhocoris__A0A0M9G112: Leaf Node
+m280 = LCA[LeishmaniaXXtarentolae__A0A640KUQ1, LeptomonasXXpyrrhocoris__A0A0M9G112]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n3, 100 times].
+m278 = LCA[AngomonasXXdeanei__A0A7G2C4A8, LeptomonasXXpyrrhocoris__A0A0M9G112]: [Speciations = 0, Duplications = 100, Transfers = 0], [Most Frequent mapping --> n3, 100 times].
+TrypanosomaXXtheileri__A0A1X0NFC9: Leaf Node
+m277 = LCA[AngomonasXXdeanei__A0A7G2C4A8, TrypanosomaXXtheileri__A0A1X0NFC9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n2, 100 times].
+m1 = LCA[AcanthamoebaXXcastellanii__L8GNG7, TrypanosomaXXtheileri__A0A1X0NFC9]: [Speciations = 100, Duplications = 0, Transfers = 0], [Most Frequent mapping --> n1, 100 times].
+
+
+Percentage of events with 100% consistency = 100
+Percentage of mappings with 100% consistency = 95.7447
+Total number of non-leaf nodes in gene tree: 141
+Total number of optimal solutions: 216
