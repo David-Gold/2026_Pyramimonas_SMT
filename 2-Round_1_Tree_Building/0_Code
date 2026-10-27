@@ -96,7 +96,7 @@ rm taxonomic_info.txt
 #############################################
 # Requires MAFFT (v7.490)
 
-cat 2_Additional_SMTs.annotated.fasta ../1_SMT_Starting_Dataset/8-Vetted_Seqs.fasta \
+cat 2_Additional_SMTs.annotated.fasta ../1-Species_Selection/7-Vetted_Seqs.fasta \
 > 3_All_Vetted_SMT_Data.fasta
 
 einsi 3_All_Vetted_SMT_Data.fasta > 3_All_Vetted_SMT_Data.MAFFT.fasta
