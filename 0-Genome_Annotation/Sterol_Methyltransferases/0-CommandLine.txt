@@ -144,7 +144,7 @@ cat *cd-hit.fasta > 4-SMT_Sequences.fasta
 
 #####################################
 #####################################
-# Part 2. Analyze genome coordinates
+# Part 2. Analyze genome coordinates for gene synteny
 #####################################
 #####################################
 
