@@ -1,30 +1,64 @@
+##################
+# 1. Collect data 
+##################
+
+cat ../1-Species_Selection/2-sterol_mt_c_proteins.fasta \
+../3_Round_2_Tree_Building/2-Round2_SMT_Seqeunces.dereplicated.fasta \
+> 1-SMT_Genes.fasta
+
 ########################################################
 # 2. Identify important residues (Performed in Python3)
 ########################################################
 
+# Relevent domains (from https://doi.org/10.64898/2025.12.19.695621)
+	# 81/83F
+	# 249G
+	# 84GWGXXFHF91 motif of Region I
+	# 125DXGXGXXGP133 motif of Region II
+	# 195E in Region III
+	# 217G of Region IV
+	# 147G, 154Q, and 189D of the methyltransferase pfam domain,
+	# 333G, 341L, 352G, 357F, and 359P of the sterol MT C-term pfam domain
+	# 74Y, 78T, 268G, and 286W outside all known sterol-binding, SAM-binding, and pfam domains
+
+
 Python3
 
+import csv
 from Bio import SeqIO
 from Bio.Align import PairwiseAligner
-import csv
+
+input_fasta = "1-SMT_Genes.fasta"
+output_csv = "2-SMT_Genes.Annotations.csv"
 
 reference = "MSETELRKRQAQFTRELHGDDIGKKTGLSALMSKNNSAQKEAVQKYLRNWDGRTDKDAEERRLEDYNEATHSYYNVVTDFYEYGWGSSFHFSRFYKGESFAASIARHEHYLAYKAGIQRGDLVLDVGCGVGGPAREIARFTGCNVIGLNNNDYQIAKAKYYAKKYNLSDQMDFVKGDFMKMDFEENTFDKVYAIEATCHAPKLEGVYSEIYKVLKPGGTFAVYEWVMTDKYDENNPEHRKIAYEIELGDGIPKMFHVDVARKALKNCGFEVLVSEDLADNDDEIPWYYPLTGEWKYVQNLANLATFFRTSYLGRQFTTAMVTVMEKLGLAPEGSKEVTAALENAAVGLVAGGKSKLFTPMMLFVARKPENAETPSQTSQEATQ"
 
-positions = [81, 83, 249]
+labels = [
+    "81F", "83F", "249G", "84G", "85W", "86G", "89F", "90H", "91F",
+    "125D", "127G", "129G", "132G", "133P", "195E", "217G", "147G",
+    "154Q", "189D", "333G", "341L", "352G", "357F", "359P",
+    "74Y", "78T", "268G", "286W"
+]
+
+positions = [int(label[:-1]) for label in labels]
+
 
 def map_reference_to_subject(alignment):
- """
- Build a dict mapping 1-based reference positions -> 1-based subject positions.
- """
- ref_blocks, subj_blocks = alignment.aligned
- mapping = {}
- for (r_start, r_end), (s_start, s_end) in zip(ref_blocks, subj_blocks):
-     block_len = r_end - r_start
-     for i in range(block_len):
-         ref_pos = r_start + i + 1      # convert to 1-based
-         subj_pos = s_start + i + 1     # convert to 1-based
-         mapping[ref_pos] = subj_pos
- return mapping
+    """
+    Build a dict mapping 1-based reference positions to 1-based subject positions.
+    """
+    ref_blocks, subj_blocks = alignment.aligned
+    mapping = {}
+
+    for (r_start, r_end), (s_start, s_end) in zip(ref_blocks, subj_blocks):
+        block_len = r_end - r_start
+        for i in range(block_len):
+            ref_pos = r_start + i + 1
+            subj_pos = s_start + i + 1
+            mapping[ref_pos] = subj_pos
+
+    return mapping
+
 
 aligner = PairwiseAligner()
 aligner.mode = "global"
@@ -33,116 +67,33 @@ aligner.mismatch_score = -1
 aligner.open_gap_score = -10
 aligner.extend_gap_score = -0.5
 
-input_fasta = "../3_Round_2_Tree_Building/6-Round2_SMT_Seqeunces.Vetted_Transcripts.fasta"
-output_csv = "1-Round2_Seqs.Annotation.txt"
-
-
 with open(output_csv, "w", newline="") as out:
- writer = csv.writer(out)
- writer.writerow(["sequence_id"] + [f"aa_{p}" for p in positions])
- for record in SeqIO.parse(input_fasta, "fasta"):
-   subject = str(record.seq)
-   alignments = aligner.align(reference, subject)
-   best = alignments[0]
-   ref_to_subj = map_reference_to_subject(best)  
-   row = [record.id]
-   for p in positions:
-    subj_pos = ref_to_subj.get(p)
-    if subj_pos is None:
-     row.append("-")
-    else:
-     row.append(subject[subj_pos - 1])
-   writer.writerow(row)
+    writer = csv.writer(out)
+    writer.writerow(["sequence_id"] + labels)
+
+    for record in SeqIO.parse(input_fasta, "fasta"):
+        subject = str(record.seq)
+        alignments = aligner.align(reference, subject)
+        best = alignments[0]
+        ref_to_subj = map_reference_to_subject(best)
+
+        row = [record.id]
+        for p in positions:
+            subj_pos = ref_to_subj.get(p)
+            if subj_pos is None:
+                row.append("-")
+            else:
+                row.append(subject[subj_pos - 1])
+
+        writer.writerow(row)
 
 print(f"Wrote {output_csv}")
-quit()
+quit
 
-# Sequences with a "G" in position 249
-#
-# Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae,F,Y,G
-# Aureoumbra_lagunensis||MMETSP0891|TRINITY_DN5527_c4_g1_i1|1-1257-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae,L,W,G
-# Cardiosporidium_cionae||KAF8822931.1|phylum-Apicomplexa--class-Aconoidasida--order-Nephromycida,Y,L,G
-# Chrysocystis_fragilis||MMETSP1165|TRINITY_DN10010_c15_g1_i1|3-1256-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae,L,W,G
-# Chrysophaeum_taylorii||A0AAD7XHX6||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Chrysophaeum,L,W,G
-# Chrysoreinhardia||MMETSP1164|TRINITY_DN8695_c33_g1_i1|2086-938-R|class-Pelagophyceae--order-Sarcinochrysidales--family-Chrysocystaceae,L,W,G
-# Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae,F,Y,G
-# Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae,F,Y,G
-# Pelagomonas_calceolata||A0A8J2WQ70||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Pelagomonas,F,Y,G
-# Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales,F,Y,G
-# Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae,F,Y,G
-# Sarcinochrysis||MMETSP1170|TRINITY_DN6537_c0_g2_i1|2-619-F|class-Pelagophyceae--order-Sarcinochrysidales--family-Sarcinochrysidaceae,-,-,G
+# Extract sequences with the correct motif
 
-#############################################################
-# 3. Repeat the process with a broader eukaryote SMT dataset
-#############################################################
-
-# Collect all eukaryote sequecnes with Sterol_MT_C domain 
-	# pfam08498; Sterol_MT_C
-
-(
-export PATH="/usr/bin:$PATH"
-esearch -db protein \
-    -query 'Sterol_MT_C[All Fields] AND txid2759[Organism:exp]' \
-    | efetch -format fasta \
-    > 3-Eukaryote_Sterol_MT_C_Proteins.fasta
-)
-
-# Identify important residues (Performed in Python3)
-
-Python3
-
-from Bio import SeqIO
-from Bio.Align import PairwiseAligner
-import csv
-
-reference = "MSETELRKRQAQFTRELHGDDIGKKTGLSALMSKNNSAQKEAVQKYLRNWDGRTDKDAEERRLEDYNEATHSYYNVVTDFYEYGWGSSFHFSRFYKGESFAASIARHEHYLAYKAGIQRGDLVLDVGCGVGGPAREIARFTGCNVIGLNNNDYQIAKAKYYAKKYNLSDQMDFVKGDFMKMDFEENTFDKVYAIEATCHAPKLEGVYSEIYKVLKPGGTFAVYEWVMTDKYDENNPEHRKIAYEIELGDGIPKMFHVDVARKALKNCGFEVLVSEDLADNDDEIPWYYPLTGEWKYVQNLANLATFFRTSYLGRQFTTAMVTVMEKLGLAPEGSKEVTAALENAAVGLVAGGKSKLFTPMMLFVARKPENAETPSQTSQEATQ"
-
-positions = [81, 83, 249]
-
-def map_reference_to_subject(alignment):
- """
- Build a dict mapping 1-based reference positions -> 1-based subject positions.
- """
- ref_blocks, subj_blocks = alignment.aligned
- mapping = {}
- for (r_start, r_end), (s_start, s_end) in zip(ref_blocks, subj_blocks):
-     block_len = r_end - r_start
-     for i in range(block_len):
-         ref_pos = r_start + i + 1      # convert to 1-based
-         subj_pos = s_start + i + 1     # convert to 1-based
-         mapping[ref_pos] = subj_pos
- return mapping
-
-aligner = PairwiseAligner()
-aligner.mode = "global"
-aligner.match_score = 2
-aligner.mismatch_score = -1
-aligner.open_gap_score = -10
-aligner.extend_gap_score = -0.5
-
-input_fasta = "3-Eukaryote_Sterol_MT_C_Proteins.fasta"
-output_csv = "3-Eukaryote_Sterol_MT_C_Proteins.Annotations.txt"
-
-
-with open(output_csv, "w", newline="") as out:
- writer = csv.writer(out)
- writer.writerow(["sequence_id"] + [f"aa_{p}" for p in positions])
- for record in SeqIO.parse(input_fasta, "fasta"):
-   subject = str(record.seq)
-   alignments = aligner.align(reference, subject)
-   best = alignments[0]
-   ref_to_subj = map_reference_to_subject(best)  
-   row = [record.id]
-   for p in positions:
-    subj_pos = ref_to_subj.get(p)
-    if subj_pos is None:
-     row.append("-")
-    else:
-     row.append(subject[subj_pos - 1])
-   writer.writerow(row)
-
-print(f"Wrote {output_csv}")
-quit()
+head -1 2-SMT_Genes.Annotations.csv > 3-SMT_Genes.Motif.txt && \
+grep -E '(F,F,G|Y,F,G|F,Y,G)' 2-SMT_Genes.Annotations.csv >> 3-SMT_Genes.Motif.txt
 
 ######################################################
 # Visualize the MSA and highlight relevant amino acids
@@ -158,8 +109,8 @@ from reportlab.pdfgen import canvas
 from reportlab.pdfbase.pdfmetrics import stringWidth
 
 # Define variables
-input_fasta = Path('../3_Round_2_Tree_Building/6-Round2_SMT_Seqeunces.Vetted_Transcripts.fasta')
-target_header = 'Saccharomyces_cerevisiae-P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae'
+input_fasta = Path('../3_Round_2_Tree_Building/3-Round2_SMT_Seqeunces.mafft.fasta')
+target_header = 'Saccharomyces_cerevisiae||P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae'
 positions = [74, 78, 81, 83, 84, 85, 86, 89, 90, 91, 125, 127, 129, 132, 133, 147, 154, 189, 195, 217, 249, 268, 286, 333, 341, 352, 357, 359]
 yellow_positions = {81, 83, 249}
 output_pdf = Path('2-Round2_Alignment.pdf')
