@@ -1,0 +1,12 @@
+sequence_id,81F,83F,249G,84G,85W,86G,89F,90H,91F,125D,127G,129G,132G,133P,195E,217G,147G,154Q,189D,333G,341L,352G,357F,359P,74Y,78T,268G,286W
+EC||A0AAN7T1F9||Lithohypha_guttulata||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Pezizomycotina|leotiomyceta|Eurotiomycetes|Chaetothyriomycetidae|Chaetothyriales|Trichomeriaceae|Lithohypha,Y,F,G,G,W,S,F,H,W,D,G,G,A,P,E,G,G,Q,D,G,M,G,F,P,Y,S,G,W
+A0A8J2WQ70||Pelagomonas_calceolata||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Pelagomonas,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+A0AAE0KZA9||Cymbomonas_tetramitiformis||Eukaryota|Viridiplantae|Chlorophyta|Pyramimonadophyceae|Pyramimonadales|Pyramimonadaceae|Cymbomonas,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,W
+A0ABR1GFZ9||Aureococcus_anophagefferens||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Aureococcus,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+F0Y131||Aureococcus_anophagefferens||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Aureococcus,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+Aureococcus_anophagefferens||MMETSP0916|TRINITY_DN10080_c0_g1_i1|1335-76-R|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,W
+Pelagococcus_subviridis||MMETSP0882|TRINITY_DN13965_c0_g1_i1|70-1254-F|class-Pelagophyceae--order-Pelagomonadales--family-Pelagomonadaceae,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,I
+Pelagomonas_calceolata||A0A8J2WQ70||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Pelagomonas,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+Pseudopedinella_elastica||MMETSP1068|TRINITY_DN19938_c1_g2_i1|1636-332-R|class-Dictyochophyceae--order-Pedinellales,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,-
+Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae,F,Y,G,G,W,G,F,H,M,D,G,G,G,P,E,G,G,Q,D,G,L,G,F,P,F,T,G,W

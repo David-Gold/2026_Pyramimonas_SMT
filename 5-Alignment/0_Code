@@ -1,0 +1,445 @@
+##################
+# 1. Collect data 
+##################
+
+cat ../1-Species_Selection/2-sterol_mt_c_proteins.fasta \
+../3_Round_2_Tree_Building/2-Round2_SMT_Seqeunces.dereplicated.fasta \
+> 1-SMT_Genes.fasta
+
+########################################################
+# 2. Identify important residues (Performed in Python3)
+########################################################
+
+# Relevent domains (from https://doi.org/10.64898/2025.12.19.695621)
+	# 81/83F
+	# 249G
+	# 84GWGXXFHF91 motif of Region I
+	# 125DXGXGXXGP133 motif of Region II
+	# 195E in Region III
+	# 217G of Region IV
+	# 147G, 154Q, and 189D of the methyltransferase pfam domain,
+	# 333G, 341L, 352G, 357F, and 359P of the sterol MT C-term pfam domain
+	# 74Y, 78T, 268G, and 286W outside all known sterol-binding, SAM-binding, and pfam domains
+
+
+Python3
+
+import csv
+from Bio import SeqIO
+from Bio.Align import PairwiseAligner
+
+input_fasta = "1-SMT_Genes.fasta"
+output_csv = "2-SMT_Genes.Annotations.csv"
+
+reference = "MSETELRKRQAQFTRELHGDDIGKKTGLSALMSKNNSAQKEAVQKYLRNWDGRTDKDAEERRLEDYNEATHSYYNVVTDFYEYGWGSSFHFSRFYKGESFAASIARHEHYLAYKAGIQRGDLVLDVGCGVGGPAREIARFTGCNVIGLNNNDYQIAKAKYYAKKYNLSDQMDFVKGDFMKMDFEENTFDKVYAIEATCHAPKLEGVYSEIYKVLKPGGTFAVYEWVMTDKYDENNPEHRKIAYEIELGDGIPKMFHVDVARKALKNCGFEVLVSEDLADNDDEIPWYYPLTGEWKYVQNLANLATFFRTSYLGRQFTTAMVTVMEKLGLAPEGSKEVTAALENAAVGLVAGGKSKLFTPMMLFVARKPENAETPSQTSQEATQ"
+
+labels = [
+    "81F", "83F", "249G", "84G", "85W", "86G", "89F", "90H", "91F",
+    "125D", "127G", "129G", "132G", "133P", "195E", "217G", "147G",
+    "154Q", "189D", "333G", "341L", "352G", "357F", "359P",
+    "74Y", "78T", "268G", "286W"
+]
+
+positions = [int(label[:-1]) for label in labels]
+
+
+def map_reference_to_subject(alignment):
+    """
+    Build a dict mapping 1-based reference positions to 1-based subject positions.
+    """
+    ref_blocks, subj_blocks = alignment.aligned
+    mapping = {}
+
+    for (r_start, r_end), (s_start, s_end) in zip(ref_blocks, subj_blocks):
+        block_len = r_end - r_start
+        for i in range(block_len):
+            ref_pos = r_start + i + 1
+            subj_pos = s_start + i + 1
+            mapping[ref_pos] = subj_pos
+
+    return mapping
+
+
+aligner = PairwiseAligner()
+aligner.mode = "global"
+aligner.match_score = 2
+aligner.mismatch_score = -1
+aligner.open_gap_score = -10
+aligner.extend_gap_score = -0.5
+
+with open(output_csv, "w", newline="") as out:
+    writer = csv.writer(out)
+    writer.writerow(["sequence_id"] + labels)
+
+    for record in SeqIO.parse(input_fasta, "fasta"):
+        subject = str(record.seq)
+        alignments = aligner.align(reference, subject)
+        best = alignments[0]
+        ref_to_subj = map_reference_to_subject(best)
+
+        row = [record.id]
+        for p in positions:
+            subj_pos = ref_to_subj.get(p)
+            if subj_pos is None:
+                row.append("-")
+            else:
+                row.append(subject[subj_pos - 1])
+
+        writer.writerow(row)
+
+print(f"Wrote {output_csv}")
+quit
+
+# Extract sequences with the correct motif
+
+head -1 2-SMT_Genes.Annotations.csv > 3-SMT_Genes.Motif.txt && \
+grep -E '(F,F,G|Y,F,G|F,Y,G)' 2-SMT_Genes.Annotations.csv >> 3-SMT_Genes.Motif.txt
+
+######################################################
+# Visualize the MSA and highlight relevant amino acids
+######################################################
+
+python3
+
+# Load libraries
+from pathlib import Path
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import landscape, letter
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase.pdfmetrics import stringWidth
+
+# Define variables
+input_fasta = Path('../3_Round_2_Tree_Building/3-Round2_SMT_Seqeunces.mafft.fasta')
+target_header = 'Saccharomyces_cerevisiae||P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae'
+positions = [74, 78, 81, 83, 84, 85, 86, 89, 90, 91, 125, 127, 129, 132, 133, 147, 154, 189, 195, 217, 249, 268, 286, 333, 341, 352, 357, 359]
+yellow_positions = {81, 83, 249}
+output_pdf = Path('2-Round2_Alignment.pdf')
+
+# Read the alignment
+records = []
+header = None
+seq_parts = []
+
+with input_fasta.open() as f:
+    for line in f:
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith('>'):
+            if header is not None:
+                records.append((header, ''.join(seq_parts)))
+            header = line[1:]
+            seq_parts = []
+        else:
+            seq_parts.append(line)
+
+if header is not None:
+    records.append((header, ''.join(seq_parts)))
+
+if not records:
+    raise ValueError("No FASTA records were read.")
+
+# Find the target sequence
+target_seq = None
+for h, seq in records:
+    if h == target_header:
+        target_seq = seq
+        break
+
+if target_seq is None:
+    raise ValueError('Target sequence not found')
+
+# Alignment length
+aln_len = len(target_seq)
+
+# Map target residue position -> alignment column
+pos_to_col = {}
+col_to_pos = {}
+res_num = 0
+
+for col_num, aa in enumerate(target_seq, start=1):
+    if aa != '-':
+        res_num += 1
+        pos_to_col[res_num] = col_num
+        col_to_pos[col_num] = res_num
+
+# Build a mapping from alignment column -> highlight color
+highlight_color = {}
+for p in positions:
+    if p not in pos_to_col:
+        raise ValueError(f"Target residue position {p} not found in the ungapped target sequence.")
+    col = pos_to_col[p]
+    highlight_color[col] = colors.yellow if p in yellow_positions else colors.lightblue
+
+# Print the requested positions
+ungapped_target = target_seq.replace('-', '')
+for p in positions:
+    print(f'{p}: {ungapped_target[p-1]} at alignment column {pos_to_col[p]}')
+
+# PDF setup
+page_w, page_h = landscape(letter)
+c = canvas.Canvas(str(output_pdf), pagesize=(page_w, page_h))
+c.setTitle("MSA with highlighted columns")
+
+font_name = "Courier"
+font_size = 6
+bottom_font_size = 3
+line_step = 7
+
+top_margin = 24
+left_margin = 18
+label_width = 38
+spacing = 6
+block_width = 60
+
+label_text = " " * label_width
+label_w = stringWidth(label_text, font_name, font_size)
+char_w = stringWidth("M", font_name, font_size)
+
+aln_x0 = left_margin + label_w + spacing
+aln_w = page_w - aln_x0 - left_margin
+cols_per_page = min(block_width, int(aln_w // char_w))
+
+if cols_per_page < 10:
+    raise ValueError("Page is too narrow")
+
+# Reserve space for header and footer so rows do not clip
+header_space = 28   # title + target line + optional block label
+footer_space = 18   # bottom labels
+usable_h = page_h - top_margin - header_space - footer_space
+rows_per_page = max(1, int(usable_h // line_step))
+
+if rows_per_page < 1:
+    raise ValueError("Page is too short for even one row")
+
+def draw_page(page_start, page_end, row_start, row_end):
+    # Header
+    c.setFont("Helvetica-Bold", 10)
+    c.drawString(left_margin, page_h - top_margin,
+                 f"Columns {page_start}-{page_end}")
+
+    c.setFont("Helvetica", 8)
+    c.drawString(left_margin, page_h - top_margin - 11,
+                 f"Target: {target_header}")
+
+    c.setFont("Helvetica", 7)
+    c.drawString(left_margin, page_h - top_margin - 21,
+                 f"Sequences {row_start + 1}-{row_end} of {len(records)}")
+
+    # Column ruler
+    y = page_h - top_margin - 30
+    c.setFont(font_name, font_size)
+
+    for col in range(page_start, page_end + 1):
+        x = aln_x0 + (col - page_start) * char_w
+
+        if col in highlight_color:
+            c.setFillColor(highlight_color[col])
+            c.rect(x - 0.4, y - 1.0, char_w + 0.8, line_step + 1.2, fill=1, stroke=0)
+            c.setFillColor(colors.black)
+
+        if col % 10 == 0 or col == page_start or col == page_end:
+            c.drawString(x, y, str(col))
+
+    # Alignment rows
+    y -= 10
+    for h, seq in records[row_start:row_end]:
+        label = h.split("|", 1)[0][:label_width].ljust(label_width)
+        c.drawString(left_margin, y, label)
+
+        for i, col in enumerate(range(page_start, page_end + 1)):
+            x = aln_x0 + i * char_w
+
+            if col in highlight_color:
+                c.setFillColor(highlight_color[col])
+                c.rect(x - 0.4, y - 1.0, char_w + 0.8, line_step + 1.2, fill=1, stroke=0)
+                c.setFillColor(colors.black)
+
+            # Safe indexing in case a sequence is malformed/shorter than expected
+            aa = seq[col - 1] if col - 1 < len(seq) else '-'
+            c.drawString(x, y, aa)
+
+        y -= line_step
+
+    # Bottom labels: target residue positions under highlighted columns
+    bottom_y = 10
+    c.setFont(font_name, bottom_font_size)
+    for col in range(page_start, page_end + 1):
+        if col in highlight_color and col in col_to_pos:
+            x = aln_x0 + (col - page_start) * char_w
+            c.setFillColor(highlight_color[col])
+            c.rect(x - 0.4, bottom_y - 1.0, char_w + 0.8, line_step + 1.2, fill=1, stroke=0)
+            c.setFillColor(colors.black)
+            c.drawCentredString(x + char_w / 2, bottom_y, str(col_to_pos[col]))
+
+    c.showPage()
+
+for page_start in range(1, aln_len + 1, cols_per_page):
+    page_end = min(aln_len, page_start + cols_per_page - 1)
+
+    for row_start in range(0, len(records), rows_per_page):
+        row_end = min(len(records), row_start + rows_per_page)
+        draw_page(page_start, page_end, row_start, row_end)
+
+c.save()
+print("Wrote", output_pdf)
+
+quit()
+
+########################################################
+# Visualize select sequences and columns (for the figure)
+########################################################
+
+python3
+
+from pathlib import Path
+from reportlab.lib.pagesizes import landscape, letter
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase.pdfmetrics import stringWidth
+
+# Input / output
+input_fasta = Path("./6_Alignment_Reformated.fasta")
+output_pdf = Path("./6_Alignment_Reformated.filtered_columns.pdf")
+
+# Keep only these sequences, in this order
+wanted_headers = [
+    "Saccharomyces_cerevisiae-P25087",
+    "Leishmania_tarentolae-A0A640KUQ1",
+    "Arabidopsis_thaliana-Q9LM02",
+    "Arabidopsis_thaliana-Q39227",
+    "Arabidopsis_thaliana-Q94JS4",
+    "Amphimedon_queenslandica-A0AAN0JA60",
+    "Pyramimonas_parkeae-CAE8056733.1",
+    "Cymbomonas_tetramitiformis-KAK3266281.",
+    "Chlamydiae_sp-2619789262",
+    "Aplysina_aerophoba_metagenome",
+    "Aureococcus_anophagefferens-F0Y131",
+    "Pelagomonas_calceolata-A0A8J2WQ70",
+    "Chrysophaeum_taylorii-A0AAD7XHX6",
+]
+
+# Only show these alignment column ranges
+column_ranges = [(640, 650), (880, 890)]
+
+# Read the alignment
+records = []
+header = None
+seq_parts = []
+
+with input_fasta.open() as f:
+    for line in f:
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith(">"):
+            if header is not None:
+                records.append((header, "".join(seq_parts)))
+            header = line[1:]
+            seq_parts = []
+        else:
+            seq_parts.append(line)
+
+if header is not None:
+    records.append((header, "".join(seq_parts)))
+
+if not records:
+    raise ValueError("No FASTA records were read.")
+
+# Keep only the requested sequences, preserving the requested order
+filtered = []
+for wanted in wanted_headers:
+    match = None
+    for h, seq in records:
+        if h.startswith(wanted):
+            match = (wanted, seq, h)
+            break
+    if match is None:
+        raise ValueError(f"Sequence not found for prefix: {wanted}")
+    filtered.append((match[0], match[1]))
+
+# Sanity check: make sure all sequences are the same alignment length
+aln_lengths = {len(seq) for _, seq in filtered}
+if len(aln_lengths) != 1:
+    raise ValueError(f"Filtered sequences do not all have the same length: {sorted(aln_lengths)}")
+
+aln_len = next(iter(aln_lengths))
+
+# PDF setup
+page_w, page_h = landscape(letter)
+c = canvas.Canvas(str(output_pdf), pagesize=(page_w, page_h))
+c.setTitle("Filtered MSA columns")
+
+font_name = "Courier"
+font_size = 6
+line_step = 7
+
+top_margin = 24
+left_margin = 18
+label_width = 50
+spacing = 6
+
+label_text = " " * label_width
+label_w = stringWidth(label_text, font_name, font_size)
+char_w = stringWidth("M", font_name, font_size)
+
+aln_x0 = left_margin + label_w + spacing
+aln_w = page_w - aln_x0 - left_margin
+cols_per_page = max(1, int(aln_w // char_w))
+
+header_space = 28
+footer_space = 12
+usable_h = page_h - top_margin - header_space - footer_space
+rows_per_page = max(1, int(usable_h // line_step))
+
+def draw_page(page_start, page_end, row_start, row_end):
+    # Header
+    c.setFont("Helvetica-Bold", 10)
+    c.drawString(left_margin, page_h - top_margin, f"Columns {page_start}-{page_end}")
+
+    c.setFont("Helvetica", 8)
+    c.drawString(
+        left_margin,
+        page_h - top_margin - 11,
+        f"Sequences {row_start + 1}-{row_end} of {len(filtered)}"
+    )
+
+    # Column ruler
+    y = page_h - top_margin - 30
+    c.setFont(font_name, font_size)
+
+    for col in range(page_start, page_end + 1):
+        x = aln_x0 + (col - page_start) * char_w
+        if col % 10 == 0 or col == page_start or col == page_end:
+            c.drawString(x, y, str(col))
+
+    # Alignment rows
+    y -= 10
+    for h, seq in filtered[row_start:row_end]:
+        label = h[:label_width].ljust(label_width)
+        c.drawString(left_margin, y, label)
+
+        for i, col in enumerate(range(page_start, page_end + 1)):
+            x = aln_x0 + i * char_w
+            aa = seq[col - 1] if col - 1 < len(seq) else "-"
+            c.drawString(x, y, aa)
+
+        y -= line_step
+
+    c.showPage()
+
+# Draw pages for each requested column range
+for page_start, page_end in column_ranges:
+    if page_start < 1 or page_end > aln_len:
+        raise ValueError(
+            f"Requested column range {page_start}-{page_end} is outside the alignment length {aln_len}."
+        )
+
+    # Since each range is small, this usually fits on one page, but keep row chunking
+    for row_start in range(0, len(filtered), rows_per_page):
+        row_end = min(len(filtered), row_start + rows_per_page)
+        draw_page(page_start, page_end, row_start, row_end)
+
+c.save()
+print("Wrote", output_pdf)
+
+quit()
