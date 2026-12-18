@@ -46,3 +46,7 @@ Code performed in BASH and Python 3.10.12
 
 To run the code used in this study, go to the relevant folder and find file *0_Code.txt*
 
+All commands can be run in a Linux terminal; most commands should work on a Unix terminal as well.
+
+Additional third-party software required is noted in the *0_Code.txt* files. Installation was preformed using Conda (https://anaconda.org/channels/anaconda/packages/conda/overview) or described in the *0_Code.txt* file.
+
