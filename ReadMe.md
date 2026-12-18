@@ -1,12 +1,19 @@
-The README file must detail the contents of the data repository with metadata that allows readers to correctly interpret and understand the contents of the data files. Please include a README file (text (.txt) and Markdown (.md) are preferred) with information about your repository as a whole (code and files contents). Please include the following in the file: 
-
-
-
-Code and package versions (e.g., Git fingerprint, manual version number, R session info output), Overview of folders/files and their contents, Instructions for users to run the software (e.g. explain the project workflow and any configuration parameters of your software), Links to protocols.io or equivalent methods repositories, where applicable. Once a paper is accepted, please include author names, contact details, links to preprint and the publication (initial README should be anonymised for peer review).
-
-## TITLE
+## STUDY TITLE
 
 A eukaryotic horizontal gene transfer allows green algae to make a rare geochemical biomarker
+
+Journal: Proceedings of the Royal Society B
+
+DOI: 10.1098/rspb.2026.3114
+
+## AUTHOR DETAILS
+
+Brown, M.O., Liyanage, T.M., Welander, P.V. and Gold, D.A.
+
+Brown M.O. and Gold D.A.: Department of Earth and Planetary Sciences. University of California, Davis, Davis CA 95615
+Liyanage T.M. and Welander P.V.: Department of Earth System Science, Stanford University, Stanford, CA 94305
+
+Contact David Gold: dgold@ucdavis.edu
 
 ## SUMMARY
 
@@ -25,11 +32,17 @@ Most code was run on the UC Davis HIVE Cluster (https://hpc.ucdavis.edu/)
 
 Code performed in BASH and Python 3.10.12
 
-## OVERVIEW OF STRUCTURE
+## OVERVIEW OF FOLDERS
 
-
+- 0-Genome_Annotation: Genome searches for SMT and reductase genes using Miniprot
+- 1-Species_Selection: Collecting and vetting of additional SMT genes from UniProt
+- 2-Round_1_Tree_Building: Phylogenetic tree building using all data
+- 3-Round_2_Tree_Building: Phylogenetic tree building using additional sequences based on hypothesized donor/transfer lineages
+- 4-Round_2_Tree_Reconciliation: Gene tree / species tree reconciliation using RangerDTL 2
+- 5-Alignment: Alignment of select proteins for motif identification and visualization 
+- Figures: Copies of all figures in this study (in PDF format)
 
 ## INSTRUCTIONS
 
-TO 
+To run the code used in this study, go to the relevant folder and find file *0_Code.txt*
 
