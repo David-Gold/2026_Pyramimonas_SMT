@@ -1,0 +1,8 @@
+Saccharomyces_cerevisiae||P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae
+Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+Chlamydiae_sp||2619789262|No
+Aplysina_aerophoba_metagenome|JGIcombinedJ30088_1000083511|No
+Pelagomonas_calceolata||A0A8J2WQ70||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Pelagomonas
+Aureococcus_anophagefferens||F0Y131||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Aureococcus
+Chrysophaeum_taylorii||A0AAD7XHX6||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Chrysophaeum

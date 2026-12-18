@@ -3,7 +3,7 @@
 ###################################################
  
 # Create species list
-sed -n 's/^>\([^|]*\)|.*/\1/p' 1_Additional_SMTs.fasta > species_names.txt
+sed -n 's/^>\([^|]*\)|.*/\1/p' 1-Additional_SMTs.fasta > species_names.txt
 # Remove duplicates
 sort -u species_names.txt > tmp && mv tmp species_names.txt
 # Remove underscores
@@ -62,7 +62,7 @@ sed -i '' 's/^/>/' taxonomic_info.txt
 python3
 
 # Read File 1
-with open("1_Additional_SMTs.fasta", "r") as file1:
+with open("1-Additional_SMTs.fasta", "r") as file1:
     lines_file1 = file1.readlines()
 
 # Read File 2 and create a dictionary to store mappings
@@ -82,7 +82,7 @@ for line in lines_file1:
     output_lines.append(line)
 
 # Write the output to a new file
-with open("2_Additional_SMTs.annotated.fasta", "w") as outfile:
+with open("2-Additional_SMTs.annotated.fasta", "w") as outfile:
     outfile.writelines(output_lines)
 
 quit()
@@ -96,10 +96,10 @@ rm taxonomic_info.txt
 #############################################
 # Requires MAFFT (v7.490)
 
-cat 2_Additional_SMTs.annotated.fasta ../1-Species_Selection/7-Vetted_Seqs.fasta \
-> 3_All_Vetted_SMT_Data.fasta
+cat 2-Additional_SMTs.annotated.fasta ../1-Species_Selection/7-Vetted_Seqs.fasta \
+> 3-All_Vetted_SMT_Data.fasta
 
-einsi 3_All_Vetted_SMT_Data.fasta > 3_All_Vetted_SMT_Data.MAFFT.fasta
+einsi 3-All_Vetted_SMT_Data.fasta > 3-All_Vetted_SMT_Data.MAFFT.fasta
 
 ####################################
 # 4. Align sequences and build tree
@@ -107,7 +107,7 @@ einsi 3_All_Vetted_SMT_Data.fasta > 3_All_Vetted_SMT_Data.MAFFT.fasta
 # Requires trimal (v1.4.rev15)
 # Requires IQTree2 (v2.0.7)
 
-trimal -automated1 -in 3_All_Vetted_SMT_Data.MAFFT.fasta -out 4_All_Vetted_SMT_Data.Trimal.fasta
+trimal -automated1 -in 3-All_Vetted_SMT_Data.MAFFT.fasta -out 4_All_Vetted_SMT_Data.Trimal.fasta
 
 ####################################
 # 5. Run IQTree with 100 bootstraps
@@ -116,9 +116,9 @@ trimal -automated1 -in 3_All_Vetted_SMT_Data.MAFFT.fasta -out 4_All_Vetted_SMT_D
 iqtree3 -s 4_All_Vetted_SMT_Data.Trimal.fasta -m LG -b 100 --prefix 5-IQTREE
 mv 5-IQTREE.contree 5-IQTREE.contree.tree
 
-######################################################
-# Visualize the MSA and highlight relevant amino acids
-######################################################
+#########################################################
+# 6. Visualize the MSA and highlight relevant amino acids
+#########################################################
 
 python3
 
@@ -130,11 +130,11 @@ from reportlab.pdfgen import canvas
 from reportlab.pdfbase.pdfmetrics import stringWidth
 
 # Define variables
-input_fasta = Path('./6_Alignment_Reformated.fasta')
+input_fasta = Path('./6-Alignment_Reformated.fasta')
 target_header = 'Saccharomyces_cerevisiae-P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae'
 positions = [74, 78, 81, 83, 84, 85, 86, 89, 90, 91, 125, 127, 129, 132, 133, 147, 154, 189, 195, 217, 249, 268, 286, 333, 341, 352, 357, 359]
 yellow_positions = {81, 83, 249}
-output_pdf = Path('./6_Alignment_Reformated.fasta.pdf')
+output_pdf = Path('./6-Alignment_Reformated.fasta.pdf')
 
 # Read the alignment
 records = []
@@ -307,9 +307,9 @@ print("Wrote", output_pdf)
 
 quit()
 
-########################################################
-# Visualize select sequences and columns (for the figure)
-########################################################
+############################################################
+# 6. Visualize select sequences and columns (for the figure)
+#############################################################
 
 python3
 
@@ -319,8 +319,8 @@ from reportlab.pdfgen import canvas
 from reportlab.pdfbase.pdfmetrics import stringWidth
 
 # Input / output
-input_fasta = Path("./6_Alignment_Reformated.fasta")
-output_pdf = Path("./6_Alignment_Reformated.filtered_columns.pdf")
+input_fasta = Path("./6-Alignment_Reformated.fasta")
+output_pdf = Path("./6-Alignment_Reformated.filtered_columns.pdf")
 
 # Keep only these sequences, in this order
 wanted_headers = [
@@ -464,3 +464,118 @@ c.save()
 print("Wrote", output_pdf)
 
 quit()
+
+########################################################
+# 7. Visualize select sequences and columns for Table 1
+########################################################
+
+# Create list of sequences
+echo "Saccharomyces_cerevisiae||P25087||Eukaryota|Opisthokonta|Fungi|Dikarya|Ascomycota|saccharomyceta|Saccharomycotina|Saccharomycetes|Saccharomycetales|Saccharomycetaceae|Saccharomyces|Saccharomyces_cerevisiae
+Pyramimonas_parkeae||CAE8056733.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+Cymbomonas_tetramitiformis||KAK3266281.1|kingdom-Viridiplantae--phylum-Chlorophyta--class-Pyramimonadophyceae--order-Pyramimonadales--family-Pyramimonadaceae
+Chlamydiae_sp||2619789262|No
+Aplysina_aerophoba_metagenome|JGIcombinedJ30088_1000083511|No
+Pelagomonas_calceolata||A0A8J2WQ70||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Pelagomonas
+Aureococcus_anophagefferens||F0Y131||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Aureococcus
+Chrysophaeum_taylorii||A0AAD7XHX6||Eukaryota|Sar|Stramenopiles|Ochrophyta|Pelagophyceae|Pelagomonadales|Pelagomonadaceae|Chrysophaeum" \
+> Temp.txt
+
+# Extract sequences
+seqtk subseq 3-All_Vetted_SMT_Data.MAFFT.fasta Temp.txt > 7-Table_1_Data.fasta
+
+# Re-align data with Global Pairwise Iterative Refinement
+mafft --globalpair --maxiterate 1000 7-Table_1_Data.fasta > 7-Table_1_Data.MAFFT.fasta
+
+
+## Analyze the results (Performed in Python3) ##
+
+import csv
+from pathlib import Path
+
+import reportlab
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import HexColor
+from reportlab.lib.pagesizes import A4, landscape
+
+INPUT_FASTA = "7-Table_1_Data.MAFFT.fasta"
+OUTPUT_PREFIX = "7-Table_1_Data"
+REFERENCE = "P25087"
+GROUP_A = ["CAE8056733.1", "KAK3266281.1", "2619789262", "JGIcombinedJ30088_1000083511"]
+GROUP_B = ["A0A8J2WQ70", "F0Y131", "A0AAD7XHX6"]
+
+AMINO_ACIDS = set("ACDEFGHIKLMNPQRSTVWY")
+GAPS = "-."
+
+def read_fasta(filename):
+    sequences = {}
+    with open(filename) as file:
+        for line in file:
+            line = line.strip()
+            if not line:
+                continue
+            if line.startswith(">"):
+                header = line[1:]
+                if header in sequences:
+                    raise ValueError(f"Duplicate FASTA header: {header}")
+                sequences[header] = ""
+            else:
+                if not sequences:
+                    raise ValueError("Sequence before first FASTA header.")
+                sequences[header] += "".join(line.split()).upper()
+    if not sequences or len({len(s) for s in sequences.values()}) != 1 or not next(iter(sequences.values())):
+        raise ValueError("The alignment must contain nonempty sequences of equal length.")
+    return sequences
+
+
+def find_sequence(sequences, accession):
+    matches = [(h, s) for h, s in sequences.items() if accession == h or accession in h.split("|")]
+    if len(matches) != 1:
+        raise ValueError(f"Expected exactly one sequence matching {accession}; found {len(matches)}.")
+    return matches[0]
+
+
+def write_table(filename, rows, columns):
+    with open(filename, "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=columns, delimiter="\t")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def write_pdf(filename, records, rows, group_a_size):
+    """Full alignment; highlighted columns are determined by Groups A and B only."""
+    fonts = Path(reportlab.__file__).parent / "fonts"
+    pdfmetrics.registerFont(TTFont("Sans", str(fonts / "Vera.ttf")))
+    pdfmetrics.registerFont(TTFont("Bold", str(fonts / "VeraBd.ttf")))
+    pdf = canvas.Canvas(filename, pagesize=landscape(A4))
+    pdf.setTitle("Group comparison with yeast reference numbering")
+    width, height = landscape(A4)
+    colors = {"fixed_difference": "#F9CF69", "nonoverlapping_residue_sets": "#A8E5DE"}
+
+    def text(x, y, value, size=8, font="Sans"):
+        pdf.setFillColor(HexColor("#142D43"))
+        pdf.setFont(font, size)
+        pdf.drawString(x, y, str(value))
+
+    # One 80-column block per page keeps the code and layout simple.
+    for start in range(0, len(rows), 80):
+        end = min(start + 80, len(rows))
+        text(36, height-38, f"Alignment columns {start+1}-{end}", 16, "Bold")
+        text(36, height-61, "Gold: fixed difference | Teal: no shared amino acids | Ref: numbering only")
+        text(36, height-79, "Sites require standard amino acids in every Group A and B sequence; yeast is excluded.")
+        top = height-125
+        for j in range(start, end):
+            x = 294 + (j-start)*6.1
+            color = colors.get(rows[j]["category"])
+            if color:
+                pdf.setFillColor(HexColor(color))
+                pdf.rect(x-0.5, top-4-18*(len(records)-1), 6.1, 18*len(records), fill=1, stroke=0)
+            if j == start or (j+1) % 10 == 0:
+                text(x-2, top+20, j+1, 7)
+            pos = rows[j]["reference_ungapped_position"]
+            if pos and pos % 10 == 0:
+                text(x-2, top-18*len(records)-15, pos, 7)
+        for i, (header, sequence) in enumerate(records):
+            label = "Ref" if i == len(records)-1 else ("A" if i < group_a_size else "B")
+

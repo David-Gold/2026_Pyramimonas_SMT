@@ -740,7 +740,7 @@ mkdir -p 3_Ranger-DTL
 # RUN RANGER_DTL
 
 for i in {1..100}; do
-/Users/dgold/Documents/Bioinformatics/Ranger_DTL_2/CorePrograms/Ranger-DTL.mac --seed $i -T 10 -i 2-RangerDTL-Input.txt -o 3_Ranger-DTL/rangerOutput$i
+/Users/dgold/Documents/Bioinformatics/Ranger_DTL_2/CorePrograms/Ranger-DTL.mac --seed $i -T 5 -i 2-RangerDTL-Input.txt -o 3_Ranger-DTL2/rangerOutput$i
 done
 
 # Create a single reconciliation output aggregating the 100 individual reconciliations
