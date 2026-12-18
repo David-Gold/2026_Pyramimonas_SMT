@@ -1,6 +1,6 @@
-## STUDY TITLE
+## STUDY DETAILS
 
-A eukaryotic horizontal gene transfer allows green algae to make a rare geochemical biomarker
+Title: A eukaryotic horizontal gene transfer allows green algae to make a rare geochemical biomarker
 
 Journal: Proceedings of the Royal Society B
 
@@ -11,6 +11,7 @@ DOI: 10.1098/rspb.2026.3114
 Brown, M.O., Liyanage, T.M., Welander, P.V. and Gold, D.A.
 
 Brown M.O. and Gold D.A.: Department of Earth and Planetary Sciences. University of California, Davis, Davis CA 95615
+
 Liyanage T.M. and Welander P.V.: Department of Earth System Science, Stanford University, Stanford, CA 94305
 
 Contact David Gold: dgold@ucdavis.edu
